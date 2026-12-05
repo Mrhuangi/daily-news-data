@@ -1,0 +1,330 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "俄罗斯核武器中心发生爆炸致 5 人死亡，官员称无威胁",
+    "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "summary": "俄罗斯一处核武器研发设施发生爆炸，造成 5 人死亡，应急部门称没有威胁。",
+    "pub": "Fri, 04 Dec 2026 18:19:52 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "特朗普为黄仁勋辩护，称芯片是「世界上最强大的武器」",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "summary": "在英伟达 CEO 黄仁勋遭国会质询一天后，美国总统特朗普为其辩护，称黄仁勋必须受到保护。",
+    "pub": "Fri, 04 Dec 2026 21:13:36 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
+   },
+   {
+    "headline": "特朗普前顾问博尔顿因不当处理机密材料被判入狱",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+    "summary": "特朗普的前国家安全顾问博尔顿因与家人分享涉及高层简报和会议的日记内容，被判六个月监禁。",
+    "pub": "Fri, 04 Dec 2026 22:26:29 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0b/live/6dbf5800-f037-11f1-a094-5fdc692f3e33.jpg"
+   },
+   {
+    "headline": "蔡天凤案：她为前夫一家花了数百万，最终惨遭杀害",
+    "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+    "summary": "蔡天凤谋杀案是香港最轰动的谋杀案之一。",
+    "pub": "Fri, 04 Dec 2026 19:02:19 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "英法称俄方所谓伯纳姆—马克龙通话录音是「新低点」",
+    "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+    "summary": "英法两国政府谴责莫斯科方面所谓两国领导人通话泄露的说法，并召见对方大使。",
+    "pub": "Fri, 04 Dec 2026 18:34:47 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "美军战机在霍尔木兹海峡附近坠毁，飞行员获救",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSmdjcjRibEtvNURSaEFUQVkzenNqQjJ2cVdGekxyVDJ6YmNaZHhrTFlTVExmdmdPbExGeXhIVG56ZDNwVzVCLTVlT0EtMGxUb1ZSbjUwQ3lCZENiRm5FZ2J3NHFrQ1UtS0U2ODJqLVU1dW45amtEa0YteDBkV1FHdzF5V3hBMHVWS1p4RDdXdw?oc=5",
+    "summary": "一架美军战机在霍尔木兹海峡附近坠毁，飞行员已被救起。",
+    "pub": "Fri, 04 Dec 2026 23:05:55 GMT",
+    "image": ""
+   },
+   {
+    "headline": "英伟达正就利益冲突问题调查黄仁勋",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVJrb3NiSEx6ZmJ1TnJGSXhNMTNXWDdjTjByVVlqMEhhSFZoX1o2M2JBaGZEZTZnOHZjYkw3S3Rqd0NOSjZIOVNKeHB1SENPdVlNdDZiRFlqSE9qejZhR0tVNEtmYURWZVpVN1NsVFk4YmpLYzZfNE96eHJNbmttSWxZM3dNSXU1NkE?oc=5",
+    "summary": "英伟达正在就利益冲突问题对 CEO 黄仁勋展开调查。",
+    "pub": "Fri, 04 Dec 2026 22:24:48 GMT",
+    "image": ""
+   },
+   {
+    "headline": "ICE 执法人员在圣安东尼奥购物中心开枪打伤一名男子",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KSlhMQ2otblExZlVvcGRoS3RuUDdlOUEtUWd1SF83RmNaT1Rkckl4dHRNTkRtanJOZS1vTE9JSXJoU0tmNjhLcmgwWWlJQjRkMGZnbzFQbEt3TTdPNUJyRjI1UFpqN2N1bDJhR3pubzZsQQ?oc=5",
+    "summary": "一名移民执法人员在圣安东尼奥一处购物中心开枪打伤一名男子，警方称正在调查。",
+    "pub": "Fri, 04 Dec 2026 22:06:03 GMT",
+    "image": ""
+   },
+   {
+    "headline": "最高法院拒绝暂缓胡德堡枪手哈桑的行刑",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xQmhxTTE4LUJvMHJSSDdjX080WTJubXBhRGN6NWhlS0lNR1hVdGIyeXpyejJuc2hlcjVzUEN6aXhRYS16Y3hUXzZ1M3pEREtzQXNqaGdnOE9pMUllRWhFdnVPYVoxRFN3QjM4Z0hFdndvUTlSalVJbA?oc=5",
+    "summary": "最高法院拒绝暂缓对胡德堡枪手尼达尔·哈桑执行死刑的请求。",
+    "pub": "Fri, 04 Dec 2026 19:20:30 GMT",
+    "image": ""
+   },
+   {
+    "headline": "法官允许特朗普政府关闭肯尼迪中心进行维修",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVGZ1X0lQQVVOYVVVNzluWUd2Tmw3akZ0aGdKekdObzVRb21ORXEzQ01HTjljM3ZSVThjRkxBZG8wSFByTG5fZTBfN0xtS0VqOElZRDZuVjNDUnhXLTJlUVhVdS1UQ1pEQmtuYjUtLWY5N0ZwRl9TcF82blZXR2tWSmsyOA?oc=5",
+    "summary": "法官允许特朗普政府关闭肯尼迪中心进行维修。",
+    "pub": "Fri, 04 Dec 2026 17:43:27 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "武装分子在巴基斯坦巴里克矿业项目劫持人质",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+    "summary": "武装分子在巴基斯坦一处巴里克矿业项目劫持人质。",
+    "pub": "Fri, 04 Dec 2026 22:49:55 GMT",
+    "image": ""
+   },
+   {
+    "headline": "被指与中国有关联的黑客入侵多个美国机构，《纽约时报》报道",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVkZoUWMtRzdObWVJZTlTVTVMSUNZMlFwRXZrempOV3FQTkdFZkxtRW5QOHBBUFljNFdTSmNNdjZCU05oczFwbWVJTnBpM0YxREtSLTVNTkJ1NTY5eldObjNvdGZBZ2swR3VEM2pscFdzYXU1SHIyazQ1S0dyTnFRR01jMXlFMU9sZ0g4enM2UlpxZGdudnVUOWxhcFVfM3ptREdZamdWZ3gyMmFJU01tdWRpbTFxOFB1c1NWQW9mcVdqZw?oc=5",
+    "summary": "《纽约时报》报道称，被指与中国有关联的黑客入侵了多个美国机构。",
+    "pub": "Fri, 04 Dec 2026 20:44:40 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普赦免比莉·霍利迪，距其毒品定罪近 80 年",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRERwRHRDZnlyTUtHMjlCT3B0YjNxaktUQW1Ua2o3dktKazZzMjk5bEx4clc5Y0lmUjdKdGFCbFlCTU9KZXhkZ21Yei1WYktabmRvU0hoU1hnM2ctcU1WRktfMXhIUkZ4YWlzOVp3Q2pUaVN2VFB3SEhuRlF2T0h1RFhKSFlUYkhiakIyS1g0bHJOcFdpQnlOeWpKajBKeXJkbjVYWnhZcmJsWHJ5cEpaeXJfa1hQeHJBalFMbmFlOXhrcHNydEhLMA?oc=5",
+    "summary": "特朗普赦免已故爵士歌手比莉·霍利迪，距其毒品定罪已近 80 年。",
+    "pub": "Fri, 04 Dec 2026 21:24:38 GMT",
+    "image": ""
+   },
+   {
+    "headline": "拉加德被选为世界经济论坛负责人，将主持达沃斯峰会",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOTZjZ2dyV0RDWmI2bmFEak5ZX0dxTjJYTmFFalRwaVpNVU1SRkNncXBDUTZBLVFqdFN3ZWFVVEVJYk1RazItRFRiV3NCV3RsRlowY0JuMTMyMUlYMUQyZ3p0Rk5BMkx6SEFnNTBXMDB5VnlQZDF3TjJSU0FjbTFXbXdwTjQyY09yZ2tGUTVyUENHRGh4blotQXFxNFpiVHR1c2pudjIxRHluYjBV?oc=5",
+    "summary": "克里斯蒂娜·拉加德被选为世界经济论坛负责人，将主持达沃斯峰会。",
+    "pub": "Fri, 04 Dec 2026 19:07:44 GMT",
+    "image": ""
+   },
+   {
+    "headline": "独家：中国在前所未有的太空试验中用卫星武器击落导弹",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5",
+    "summary": "消息人士称，中国在一次前所未有的太空试验中用卫星武器击落一枚导弹。",
+    "pub": "Fri, 04 Dec 2026 18:00:37 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "特朗普在英伟达风波一周后于亚利桑那州强调 AI 热潮带来的就业",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVk5MMmlrLWhwbGQ0NUQ1RVlvQUhLVGZnTG1GQVJuSGlQNFRIbkVtSXNZa09aa0daUmpoZzRycXhqd29GalR5NTFLOFEwTHRLT042X2I4MkVOSUhjR25tSkpMME1DWmc2dGpMYmh3MUQzOTcxdUVBMFVMbHFyTzNVcFJZN0gyd1AtVWVGVWNCaTN3U2JPclcxbkFlM29lTkE?oc=5",
+    "summary": "在英伟达负面新闻不断的一周后，特朗普在亚利桑那州强调 AI 热潮带来的就业机会。",
+    "pub": "Fri, 04 Dec 2026 21:47:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国减少 6,000 个就业岗位，失业率却下降",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5",
+    "summary": "美国减少 6,000 个就业岗位，但失业率有所下降，退休潮与移民执法收紧正在重塑就业市场。",
+    "pub": "Fri, 04 Dec 2026 22:41:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "英伟达等 AI 股大跌，抹去华尔街本周涨幅",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
+    "summary": "英伟达及其他 AI 股大幅下跌，抹去华尔街本周的涨幅。",
+    "pub": "Fri, 04 Dec 2026 21:15:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "俄罗斯袭击乌克兰商场等多处地点，造成 5 名平民死亡",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+    "summary": "俄罗斯袭击乌克兰一处商场及其他地点，造成 5 名平民死亡，官员称。",
+    "pub": "Fri, 04 Dec 2026 01:30:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "华盛顿州法官叫停选民通过的跨性别女生参赛禁令",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5",
+    "summary": "华盛顿州一名法官叫停了选民通过的禁止跨性别女生参加女子学校体育的禁令。",
+    "pub": "Fri, 04 Dec 2026 02:16:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "关于所谓塔利班政府禁止阿富汗女性姓名的报道，我们所知道的",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5QME9PZjl0d0t2MHZJdFJqN09Sc2hFWnF3bjRRdnllTDl5NDg5Tkw0VjZNWGN2YVdFUVJDWGRBSG9vaUdfN1BYUVhGcjF2YWhGNEJQM1ZtQ1Q?oc=5",
+    "summary": "法新社核查：关于所谓塔利班政府禁止阿富汗女性姓名的报道，目前所知的情况。",
+    "pub": "Fri, 04 Dec 2026 07:42:37 GMT",
+    "image": ""
+   },
+   {
+    "headline": "北约秘书长对法新社表示很难说乌克兰和平是否更近了",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02bTVDcTYwNTFjd3BOSDV2Wk54eG90X0c5T00teW94X0pFcXI1SHJTYjlJeWtoQkpWVE5LMFh4eW1sNFMwOHdNSVU3WQ?oc=5",
+    "summary": "北约秘书长表示，很难说乌克兰和平是否更近了。",
+    "pub": "Fri, 04 Dec 2026 07:11:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "因战争流散，为苏丹革命发声的乐队再度奏响",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAyZWhMMUNjSkpXQVNZX2J6S1g3RFk4TjFaaHVNWHExdkp0VmkzOHJBMk9sTXRQeUw5RGFUc1g3UXJtaU1NQWQzdThCUQ?oc=5",
+    "summary": "因战争而流散的乐队再度奏响，这支乐队曾为苏丹革命发声。",
+    "pub": "Fri, 04 Dec 2026 03:47:57 GMT",
+    "image": ""
+   },
+   {
+    "headline": "普京将缺席特朗普在佛罗里达主办的 G20 峰会",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE85UkY5cHNhQ3pCXzJlenhCc2RFbWNEOXFzQnhxSXc1Mkt6TV9WSFFBNkRrMUFMaEZEVUt0blBtdndFOW5YT3JfMF9Ia3VQXzFJVkNKRXZIcjBmSlhVWC14T0dKTlg1TFpXbXBPQVkzYXRJS2lZUml6MQ?oc=5",
+    "summary": "普京将缺席由特朗普在佛罗里达主办的 G20 峰会。",
+    "pub": "Fri, 04 Dec 2026 20:07:07 GMT",
+    "image": ""
+   },
+   {
+    "headline": "一位母亲为被俄罗斯俘虏的乌克兰儿子奔走",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LSTNGeU1nekhNeEZVQVRCMWl1cEt6MHFKWDYxdDBEa3ptMEZONFF0VnYtZ2NVT09KVE9SU3RnYWtpb0p1Q1pIVUZIWQ?oc=5",
+    "summary": "一位母亲为被俄罗斯俘虏的乌克兰儿子奔走呼吁。",
+    "pub": "Fri, 04 Dec 2026 05:50:15 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "艾森科特称希望下周组建以色列新政府",
+    "url": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+    "summary": "以色列前军事首长艾森科特正寻求组建新政府，以取代内塔尼亚胡。",
+    "pub": "Fri, 04 Dec 2026 17:47:34 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-israel-politics-01-gbpv/04int-israel-politics-01-gbpv-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "黑海航运受袭，乌克兰与俄罗斯粮食出口受阻",
+    "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+    "summary": "俄罗斯与乌克兰今年收成不错，但由于商船避开黑海，世界所需的粮食运不出去。",
+    "pub": "Fri, 04 Dec 2026 11:19:33 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-black-sea-food-01-jgfw/04int-black-sea-food-01-jgfw-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "以色列称在叙利亚南部打死武装分子",
+    "url": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+    "summary": "以色列称在叙利亚南部打死武装分子。",
+    "pub": "Fri, 04 Dec 2026 17:28:55 +0000",
+    "image": ""
+   },
+   {
+    "headline": "西班牙让 100 万移民申请特赦，这是一名申请者的故事",
+    "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+    "summary": "西班牙让 100 万移民申请特赦，这是一名申请者的故事。",
+    "pub": "Fri, 04 Dec 2026 05:01:15 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04spain-immigrant-01-zhpf/04spain-immigrant-01-zhpf-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "查尔斯国王敦促科技巨头让 AI「服务人类」，这可能还要等",
+    "url": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+    "summary": "查尔斯国王在苏格兰主持 AI 领袖峰会后形成十项原则，敦促科技巨头让 AI 服务人类。",
+    "pub": "Fri, 04 Dec 2026 17:18:53 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/world/04int-uk-king-AI-placeholder-pool/04int-uk-king-AI-placeholder-pool-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "野生动物保护区负责人被捕，引发肯尼亚保护工作争议",
+    "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "summary": "肯尼亚知名野生动物保护区负责人被捕，引发保护工作争议。",
+    "pub": "Fri, 04 Dec 2026 07:00:39 GMT",
+    "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
+   },
+   {
+    "headline": "尼日利亚记者因网络跟踪法被拘，引发愤慨",
+    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "summary": "两名调查政府腐败指控的尼日利亚记者被拘，引发愤慨。",
+    "pub": "Thu, 03 Dec 2026 16:13:15 GMT",
+    "image": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78"
+   },
+   {
+    "headline": "阿联酋退出苏丹联盟，盼英国解除对联合国秘书长候选人的否决",
+    "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+    "summary": "阿联酋退出苏丹问题四方联盟，此举被视为其致力于停火与文官统治的证明。",
+    "pub": "Wed, 02 Dec 2026 16:56:00 GMT",
+    "image": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01"
+   },
+   {
+    "headline": "数千人涌向古巴海滩，寻找沉船冲上岸的货物",
+    "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+    "summary": "一艘货船在风暴中沉没后，数千人涌向古巴海滩，寻找冲上岸的货物。",
+    "pub": "Fri, 04 Dec 2026 18:38:47 GMT",
+    "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=61ca110d502a3d6f2681efeb35266c8e"
+   },
+   {
+    "headline": "委内瑞拉反对派人物冈萨雷斯逃离马杜罗打压后从流亡中归来",
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "summary": "被广泛认为是委内瑞拉上次总统选举获胜者的冈萨雷斯从流亡中归来。",
+    "pub": "Fri, 04 Dec 2026 14:14:50 GMT",
+    "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "突尼斯附近沉船，23 名移民死亡，其中包括 4 名儿童",
+    "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+    "summary": "一艘移民船在突尼斯附近沉没，23 人死亡，其中包括 4 名儿童。",
+    "pub": "Fri, 04 Dec 2026 23:02:12 +0000",
+    "image": ""
+   },
+   {
+    "headline": "乌兹别克斯坦总统之女当选执政党领袖",
+    "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss",
+    "summary": "乌兹别克斯坦总统之女赛义达·米尔济约耶娃当选执政党领袖。",
+    "pub": "Fri, 04 Dec 2026 21:33:05 +0000",
+    "image": ""
+   },
+   {
+    "headline": "汉密尔顿呼吁紧急开展加沙洪灾国际救援",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
+    "summary": "一级方程式冠军汉密尔顿呼吁在洪水与严冬中为加沙开展紧急人道救援。",
+    "pub": "Fri, 04 Dec 2026 21:30:18 +0000",
+    "image": ""
+   },
+   {
+    "headline": "疾控中心：2026 年近 3,000 万美国人没有医疗保险",
+    "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss",
+    "summary": "疾控中心数据显示，2026 年近 3,000 万美国人没有医疗保险。",
+    "pub": "Fri, 04 Dec 2026 21:27:47 +0000",
+    "image": ""
+   },
+   {
+    "headline": "哥伦比亚逮捕三名与媒体机构爆炸袭击有关人员",
+    "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
+    "summary": "哥伦比亚逮捕三名与针对媒体机构的爆炸袭击有关人员。",
+    "pub": "Fri, 04 Dec 2026 21:12:19 +0000",
+    "image": ""
+   }
+  ]
+ }
+]

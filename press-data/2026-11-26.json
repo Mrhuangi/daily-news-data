@@ -1,0 +1,309 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美国宣布对包括中国在内的多国加征新关税",
+    "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
+    "summary": "新关税将波及美国众多主要贸易伙伴，包括中国和欧盟。",
+    "pub": "Wed, 25 Nov 2026 16:21:34 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91fc/live/6d9c5c50-e908-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "地球防御试验目标小行星新影像：撞出体育场大小的陨坑",
+    "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
+    "summary": "四年前一艘航天器被故意撞向这颗小行星，如今其表面已被彻底改变。",
+    "pub": "Wed, 25 Nov 2026 17:30:16 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8562/live/1f8d5d00-e8ec-11f1-a094-5fdc692f3e33.jpg"
+   },
+   {
+    "headline": "开罗环城高速油罐车翻车起火，31 人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
+    "summary": "油罐车在开罗繁忙的环城高速上翻覆后起火，另有 21 人受伤。",
+    "pub": "Wed, 25 Nov 2026 22:18:06 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d4b/live/5e57daf0-e91f-11f1-9108-c5b270b0703d.jpg"
+   },
+   {
+    "headline": "以色列法官建议撤销对内塔尼亚胡最严重的指控",
+    "url": "https://www.bbc.co.uk/news/articles/cxj05mv723r2o?at_medium=RSS&at_campaign=rss",
+    "summary": "内塔尼亚胡称，法官认为三起案件之一定罪可能性不大，审判应就此结束。",
+    "pub": "Wed, 25 Nov 2026 19:47:39 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d91d/live/f0a5ecf0-e8fa-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "美股进一步下跌，AI 担忧加剧",
+    "url": "https://www.bbc.co.uk/news/articles/cq0md8g14zryo?at_medium=RSS&at_campaign=rss",
+    "summary": "美国三大股指早盘全线下跌，以科技股为主的纳斯达克跌近 4%。",
+    "pub": "Wed, 25 Nov 2026 21:43:18 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f2e/live/6940e8e0-e8f1-11f1-99a1-253766e7ad8b.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "杜兰杜兰乐队创始吉他手安迪·泰勒去世，享年 65 岁",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OTGdYdzhtaF9YWHM0eFNWUVdFeHV4bkozNlFGTlBvVHFvZXcxQ3FBQ0JIaUF2OE13VzRub2ZySnNwTkNsTERfSE9BY2JkQ3AzMUZHVFZIX1BYVzk5Q1BhNHhtZGEzVGF0aURVMF8yclE2RW4tU2I0TGFMbHplYVk?oc=5",
+    "summary": "杜兰杜兰乐队的创始吉他手安迪·泰勒去世，享年 65 岁。",
+    "pub": "Wed, 25 Nov 2026 22:14:14 GMT",
+    "image": ""
+   },
+   {
+    "headline": "第 100 届梅西感恩节大游行因预计风暴改至周六",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jcGtDOG81WDYxMW5zZWFuLTZadm1UeWtjNE4xVkRJODN2QUg4OVJOMzJid2dWSlMyZ3ZlQUdKYjFTSWxxXzlOdjJxR0dUZWtpWWdLYVFFeXNRb19OaGFGcmQxRWUxWXE1VHFwMHpZcTdUOHhJRFB5MldUaUJXZw?oc=5",
+    "summary": "纽约第 100 届梅西感恩节大游行因预计有风暴来袭，改期至周六举行。",
+    "pub": "Wed, 25 Nov 2026 21:13:29 GMT",
+    "image": ""
+   },
+   {
+    "headline": "钢人队裁掉罗杰斯，此前他公开炮轰主帅麦卡锡",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FTnhJMS1vRUduc3ZJUWhoLTRJTDI3amUxZWo2RlVuRkZrMzBoRGxZNlM5Q2l2WnpsUDR2TnM2bW1qUFVIaTY1Y1hwOXpsTUZ6MG5iTFYyNkk2OW0yWkNfQVlFV2pMdm5ZWEM2UjZjdXhvNWw3OU9CMUpjY1FfQQ?oc=5",
+    "summary": "匹兹堡钢人队裁掉四分卫阿隆·罗杰斯，此前他公开猛烈批评主教练迈克·麦卡锡。",
+    "pub": "Wed, 25 Nov 2026 19:26:55 GMT",
+    "image": ""
+   },
+   {
+    "headline": "万斯称获悉黄仁勋未受调查",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeVlTMDlBeEdwLU8xWlN3Nm44WC00eDhDOS00djVkOUppMUFjLW8yN3F2a1dfdEtTb1lQOEMyX0tpdVhQdVBKNF9tOTVaeXZIZ3dUbUJZM3BYWjNlMmdoXzRlcTU4T0JraWg5X0hFNmxkb2dfZV9HWnJzbDc?oc=5",
+    "summary": "万斯表示，他被告知黄仁勋并未受到调查。",
+    "pub": "Wed, 25 Nov 2026 19:17:42 GMT",
+    "image": ""
+   },
+   {
+    "headline": "俄石油巨头卢克石油海外资产售予美国富豪博利牵头的投资者",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aN0dJdjVwenUzU1ZaV0l0cGVyeTRQUEZuOHlEdGpHVGFKc0xGcXVIWkJDbWRyc2R2X015X283NmViZmZBLUt6OGNQZDBUdkhKYldOYnV2RENtZThoVnhTRUxqQVZpR0dZb1ZnYWQ0VEtNMTU5TGow?oc=5",
+    "summary": "俄罗斯石油公司卢克石油的海外资产已出售给由美国亿万富翁托德·博利牵头的投资者。",
+    "pub": "Wed, 25 Nov 2026 18:05:49 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "俄军以弹道导弹袭击基辅，市长称",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOUhrdXc0NFhybXpCcmF1VjM2RlFseVBqOW0xdXJBQlZWT0w5TmZRTjFTbEpjWTVlZHBmMHZMQ0tVcm5OMnk5RjhKWklxQlFfY1hDQTB4dmZNQWwwd2tLb0xLNGRNbUpNXzNCZGw0Sm1fNlhkSEUzNUZvQ2hkVHNOMGhOOFJlSnZJcXQ4UldFb01FY2J2YmpLUW1NTi1rWnRBb3c?oc=5",
+    "summary": "据基辅市长称，俄军以弹道导弹袭击了基辅。",
+    "pub": "Wed, 25 Nov 2026 22:07:09 GMT",
+    "image": ""
+   },
+   {
+    "headline": "标普将英伟达评级列入「负面信用观察」，因管理与治理风险上升",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamtqRVI0MHhzRTB5Tk1wMDNXRGhEYi1zVzFJT3hBMFNzUmt1RWptQnpTNWR1QTllclluaW50Z0tmSWVIbW5DWXJoaVJlblRoN2puUGFjbEtkOTZ6VUk5ZGEtLU9vYnJOMm53Tm5Idzg0dzNJSlRXVEI1b2xIQ1BBaVVuQmthNFlremtLRnNFY2RWdjNGcHNPV3ZrQ2JOTGhNMTdKbWpfWGtRMjBEekpJS0lmejFMSUxUakFYS1FvUnVxckk?oc=5",
+    "summary": "标普全球以管理与治理风险上升为由，将英伟达评级列入「负面信用观察」名单。",
+    "pub": "Wed, 25 Nov 2026 19:12:45 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普限制出生公民权新令再遭第二名法官叫停",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUVNKamgtYTNRNHFWRVliOUF5X3pqbzBEdzBWZmRKUUZDX3FoaDhaNFB2Z3pza2dSS2NHOUtzYW9jblRqSnY2Q0VESXJYSTlnbVRibzZ4c1I2eWZrMEVkTUNOTGI4VlFRc1dLdGUyNFZPTGZlX0pGMkpkTTVBWGoyNi1RUWZ2cjBDcGdtTGpBeWJBTTJFbldlVFZ0OW93N1NPVW8zN1JfTHlxdWRVZDZ6YVRqMmtFZjE1UzBPRzVfNURCMUtGSi1vTVhyZXN6UQ?oc=5",
+    "summary": "特朗普最新一道限制出生公民权的行政令被第二名法官叫停。",
+    "pub": "Wed, 25 Nov 2026 21:35:04 GMT",
+    "image": ""
+   },
+   {
+    "headline": "数十国呼吁俄罗斯停止在乌克兰战争中使用防暴剂",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVFLRmpLV05rVWloZTZ2X1V3M3dsRVE2U1ZhZHloWElnNkpMN1hSanhjV0RzMnU2QnNqcmxpZmphVjhobS1PMG05NUx1cWh6MUVsbkdCd05OWE45MFhzS2gwRWYxNWVFLWZRdGNpdTdLbHN1YVNWSU5ITVlqVEt1RmpSOVpFZkk2dFRHRjkxa1pRQ1RIQkRrVjh3aVdmcFNEajJhYk96QnJaV1lWRk13?oc=5",
+    "summary": "数十个国家呼吁俄罗斯停止在乌克兰战争中被指使用的防暴剂。",
+    "pub": "Wed, 25 Nov 2026 19:09:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普政府如何认定黄仁勋不构成国家安全威胁",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0IzSk1IWkpMeGFmZWlDR2RseE11U3ZSbXlIOGdQalJyOS1rakJjUUxYZDYwd2ZYZERTQTdNNTQzR1dVMmRwVU1KNmhxc2ZtOXhwczJJckVxT0dUSHJnZEJpUnp0MXVVX1VqSElzQkJLc25neHJEZEYzZ0R5LXdnb01hNGZaTFFrbEc3c1haRVZpUUFldnRZY3NqVmlSRGVNVEloQ1Q2Q29VQzlRSWxtSUdnVHNIUGVwZ2VuekdHS1I1UQ?oc=5",
+    "summary": "详解特朗普政府认定黄仁勋不构成国家安全威胁的过程。",
+    "pub": "Wed, 25 Nov 2026 21:55:12 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "曾抗争错误遣返的阿布雷戈·加西亚自愿离美前往西班牙",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdGdEdUx0allNYzBCT3ZnQURKRGZEb2xzU1h6cm94cFZuR04zdG5wVUtyZzlzYkhDN1VMWUh6R2JQdmNBUnh5aGV1NzE0alE3eERBM0M5NDlXVUVqajN1SjZfTlVmV1RhbHY3WE82Nm5DTGhZSFFoT3p5UVc2bi10ZnNqME44Wm9aREcxYXk2QXM0aGtZdEVfQU9EY2NkT2lkRHB2SnFuemEyOXVTQmlv?oc=5",
+    "summary": "曾为自己被错误遣返而抗争的基尔马·阿布雷戈·加西亚自愿离开美国，前往西班牙。",
+    "pub": "Wed, 25 Nov 2026 06:06:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "AI 股抛售缓和，华尔街收复大部分早盘跌幅",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdVFZQmxpUGVXLUtXYzR6ZzYzX0Njd0I2bzBVbkJMb2JhcDJkRHJnVGV5eC1Ma0o2djdvZUhROXVpYjRzbTVQUGliYlRINU1kdnJVOXpRd21KdlJYcFQySlR5aWRCc0ZLMjZESjdYOWlrZEpiR0owcTRILVhqNVZZeGtweUNoM21XQndPZEl4Ym1OeTQ?oc=5",
+    "summary": "随着 AI 股票抛售缓和，华尔街收复了大部分早盘跌幅。",
+    "pub": "Wed, 25 Nov 2026 23:05:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "胡德堡枪手哈桑请求法院推迟行刑，以便申诉",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0FKNHlHNndoa1p1a08zekt3aUZXNkJ3SkF2ckQtYy1NTVFoVHRXdHliYThvNzk2M2E1RlhxOUZ3MEVnR2JvR3phc2JERXRBWXlEQkZ0djM1bnlxb2g2blJ6MWtvYjlmNzhPQUE3TU9pNEkyajFhLThzT053d25Oby1BRFhRTlA1cHhNVS0zdEdBM3FwMzZTb0pPTDcwWklkTFdB?oc=5",
+    "summary": "胡德堡枪击案枪手尼达尔·哈桑请求法院推迟行刑，以便他对判决提出申诉。",
+    "pub": "Wed, 25 Nov 2026 04:10:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "所罗门群岛与澳大利亚签署条约，制衡中国在南太平洋影响力",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnFmRmJkLVRidmctZElBTjI3YzQ0OVNIZmRNZ1I2Q0NTNXM3TlpERXdYejNQVzA1blN6c0VTbjJsZXZ1U1NJYTdGQTJhOV8wQTFBVEtyTXRobGxYdldFQmtLNjU3S0tfREhCaXpBVVJYT1FhWC1EU0MzRll1ME1OSDNDZXZhV1FpOXEyNVROak14dFo4d2pTQzMxR3JoUWk3MjZib1dxekNfdHc?oc=5",
+    "summary": "所罗门群岛与澳大利亚签署条约，以制衡中国在南太平洋地区的影响力。",
+    "pub": "Wed, 25 Nov 2026 06:29:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "哥伦比亚总统抵达卡塔赫纳人质对峙现场",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRTViMmQwMFNsbmdwcklfV20wcWtrS21UbGNvbm1iRW9hUFRyclpfU1l6WjZYaWE1dzc0N1dxUzB2dXhJazc0NTVlTHlNN2FDMThad0ppYVRPZjBaQWNYUjJKR01iUEE4UHVYS3dGcW9UaWVIb05DeTVpcmlfNU5VU3pn?oc=5",
+    "summary": "哥伦比亚总统抵达卡塔赫纳一处超市人质对峙现场。",
+    "pub": "Wed, 25 Nov 2026 05:02:44 GMT",
+    "image": ""
+   },
+   {
+    "headline": "继 AI 之后，欧盟押注量子技术为下一个风口",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tVTNMQ3JPeXhHVklocUMzcjgyTU1pRXJuMnFnd3BrWEFsaTVzaG11MmR0WTBBTVJrTkd0U1pMOGhPWjh6SGxvQXY0MjFwUjF2ckQyRmFZeTQtcGlMeElVUDVhZ2FXMmNhaE1nOVAzcw?oc=5",
+    "summary": "继人工智能之后，欧盟将量子技术押注为下一个重大方向。",
+    "pub": "Wed, 25 Nov 2026 07:05:27 GMT",
+    "image": ""
+   },
+   {
+    "headline": "中国火箭升空执行神舟二十四号任务",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zczdWS3lDLXlWRnRrUFlobG9SUWdiWDRIdDAtYWN1b2RCQ3FreWhoYmhOaTFTNWlneXZpcVB6dWREZzFUdmExY19qeWNMbWlWSnJ6RGhwdmVaNzVoTS1FRWhVaXdrajdCdmdudnk2RQ?oc=5",
+    "summary": "中国火箭升空，执行神舟二十四号载人飞行任务。",
+    "pub": "Wed, 25 Nov 2026 02:20:04 GMT",
+    "image": ""
+   },
+   {
+    "headline": "AI 广告泛滥：礼品是假的，损失是真的",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zWVM0TXd0bjlSZ0FhakEwX2dsNFlhQkNiVlU1SDZnT3pEYXowNVNRTkhFeTVtRGNSbUJDQTA1RGs4RzFfc29GQzJLaFUyWUx0VHhnN1J1R1ZQZi1QVGI1d3VFcVFkbzcyaHpXdUE5OVk5QQ?oc=5",
+    "summary": "AI 生成的虚假礼品广告泛滥，消费者蒙受真实损失。",
+    "pub": "Wed, 25 Nov 2026 02:20:04 GMT",
+    "image": ""
+   },
+   {
+    "headline": "铠侠将展示第三代 XL-FLASH 技术，瞄准 AI 低延迟闪存",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQczI3cS05STRvVWFvSFdrRGZ3dkR6Xy00WUs3U1ZHSnVIamdudTVBWGtsMjR0Wng5dDBodmJZZU11Q3M2TGVWOXd1LVVhNnpQU2I4ZmRzMnZLWWx1Mm9IYkVKNWF5MVNLbERXbl8yZzhHRllGaUMzUkF3UGtaUkt4OFVIUE9Wb3RfOWlaaDR1TGZOWDFJN1lWTDhtUW53c2REWXlXeERxTXZBeXVIZklQM19R?oc=5",
+    "summary": "铠侠将在论坛上展示第三代 XL-FLASH 技术，这是一种面向 AI 的下一代低延迟、高性能闪存。",
+    "pub": "Wed, 25 Nov 2026 04:03:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "毛里求斯阳光海滩之外：流浪狗成患",
+    "url": "https://www.nytimes.com/2026/11/25/world/africa/maritius-stray-dogs.html",
+    "summary": "毛里求斯是非洲南部热门旅游目的地，如今流浪狗泛滥，越来越多居民被追咬，不堪其扰。",
+    "pub": "Wed, 25 Nov 2026 20:40:27 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/19/multimedia/00int-mauritius-dogs-dispatch-promo-bltj/00int-mauritius-dogs-dispatch-promo-bltj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "匈牙利公开秘密警察档案，互相指认开始",
+    "url": "https://www.nytimes.com/2026/11/25/world/europe/hungary-threw-open-its-secret-police-files-let-the-finger-pointing-begin.html",
+    "summary": "共产主义时代的档案揭露了让匈牙利留在苏联轨道内的庞大线人网络，但这些档案有多可靠？",
+    "pub": "Wed, 25 Nov 2026 05:01:14 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-hungary-files-01-khpb/25int-hungary-files-01-khpb-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "南非总统获缓刑，「农场门」弹劾调查被驳回",
+    "url": "https://www.nytimes.com/2026/11/25/world/africa/south-africa-ramaphosa-farmgate.html",
+    "summary": "法院驳回了一份报告，该报告称拉马福萨可能试图掩盖超过 50 万美元现金被盗一事。",
+    "pub": "Wed, 25 Nov 2026 16:22:17 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-safrica-ramaphosa-klqh/25int-safrica-ramaphosa-klqh-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "伊朗盟友如何在也门战争中占得上风",
+    "url": "https://www.nytimes.com/2026/11/25/world/middleeast/yemen-houthis-war-government-losses.html",
+    "summary": "伊朗支持的胡塞武装连连得手，在与沙特及其也门盟友的不对称战争中夺取战略要地。",
+    "pub": "Wed, 25 Nov 2026 13:59:32 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25int-Yemen-assess-promo/25int-Yemen-assess-vhjk-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "利比亚武装威胁报复乌克兰袭击俄舰",
+    "url": "https://www.nytimes.com/2026/11/25/world/middleeast/libya-ukraine-russia-haftar.html",
+    "summary": "控制利比亚东部的武装称，乌克兰在利比亚海岸外的无人机袭击造成两名利比亚海军军官死亡。",
+    "pub": "Wed, 25 Nov 2026 19:02:50 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/23/multimedia/25int-libya-ships-ppal/23int-ukraine-libya-01-wljg-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "瑞士游客在喀麦隆被大象袭击身亡，多名英美游客受伤",
+    "url": "https://www.theguardian.com/environment/2026/nov/25/swiss-tourist-killed-british-americans-injured-elephants-cameroon",
+    "summary": "据报道，在伦敦工作的保险业高管 Alain Throo 在喀麦隆山国家公园附近徒步时被大象顶伤后身亡。",
+    "pub": "Wed, 25 Nov 2026 14:03:18 GMT",
+    "image": "https://i.guim.co.uk/img/media/0037435f5e4355439978ba1d085c0c33ea095d64/1338_0_3037_2429/master/3037.jpg?width=140&quality=85&auto=format&fit=max&s=5ffd772f7a004b2de0f383e39d53a0b3"
+   },
+   {
+    "headline": "斯里兰卡庇护寻求者被英国遣送至斯威士兰后自杀",
+    "url": "https://www.theguardian.com/uk-news/2026/nov/25/sri-lanka-asylum-seeker-convicted-sexual-assault-uk-kills-himself-eswatini",
+    "summary": "因性侵定罪被拒入境后，Peramalya 被送往非洲一个他毫无关联的国家。",
+    "pub": "Wed, 25 Nov 2026 11:28:05 GMT",
+    "image": "https://i.guim.co.uk/img/media/9e08eeab0ec12cf5f7ba59ef8c7028f6affd5184/104_0_1840_1472/master/1840.jpg?width=140&quality=85&auto=format&fit=max&s=d2fbfc2ed05af5ebc82e287cb5f899e2"
+   },
+   {
+    "headline": "泄露数据显示，莫斯科扶持马里军政府期间 300 多名俄人丧生",
+    "url": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data",
+    "summary": "记录显示三年内马里有 349 人死亡，也揭示了俄罗斯在非洲其他地区的军事活动。",
+    "pub": "Tue, 24 Nov 2026 16:00:50 GMT",
+    "image": "https://i.guim.co.uk/img/media/10e1ca6b5f3fb26e97a3db600a8ac46bde25afdf/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=847839bf6f4eb8b97ad9053e00a60478"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "大浪与「国王潮」袭击加州海岸",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/king-tides-and-big-waves-batter-coastal-california?traffic_source=rss",
+    "summary": "厄尔尼诺驱动的风暴带来大浪潮，袭击美国西海岸。",
+    "pub": "Wed, 25 Nov 2026 23:20:03 +0000",
+    "image": ""
+   },
+   {
+    "headline": "马伦建功，罗马逼平伤兵满营的巴黎圣日耳曼",
+    "url": "https://www.aljazeera.com/sports/2026/11/25/malen-and-roma-deny-injury-hit-psg-in-champions-league-draw?traffic_source=rss",
+    "summary": "欧冠卫冕冠军巴黎圣日耳曼被罗马 2:2 逼平，伤病困扰的阵容举步维艰。",
+    "pub": "Wed, 25 Nov 2026 22:41:46 +0000",
+    "image": ""
+   },
+   {
+    "headline": "冬季降雨威胁加沙 1000 处避难所，市政部门警告",
+    "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn?traffic_source=rss",
+    "summary": "加沙各市政部门称约 20 万顶帐篷需要更换，欧盟敦促以色列重新开放所有过境点。",
+    "pub": "Wed, 25 Nov 2026 21:03:51 +0000",
+    "image": ""
+   },
+   {
+    "headline": "性侵丑闻后，美国教育部调查弗吉尼亚州学校",
+    "url": "https://www.aljazeera.com/news/2026/11/25/us-education-department-probes-virginia-schools-after-sexual-abuse-scandal?traffic_source=rss",
+    "summary": "弗吉尼亚州学校因虐待事件曝光及工作人员背景审查普遍失职而面临审查。",
+    "pub": "Wed, 25 Nov 2026 20:52:32 +0000",
+    "image": ""
+   },
+   {
+    "headline": "欧洲抗议潮背后是什么？",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/11/25/whats-behind-europes-protests?traffic_source=rss",
+    "summary": "欧洲与英国的抗议与劳工纠纷正在增加。",
+    "pub": "Wed, 25 Nov 2026 20:30:22 +0000",
+    "image": ""
+   }
+  ]
+ }
+]

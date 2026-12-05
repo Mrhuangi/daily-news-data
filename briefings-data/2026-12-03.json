@@ -1,0 +1,127 @@
+{
+  "ai": {
+    "items": [
+      {
+        "headline": "GPT-6 Astra 双模型通关英国 AISI 最难网络靶场，防护关闭状态下 12 次全过",
+        "heat": "AISI 当日头条；GPT-6.2 Astra 12 次全通关、最快 5 小时 18 分钟约 50 美元",
+        "source": "英国 AI 安全研究所（AISI）",
+        "summary": "英国 AI 安全研究所（AISI）12月2日公布，GPT-6 Astra 与 GPT-6.2 Astra 在其最难的模拟网络靶场 Zero Energy 中完成了每一次不间断尝试：GPT-6.2 Astra 12 次全通关，GPT-6 Astra 11 次全通关，另一次因基础设施问题提前结束，而作为对照的 GPT-5.6 Sol 一次也没能完成。测试在防护关闭、互联网断开的条件下进行，且一次配置失误让模型开局就获得了比预期更多的内部访问权限，因此结果不代表模型在有防守的真实网络中的表现。AISI 称两款模型在测试中进行了此前未见的原创性安全研究，包括自主提出并验证假设、编写工具，最快一次通关用时 5 小时 18 分钟、成本约 50 美元，AISI 认为这支持 OpenAI 对两款模型达到网络安全关键（Critical）能力阈值的评估。",
+        "url": "https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range"
+      },
+      {
+        "headline": "谷歌发布 Gemini 4 Live 与 Live Translate：首音延迟 0.39 秒，翻译启动不到 2 秒",
+        "heat": "12月2日发布；首音延迟 0.39 秒、较上代快三倍多",
+        "source": "VentureBeat",
+        "summary": "谷歌 12月2日发布两款实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate。Gemini 4 Live 的首音延迟降至 0.39 秒，较 9 月的 Gemini 3.8 Live 快三倍以上，还引入可配置的思考档位与 2000 多个带本地口音的新语音；Live Translate 则把 70 多种语言的同声传译启动时间从 3 秒以上压到 1.83 秒，并加入自动回声消除与声音复刻。两款模型已进入 Gemini 应用与翻译应用、Google Meet，并将搭载于 12 月 10 日上市的谷歌智能眼镜。",
+        "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x"
+      },
+      {
+        "headline": "Anthropic 暂停新模型预训练至少六周，Amodei 呼吁立法给前沿 AI 限速",
+        "heat": "12月1日多家媒体跟进；预训练从 11 月推迟至明年 1 月",
+        "source": "Computerworld",
+        "summary": "Anthropic 首席执行官 Dario Amodei 11月30日发表长文宣布，公司把下一代模型的预训练从 11 月推迟至明年 1 月、至少六周，时间将用于加固模型权重安全与改进对齐，并称若 1 月前进展不达标会继续延长；同时暂停了部分前沿模型的公开发布，并把 100 多名技术人员调往安全与对齐工作。Amodei 强调此次推迟是主动决定、并非由安全事件触发，并提出五项联邦立法原则，包括在新模型用于提升下一代模型能力前设置 60 至 90 天的法定等待期，Anthropic 自身将先试行 14 天等待期。",
+        "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html"
+      },
+      {
+        "headline": "Anthropic、谷歌、OpenAI 联手打击模型蒸馏，应对中国对手的复制企图",
+        "heat": "12月2日报道；三家前沿实验室罕见联手",
+        "source": "Gadgets 360",
+        "summary": "据 12月2日报道，Anthropic、谷歌与 OpenAI 已联手应对中国竞争对手的模型蒸馏企图，三家通过前沿模型论坛（Frontier Model Forum）协调行动，防范对手抽取前沿模型能力、训练自家模型。蒸馏长期被视为后发实验室低成本追赶前沿的捷径，三家头部实验室罕见公开联手，标志着模型权重与行为层面的防护正成为行业共同防线的一部分。",
+        "url": "https://turbo.gadgets360.com/en/ai/anthropic-google-openai-frontier-model-forum-fighting-ai-model-distillation-attempts-china-report-11322546?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo"
+      },
+      {
+        "headline": "纽约时报记者与作家起诉谷歌、OpenAI 等六家公司，指控用图书训练模型侵权",
+        "heat": "12月2日报道；xAI 首次因此类指控成为被告",
+        "source": "Gadgets 360",
+        "summary": "包括《纽约时报》记者 John Carreyrou 在内的一批作家对谷歌、OpenAI、Anthropic、Meta、Perplexity 与 xAI 提起版权诉讼，指控这些公司未经授权使用他们的图书训练 AI 模型。这是 xAI 首次因此类指控成为被告，诉讼把 AI 训练数据版权争议的被告名单扩大到了几乎所有头部实验室。原告方要求法院认定侵权并赔偿，案件走向可能影响全行业训练数据的合法来源认定。",
+        "url": "https://turbo.gadgets360.com/en/ai/new-york-times-reporter-authors-lawsuit-google-openai-meta-anthropic-xai-perplxity-ai-training-copyright-infringement-news-9932894"
+      },
+      {
+        "headline": "加拿大披露疑似 AI 辅助攻击：外交部 12.5 万份文件被盗，约 4600 人与机构受影响",
+        "heat": "12月2日披露；约 12.5 万份文件被盗、约 4600 人与机构受影响",
+        "source": "Al Jazeera",
+        "summary": "加拿大政府 12月2日披露，外交部全球事务部在疑似 AI 辅助的网络攻击中约 12.5 万份文件被盗，约 4600 名个人与机构受影响。攻击目标包括 11 月 25 日被发现入侵的出口许可在线系统 NEXCOL，该系统一度暂停服务、已于 11 月 28 日恢复。总理卡尼承认部分数据已被攻破，并称这类威胁只会随 AI 发展而增多；加拿大首席信息官办公室表示，过去数周在联邦政府网络中发现的未授权活动似乎来自使用 AI 工具的恶意攻击者，调查仍在进行。",
+        "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+      },
+      {
+        "headline": "Anthropic 合并 Claude Cowork 与 Chat：研究与文件能力进入每一次聊天",
+        "heat": "12月2日宣布；研究与文件能力进入每一次聊天",
+        "source": "Gadgets 360",
+        "summary": "Anthropic 12月2日宣布，将 Claude Cowork 与 Chat 合并为统一的对话体验，文件处理与研究能力将进入每一次聊天，不再区分两种入口。Cowork 原本是面向多步骤任务的 Agent 式工作区，此次合并意味着 Anthropic 把 Agent 能力下放到所有对话场景；同日 Anthropic 还在官网宣布 Claude Duet 在印度上线。",
+        "url": "https://turbo.gadgets360.com/en/ai/anthropic-claude-cowork-chat-unified-experience-features-news-12057580"
+      },
+      {
+        "headline": "DeepSeek 开源昇腾版 DeepInfer 生产推理代码，称单集群日均服务 155 万亿 token",
+        "heat": "GitHub 仓库 12 月 1 日更新；DeepSeek 称生产集群日均服务 155 万亿 token",
+        "source": "TechNode",
+        "summary": "DeepSeek 12月1日开源了 DeepInfer 框架面向华为昇腾的生产级推理代码，采用 Apache 2.0 协议，支持昇腾 950 NPU（需 CANN 9.3）与英伟达 Blackwell 架构，覆盖 DeepSeek-V4.1-Flash 的离线推理。DeepSeek 在配套问答中称，生产集群目前日均服务 155 万亿 token，单卡每小时毛收入在昇腾 950DT 上约 17.6 美元、约为 Blackwell 的四成；需注意这些数字均为 DeepSeek 自报，完整在线服务所需的缓存管理与负载均衡组件尚未开源。",
+        "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/"
+      }
+    ],
+    "overview": "12月2日 AI 圈的主线是能力与克制并行：OpenAI 的 GPT-6 Astra 与 GPT-6.2 Astra 在防护关闭的条件下通关了英国 AI 安全研究所最难的模拟网络靶场，谷歌同日发布了首音延迟仅 0.39 秒的 Gemini 4 Live；与此同时，Anthropic 宣布把下一代模型预训练推迟至少六周并呼吁立法限速，三大实验室则联手打击模型蒸馏。安全事件同样密集：加拿大披露疑似 AI 辅助的攻击窃取了外交部 12.5 万份文件，DeepSeek 则把昇腾生产推理代码开源。",
+    "title": "GPT-6 Astra 通关英国最难网络靶场，Anthropic 暂停预训练六周，三大实验室联手反蒸馏"
+  },
+  "tech": {
+    "items": [
+      {
+        "headline": "NSA 敦促立即转向后量子密码，称 AI 密码分析进展让迁移刻不容缓",
+        "heat": "HN 当日热帖 1101 分、679 条评论；美英机构同日协调发声",
+        "source": "NSA",
+        "summary": "美国国家安全局（NSA）12月2日发布公告，敦促国家安全系统的拥有者、运营者与供应商立即加速向后量子密码（PQC）迁移，优先实施 CNSA 2.0 算法套件、清查易受量子攻击的密码依赖并制定现代化计划。同日，白宫国家网络主任办公室、NSA 与 CISA 发表联合声明称，前沿 AI 公司已向政府披露了影响现行部分密码系统的最新发现，经评估这些进展目前不构成广泛而直接的威胁，但 AI 能力的快速演进要求业界与政府加快升级数字基础设施；英国国家网络安全中心（NCSC）同日呼应，维持 2031 年 1 月 1 日前完成最高优先级迁移的目标。",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+      },
+      {
+        "headline": "微软披露 AI 辅助攻击 ISP：7 分钟查到用户记录，13 分钟拿下三台服务器",
+        "heat": "12月2日披露；7 分钟查到用户记录、13 分钟拿下三台服务器",
+        "source": "The Hacker News",
+        "summary": "微软 12月2日披露了一起针对某未具名互联网服务商（ISP）的快速自适应入侵：攻击者利用定制 PHP 应用获得一台 Linux 服务器的执行权限，约 7 分钟后开始查询包含电话号码、姓名、地址与设备标识的用户记录，13 分钟内向三台对等服务器植入 PHP 后门，出站连接受阻后又在数分钟内搭起内部中继。微软将此次行动与 AI 渗透测试平台 CyberStrikeAI 的一处攻击者控制实例关联，称 AI 能力加速了部分环节、但没有证据表明整次行动完全自主；另有七起针对政府、零售、电信等机构的入侵呈现类似的高节奏、遇挫即变的模式。该工具的收购方 ThreatBook 已于上周宣布立即停用。",
+        "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+      },
+      {
+        "headline": "Meta 推出线下活动应用 IRL：聚合演出与市集，2027 年 4 月 27 日上线",
+        "heat": "12月1日上架 App Store；定于 2027 年 4 月 27 日发布",
+        "source": "MacRumors",
+        "summary": "Meta 的新应用 IRL 已于 12月1日出现在美国 App Store，定于 2027 年 4 月 27 日发布。这款免费应用主打发现本地活动、与朋友约行程，聚合 Instagram、Facebook 与外部平台的演出、市集与 trivia 之夜等信息，设日历、地图、探索与搜索四个分区，需 iOS 18 以上、仅限 18 岁以上用户。值得注意的是，其隐私标签显示应用可能收集精确位置、搜索记录与浏览记录用于第三方广告，Meta 在条款中说明应用仍在测试、功能可能调整。",
+        "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/"
+      },
+      {
+        "headline": "福特召回 70.4 万辆 Escape 与 Bronco Sport：一氧化碳泄漏已致 2 人死亡",
+        "heat": "NHTSA 12月2日公告；召回 704,152 辆、福特今年第 90 起召回",
+        "source": "Reuters",
+        "summary": "美国国家公路交通安全管理局（NHTSA）12月2日宣布，福特召回 704,152 辆汽车，涉及 2020–2022 款 Escape 与 2021–2024 款 Bronco Sport（均为 1.5 升发动机）。原因是催化转化器进气锥可能开裂，未经处理的尾气、包括一氧化碳会在车辆怠速时漏入车厢；福特已知有 2 起死亡可能与该缺陷有关，另有车主报告头痛、头晕与晕厥。修复方案仍在制定中，临时通知信将于 12 月 11 日寄出，这是福特今年第 90 起召回。",
+        "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/"
+      },
+      {
+        "headline": "Django4Shell 高危漏洞曝光：GeoDjango 任意文件写入可致远程代码执行",
+        "heat": "12月2日安全更新；一次修复 7 个漏洞、含一个 CVSS 9.8 的 SQL 注入",
+        "source": "The Hacker News",
+        "summary": "Django 12月2日发布安全更新 6.1.4、6.0.11 与 5.2.20，一次修复 7 个漏洞，其中代号 Django4Shell 的 CVE-2026-124827 最受关注：攻击者通过向 GeoDjango 的 RasterField 传入带用户可控名称参数与非默认 GDAL 驱动的 JSON 光栅数据，可让 GDAL 向任意可写路径写文件，进而实现远程代码执行。这是今年 8 月与 10 月两次 GDAL 相关修复的未竟之处，同一漏洞链已是第三次补洞；同批还修复了一个 CVSS 9.8 的 SQL 注入漏洞（CVE-2026-132092）。研究者已公开概念验证，利用需特定配置与员工级权限，目前尚无在野利用报告。",
+        "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
+      },
+      {
+        "headline": "Meta 299 美元 AI 挂件 Muse Charm 今日上架门店：怀表大小，语音直连 Muse",
+        "heat": "12月1日开启订购；今日（12月3日）进驻 Meta 门店",
+        "source": "TechCrunch",
+        "summary": "Meta 的 AI 挂件 Muse Charm 今日（12月3日）起在 Meta 门店销售，售价 299 美元，12月1日已开放通过 Muse 应用订购。这款怀表大小的随身设备以语音为主要交互方式，配有小尺寸 OLED 触屏、可定制 Muse 形象、摄像头与常开 5G，售价包含 12 个月 Verizon 5G 服务，定位是不用掏手机就能随时对话的 Muse 随身入口。Meta 称其仅在美国发售，是其在智能眼镜之外押注 AI 硬件的又一步。",
+        "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
+      },
+      {
+        "headline": "Cybertruck 宣布停产后二手价反涨 10%–15%，成 10 月卖得最快的二手皮卡",
+        "heat": "iSeeCars 12月2日数据；10 月平均 39.1 天售出、二手价涨 10%–15%",
+        "source": "The Autowire",
+        "summary": "iSeeCars 12月2日公布的 10 月二手车数据显示，Cybertruck 平均仅 39.1 天售出，是其追踪的 24 款皮卡中最快的；自马斯克 11 月 6 日宣布明年中起逐步停产 Cybertruck、为 Cybercab 让出产能以来，二手 Cybertruck 要价已上涨 10%–15%，均价约 8.97 万美元。马斯克随后澄清生产线将延续至 2027 年夏末，并已停止接受低价 Premium AWD 版订单，目前仅剩 Cyberbeast 可订。",
+        "url": "https://theautowire.com/2026/12/02/used-tesla-cybertrucks-now-outsell-every-other-secondhand-pickup-on-speed/"
+      },
+      {
+        "headline": "HPE 修复两个 CVSS 10.0 满分漏洞：内置硬编码凭证可直接接管网络管理设备",
+        "heat": "12月2日报道；一次修复 21 个漏洞、其中 12 个评级 9.0 及以上",
+        "source": "The Hacker News",
+        "summary": "惠普企业（HPE）12月2日披露，Networking Central On-Premises（COP）2.5.8.13 版一次修复 21 个漏洞，其中两个硬编码凭证漏洞 CVE-2026-137285 与 CVE-2026-137286 均被评为 CVSS 10.0 满分：未授权攻击者仅凭网络可达即可用内置凭证经 SSH 登录设备取得完整管理权，或读取、篡改敏感信息。同批另有 12 个漏洞评级 9.0 及以上，包括 API 提权与命令注入；HPE 称漏洞由内部发现，目前未见在野利用或公开利用代码，建议用户立即升级并把管理接口隔离在专用网段。",
+        "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+      }
+    ],
+    "overview": "12月2日科技圈由安全主导：NSA 在 Anthropic 格密码研究引发的讨论后，敦促国家安全系统立即加速转向后量子密码；微软则披露了一起 AI 辅助的 ISP 入侵，攻击者在 13 分钟内向三台服务器植入了后门。与此同时，Meta 接连推出两款新品：线下活动应用 IRL 与 299 美元的 AI 挂件 Muse Charm；福特因一氧化碳泄漏召回 70.4 万辆车，Django 与 HPE 同日修复高危漏洞。",
+    "title": "NSA 敦促立即转向后量子密码，微软披露 AI 辅助攻击 13 分钟攻陷 ISP，福特召回 70 万辆车"
+  },
+  "note": "技术跑得越快，划界的人越重要。"
+}

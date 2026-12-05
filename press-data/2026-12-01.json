@@ -1,0 +1,302 @@
+[
+  {
+    "outlet": "BBC",
+    "outlet_zh": "英国广播公司",
+    "items": [
+      {
+        "headline": "西班牙右翼寻求组阁，首相因败选辞去党首",
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "summary": "费霍领导的人民党若与反移民的 Vox 合作，有望获得多数席位。",
+        "pub": "Mon, 30 Nov 2026 15:46:43 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
+        "headline": "前总统杜特尔特出庭受审，对反人类罪指控不认罪",
+        "url": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+        "summary": "菲律宾前总统被控在禁毒行动中犯下三项谋杀与谋杀未遂罪。",
+        "pub": "Mon, 30 Nov 2026 17:12:42 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
+        "headline": "爱沙尼亚关闭与俄罗斯边境，跨境家庭进退两难",
+        "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+        "summary": "出于国家安全考虑，爱沙尼亚已关闭与俄罗斯的公路与行人过境点至少六个月。",
+        "pub": "Mon, 30 Nov 2026 22:03:24 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+      },
+      {
+        "headline": "联合国近东救济工程处负责人：以色列新政府是重启机会",
+        "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+        "summary": "负责人表示，允许所谓国际稳定部队先遣队进入加沙的试点项目若操作得当可以奏效。",
+        "pub": "Mon, 30 Nov 2026 18:41:40 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
+      },
+      {
+        "headline": "黎巴嫩逮捕叙利亚前将军，涉化学武器袭击",
+        "url": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+        "summary": "巴萨姆·哈桑曾主管叙利亚化学武器计划，是被推翻的总统阿萨德的高级顾问。",
+        "pub": "Mon, 30 Nov 2026 19:37:09 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+      }
+    ]
+  },
+  {
+    "outlet": "CNN",
+    "outlet_zh": "美国有线电视新闻网",
+    "items": [
+      {
+        "headline": "民主党高层指责共和党把关键委员会排除在黄仁勋听证会之外",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11LUlOXzBHNTJXRmliU0hsVWxaY2xDZjlHbGQzdHFzY1BEdHRPdGVJV1BySUQ5UlNlRVNXdVJ4MkhKQ3YySjVRMDdYUFhtbUJLS0toOV9KU29FZFlKMWNCbFpodVlDdDAtRkRXZ0NmTWdZcTREYVlj?oc=5",
+        "summary": "民主党高层愤怒指责共和党把关键委员会排除在黄仁勋作证的听证会之外。",
+        "pub": "Mon, 30 Nov 2026 20:00:12 GMT",
+        "image": ""
+      },
+      {
+        "headline": "野马队防守线教练贾马尔·凯恩去世，年仅46岁",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yd2hfQ0lZbHVnM25yYmhzeXZxblRGTTAxUlhNNVdEcG1CNy01WXBJQTd2eXJ3Zkt2UU5XT2pJQ2had3JvVDFIa3Z2bGlVUWhhSG1MOEFPbHpLNDNuNnZpV3pIVThIamRBbjFYaUw5aw?oc=5",
+        "summary": "球队称，野马队防守线教练贾马尔·凯恩去世，年仅46岁。",
+        "pub": "Mon, 30 Nov 2026 20:31:04 GMT",
+        "image": ""
+      },
+      {
+        "headline": "特朗普最新动作：想把一个词组列入禁用",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdzI4Mmh1bmJTMjA4ZFpTZU83X1I1eTJCUG5FcHNXZWc0SkRHVDM4eDJmTXVvTXNEUDg5RGZtc1NmUXZybUkwTnhSSko4Q3NmNlp6bHlhQklhVmpERWUzTzVKTWRLalFXNFM5VlktaEhfN2xmTVFXNEc2OWlfMDJSUUxkZjJUQQ?oc=5",
+        "summary": "特朗普在最新举动中，实际上想禁止使用一个词组。",
+        "pub": "Mon, 30 Nov 2026 18:00:59 GMT",
+        "image": ""
+      },
+      {
+        "headline": "Anthropic 暂停发布先进 AI 模型以提升安全性",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObEhXU0xtYXBLWWdOLVlSbjVLdDFMNGljNDNISVhtNlhNcHhqRXVQa2Rpd1oyUmlpVG5HY1hyOWVleDdoZlMxdnlObFRfMjZvLTFSMERaOU96UVdiNVpycmhuOVlXRnBwbnQxajNvanlTUGZ4VkNaZFBBbUxPY1JYUnR3UQ?oc=5",
+        "summary": "Anthropic 正在暂停发布先进 AI 模型，以改进安全性。",
+        "pub": "Mon, 30 Nov 2026 16:47:07 GMT",
+        "image": ""
+      },
+      {
+        "headline": "白宫公布梅拉尼娅的圣诞装饰",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk0ydTJCYngxdVFaeGhoV0hacG91b2dFVWx0NHpIVGJKUmx6eGM3ZGRlM3o2eExLN2FoQmNDMFR1ZlJzSDh2OTdoOGNONUlnYlR1Z0pvMVV0QWF6bk1saDZJYWEtVWVERklmNDM4U0tpTnFQSHM3SmpRdUZ3djZwS01EMG9RNTBwb0hfaGpfUEZ6Zw?oc=5",
+        "summary": "白宫公布了梅拉尼娅·特朗普的圣诞装饰。",
+        "pub": "Mon, 30 Nov 2026 16:19:53 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "Reuters",
+    "outlet_zh": "路透社",
+    "items": [
+      {
+        "headline": "独家：俄货船疑在埃及海岸沉没",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ3RqWEdfWjBmVFFoMng1bm5mQnZmMUlqMFgydjZsUk9tLXQ4UjhLTmliVEZDc3RCaWV4T09FMEhkYjNneUYtYjY0NWFGMGlSdkh5T2FHYUdkM3VnaS1hUk9zVVl2cTYwTmU4X2tkZDFGU2NDazlTc2dhWFZPRGF3NlJMSUxIWlBUaEl2MjZYYTgtVU1OeEFzc3pXTTRPYndXODhlQ2tZRDZhZHo3SDhvOGZCaldvM0k?oc=5",
+        "summary": "三名消息人士称，一艘俄罗斯货船可能已在埃及海岸沉没。",
+        "pub": "Mon, 30 Nov 2026 20:20:26 GMT",
+        "image": ""
+      },
+      {
+        "headline": "委内瑞拉回流人数十年来首超外流",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT2hoNEdUMkVsZjYxOEdFT2pOVFB2RVAwaVhOUy0zeHMwbEgyNW83V09sWVNNUEEwMTRxVmJtdmNkc3VFcmo5cG1OXzlTdDNMOHdlbHJHUGdReVp3OXd5QjNpcktwdDhhR0VaMHNnbkFJZDlLUUh4aXFNMTVCU2UtQzRYdkhmOHVEZzJNLTJsd0NwYTZzOXdQU0tFOVdVN2JFS1VqV3hELWIyMTZLUXg5R1VDbGFKYm9qNjg5Uw?oc=5",
+        "summary": "国际移民组织负责人表示，委内瑞拉回国人数十年来首次超过出国人数。",
+        "pub": "Mon, 30 Nov 2026 22:55:11 GMT",
+        "image": ""
+      },
+      {
+        "headline": "美国发布提示称中国经商风险上升",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+        "summary": "美国发布提示，称在中国经商的风险正在上升。",
+        "pub": "Mon, 30 Nov 2026 22:32:24 GMT",
+        "image": ""
+      },
+      {
+        "headline": "美国移民法官裁定乔治城大学亲巴勒斯坦学者可被驱逐",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd3dyTjdyTUNuSlZWNHJ2dkpzMGZYemU2MFFZSHlpVFE0aGNQX3VwV1UtcmFFOFZwVDFYcXFwR2QzbEU1aWhBMHBxUFNhdVV0UVNuTXQtQ3RmSmlpaUpjWFY2T05vQTFyQ2J6NGxVU0lSMmhuTGhpaDMyY0wxOVpjS29BVFAwSEswaERtRDU4SEdqaVlqTGptQkc2dnQ1QTlRNkl2NXZlcGJ0UXQ1amZLOUM1ajMxUzQtSkJXTzRZZjNBQUNhX24zYXZn?oc=5",
+        "summary": "移民法官裁定，乔治城大学亲巴勒斯坦学者巴达尔·汗·苏里可以被驱逐出境。",
+        "pub": "Mon, 30 Nov 2026 20:44:12 GMT",
+        "image": ""
+      },
+      {
+        "headline": "泽连斯基与北约最高指挥官讨论安全保障",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQVJ4VzZ4cjg3SHRoNklrbXROTl8yVk44SjQ2a1RrdDRSWUN4aHRQNFExcDBodTM5c2ZKcVNCMGZqTG94XzF0RV9BN3NvdElxVzJkWWpFVjN2U3lkdDBSQWxpcmN5MVFFQXBEeXF4U29ENTJadjlpMS05U2JaaldmM0R0RHl0Qi1nbC1tNE9PNA?oc=5",
+        "summary": "乌克兰总统泽连斯基与北约最高指挥官讨论了安全保障问题。",
+        "pub": "Mon, 30 Nov 2026 22:26:08 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "AP",
+    "outlet_zh": "美联社",
+    "items": [
+      {
+        "headline": "6.8级强震袭击墨西哥南部，暂无损失报告",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
+        "summary": "6.8级强震袭击墨西哥南部，目前暂无损失报告。",
+        "pub": "Mon, 30 Nov 2026 18:24:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "缅甸校车坠入山谷，24名师生遇难",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONXBzOTJtWGpkVjJSZU9oc0JzNmtzcllfWG52RVNWbi1mQXV2MDJmWlY2ZUhtUzNvS1RYSTlIY2lNa1kwQ1AxaUR1M1dUTVBzdTFRRndOUjd6YWp6T3pNQVBDZGpPa2tLZ1B1Q2szeVREd1d1LS1TWHdjRldHUnFSeW9URQ?oc=5",
+        "summary": "一辆载有师生出游的大巴在缅甸坠入山谷，造成24名学生和工作人员死亡。",
+        "pub": "Mon, 30 Nov 2026 08:04:40 GMT",
+        "image": ""
+      },
+      {
+        "headline": "法官暂缓胡德堡枪击案凶手哈桑本周的死刑",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5",
+        "summary": "法官暂缓了尼达尔·哈桑本周的死刑执行，他于2009年在得州胡德堡枪杀13人。",
+        "pub": "Mon, 30 Nov 2026 22:45:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "SAT 运营机构称部分学生账号遭黑客入侵",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGhKYzRUUUxhQU9sZU5FQVdvZ1pVYlpfTXFJX2RYbFZ2Skg3Ml9rbW4yMWg2bnlCOER6LTUxNENyR3o5SWlHdlBLeWk4UmZqaUxDdlN3UEJjR3RxQldrOUZtOGF0ZHNwYTFkanNzaVI4SGpCV2p6N3BGTkY0NFlnRjJQRGZiMDl1czNjOXV1ZXVQbmxXWnVZSngyckZKSlk?oc=5",
+        "summary": "运营 SAT 的非营利机构表示，部分学生账号遭到黑客入侵。",
+        "pub": "Mon, 30 Nov 2026 22:03:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "美联社评出2026年度金曲",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVXNRZk9ya19DQkFwWUdZNWZ3TTRuSWY5eXdVRTNNTG9sZ192WkhGbFAwanB2OEE5Y3lFSDNWa0U4OEZEVlVoLWtoenhtX0FZYW44WDYtell5ZExhSjBNdkNwelJUX29OejUyLXV6TDlSR1VfQklGMnNrb092TU4tWQ?oc=5",
+        "summary": "美联社评出2026年度金曲，《Choosin' Texas》《Spend Dat》等上榜。",
+        "pub": "Mon, 30 Nov 2026 11:00:00 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "AFP",
+    "outlet_zh": "法新社",
+    "items": [
+      {
+        "headline": "新西兰宣布307比5，印度需418分才能赢下第二场测试赛",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcmZ6SHlXT0xMYWZLWWRfa2FwbTc0NlpNajFaMWdlV0w4a3JkX3AtaEpZTUQ0TE43enV0U2c4T0czam5LeXc0Q2hHMUMxRzJEX01KbG4zLWk0SkZ5d2UzR2dTNV9JbTFucVVENlB2Y3RmZlVEc1AyZkVmcFE3YUloMEVLLUM?oc=5",
+        "summary": "新西兰在第二场测试赛中宣布307比5，印度需418分才能取胜。",
+        "pub": "Mon, 30 Nov 2026 02:06:57 GMT",
+        "image": ""
+      },
+      {
+        "headline": "波切蒂诺警告曼联：花钱买不出出路",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWpWcUpZanNaNjJJRGhFT3ZwS0VJZXN3b0RHemFhZDlRSF9WZ2s3cFhGLU90aE9EVEI5cHN1OTZWb3lQRzN3dXZIdzJhUGl2VkJWcUY4bzR3bERnb1p6Q3BaV3JzY3N4cFI3VTBZdE92WVUwZU43VVQ5OXpSb1lneDNwbzBFVWZIdnBaR05FOUw?oc=5",
+        "summary": "波切蒂诺警告曼联，靠花钱无法摆脱困境。",
+        "pub": "Mon, 30 Nov 2026 17:17:30 GMT",
+        "image": ""
+      },
+      {
+        "headline": "Megaport 将收购 Aryaka，拓展企业边缘平台",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNLXU2TEVob3JkV0xKb2UxaTkzRUxVV1diYV9DeXdDRnBlNF9iTkltb3drMHM0Z0JNRndfZW1MbDQtRDktY3dsTHNKQ3BhN3RiMUNZWlZNeFprek9DbGN2SDFFNnFfVE10Q2pVSWhqTmhkcFJ5bjMxTnZQdkJLUVJKUmt1NnBUVzg1SkJwbHl1aUpIdUZvS1BZejNNOGNOUFB5dHdqRy1ndHdRNE9v?oc=5",
+        "summary": "Megaport 将收购 Aryaka Networks，以拓展其企业边缘平台。",
+        "pub": "Mon, 30 Nov 2026 13:54:00 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "The New York Times",
+    "outlet_zh": "纽约时报",
+    "items": [
+      {
+        "headline": "以黎冲突之下，黎巴嫩人的生活仍在继续",
+        "url": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+        "summary": "黎巴嫩人以坚忍著称，但经历又一年的冲突后，许多人已对日常生活的苦难与恐惧感到精疲力竭。",
+        "pub": "Mon, 30 Nov 2026 20:32:26 +0000",
+        "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "我们离第三次世界大战比想象中更近吗？",
+        "url": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+        "summary": "世界正日益陷入战争，地区冲突合并、大国直接对抗的风险正在上升。",
+        "pub": "Mon, 30 Nov 2026 10:00:32 +0000",
+        "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "欧洲左翼再受打击，瑞典组建中右政府",
+        "url": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+        "summary": "中左翼政党联盟在9月大选中赢得更多选票，但内部分歧使其中右政府得以组建。",
+        "pub": "Mon, 30 Nov 2026 19:29:42 +0000",
+        "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-sweden-government-01-zwvq/30int-sweden-government-01-zwvq-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "金正恩为何访华，习近平能得到什么？",
+        "url": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+        "summary": "朝鲜领导人仍严重依赖北京，而习近平可借此成为金正恩与特朗普之间的桥梁。",
+        "pub": "Mon, 30 Nov 2026 16:05:33 +0000",
+        "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-china-01-qvjl/01int-nkorea-china-01-qvjl-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "学位被剥夺后，土耳其总统候选人在狱中再拿一个学位",
+        "url": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
+        "summary": "土耳其政府吊销了前伊斯坦布尔市长的学位，使其无法挑战埃尔多安，于是他又拿了一个。",
+        "pub": "Mon, 30 Nov 2026 17:29:07 +0000",
+        "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-turkey-opposition-01-tkcb/30int-turkey-opposition-01-tkcb-mediumSquareAt3X.jpg"
+      }
+    ]
+  },
+  {
+    "outlet": "The Guardian",
+    "outlet_zh": "卫报",
+    "items": [
+      {
+        "headline": "索马里秘密空袭致平民死亡，涉阿联酋与美国",
+        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+        "summary": "卫报调查发现，阿联酋在与美国共用的空军基地发动未公开空袭，目标为伊斯兰国武装，疑似造成无辜平民死亡。",
+        "pub": "Mon, 30 Nov 2026 05:00:30 GMT",
+        "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc"
+      },
+      {
+        "headline": "马查多呼吁800万委内瑞拉侨民回家帮忙",
+        "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+        "summary": "委内瑞拉主要反对派领袖玛丽亚·科丽娜·马查多呼吁数百万同胞回国，共建国家未来。",
+        "pub": "Mon, 30 Nov 2026 19:51:44 GMT",
+        "image": "https://i.guim.co.uk/img/media/a362e8ff49e5db9360c164bbd9f8e63ca5992401/377_0_3767_3013/master/3767.jpg?width=140&quality=85&auto=format&fit=max&s=8033c5d29359a26bca70cd3a3ae3259a"
+      },
+      {
+        "headline": "偷 Meta 眼镜的小偷录下自己的脸，加拿大警方称",
+        "url": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+        "summary": "加拿大警方表示，一名涉嫌偷走智能眼镜的男子因录下自己的脸而暴露。",
+        "pub": "Mon, 30 Nov 2026 18:21:19 GMT",
+        "image": "https://i.guim.co.uk/img/media/14b50de35fcbd232b9a04e57dbccf3f6b3f73e59/0_34_1208_966/master/1208.jpg?width=140&quality=85&auto=format&fit=max&s=66884240f5ae1c1860c3fd610e487990"
+      }
+    ]
+  },
+  {
+    "outlet": "Al Jazeera",
+    "outlet_zh": "半岛电视台",
+    "items": [
+      {
+        "headline": "世界杯球场如何变身全新场馆",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+        "summary": "多哈的贾努布体育场即将创造体育历史。",
+        "pub": "Mon, 30 Nov 2026 22:21:39 +0000",
+        "image": ""
+      },
+      {
+        "headline": "九国签署章程，成立全球首家防务银行",
+        "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+        "summary": "在加拿大的推动下成立的这家防务银行，已获得约40亿美元资金，用于成员国之间的防务项目。",
+        "pub": "Mon, 30 Nov 2026 21:07:11 +0000",
+        "image": ""
+      },
+      {
+        "headline": "波兰总统否决放宽堕胎限制的提案",
+        "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+        "summary": "相关法案本将允许在胎儿异常情况下堕胎，并将协助堕胎合法化。",
+        "pub": "Mon, 30 Nov 2026 20:54:48 +0000",
+        "image": ""
+      },
+      {
+        "headline": "肯尼亚保育人士被捕，搜查发现枪支、象牙与兽皮",
+        "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+        "summary": "奥佩杰塔保护区表示，首席执行官贾斯汀·希思将在调查期间卸任。",
+        "pub": "Mon, 30 Nov 2026 20:38:40 +0000",
+        "image": ""
+      },
+      {
+        "headline": "德意提醒乌克兰：利比亚与波罗的海遭袭后勿扩大战争",
+        "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+        "summary": "欧洲国家重申支持基辅，但表示担心与俄罗斯的冲突进一步升级。",
+        "pub": "Mon, 30 Nov 2026 19:50:30 +0000",
+        "image": ""
+      }
+    ]
+  }
+]

@@ -1,0 +1,309 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "以色列看守总理与反对派领袖商谈分歧，未安排后续会谈",
+    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "summary": "看守总理内塔尼亚胡与反对派领袖艾森科特试图弥合双方之间的“重大分歧”。",
+    "pub": "Sun, 29 Nov 2026 14:47:03 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png"
+   },
+   {
+    "headline": "杜特尔特受审将重揭菲律宾血腥禁毒战的记忆",
+    "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    "summary": "这场审判为数千名禁毒行动受害者带来自杀戮开始以来一直被拒绝的追责机会。",
+    "pub": "Sat, 28 Nov 2026 23:14:55 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+   },
+   {
+    "headline": "台湾在野党守住台北市长席位",
+    "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "summary": "执政的民进党则在其他被视为在野党大本营的地区获胜。",
+    "pub": "Sun, 29 Nov 2026 02:17:31 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+   },
+   {
+    "headline": "瑞士投票放宽严格的武器出口规定",
+    "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "summary": "此举将允许向 36 个西方国家出售武器，即使这些国家正处于战争状态，但反对者警告这会威胁瑞士的中立地位。",
+    "pub": "Sun, 29 Nov 2026 14:09:46 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "胡塞武装称袭击沙特天然气设施与吉达港",
+    "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "summary": "袭击之际，沙特主导的联军称其打击了胡塞武装控制的也门拉斯伊萨港。",
+    "pub": "Sun, 29 Nov 2026 21:25:49 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "保守派赢得西班牙大选，但需极右翼支持才能组阁",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQW14WkJsYUN5WGJLNGFGQjBRa2h0ckRHSEVla291UlNsQWhTOExFN3JHdnpnbmI1NmtnTkpqT19HTTlieHI4Q29kYWVMMTB4bjVVa1dTamdQZGpPZm9QQjlZMHpxeXNBVkhzRHRlYVZPNnJTTjJTZmdoREU0a3UtXzNEZw?oc=5",
+    "summary": "保守派赢得西班牙大选，但要组建政府仍需极右翼政党的支持。",
+    "pub": "Sun, 29 Nov 2026 19:06:28 GMT",
+    "image": ""
+   },
+   {
+    "headline": "洛杉矶本周面临罕见的致命洪水威胁",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUGxBNjEwUGR4bUVNVDZtYTVWRWpBUERoSVZDM3lNcHhwaVc2eGR3LW5OQ2wwVk5qUVAxNHdIaG12Nkx2LXRPUkR4bVVQLWcxNW1LOHZYQnljdHF0Q0NhQTZsTGt5QnJkT2k1WWVVVkQ0dFR6SzVTMHlXbkVYLWRaWlM1R2h2b0Jt?oc=5",
+    "summary": "洛杉矶本周面临罕见的、可能危及生命的洪水威胁。",
+    "pub": "Sun, 29 Nov 2026 18:36:19 GMT",
+    "image": ""
+   },
+   {
+    "headline": "众议院情报委员会候任主席：英伟达丑闻调查应聚焦 Alice Huang",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5",
+    "summary": "候任主席表示，针对英伟达丑闻的调查应把焦点放在 Alice Huang 身上。",
+    "pub": "Sun, 29 Nov 2026 16:52:20 GMT",
+    "image": ""
+   },
+   {
+    "headline": "黑色星期五消费增长近 6%，科技产品成焦点",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aYXlfRklpMU5rRUs2Vlh5ZWpCb1UyVDNCTXMtQ3FIN05zU2kzbUFoTk80SDAySjFtbUp0S0puYUlHWmRwdzh6aTYwYV85WTF1LWM0aDZMc1ZvbkFhblBndE1ldTFOQUNtSXp2alA3QXQ4bTJsajgwd093?oc=5",
+    "summary": "黑色星期五消费支出增长近 6%，科技产品是消费的重点。",
+    "pub": "Sun, 29 Nov 2026 17:39:47 GMT",
+    "image": ""
+   },
+   {
+    "headline": "感恩节旅客在一年中最繁忙的出行日之一乘飞机和驾车返程",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWmtpRnlYWFpaczZRX0w0eFQxaTRWYm52QjZEcXc1bFQ4bVIxMlpfU1lqSS1NdVFuaFRweDFIbzgxMXpHNUVJaEdyUExpUFY1c3VTTjBQd2lzdTIt?oc=5",
+    "summary": "感恩节旅客在一年中最繁忙的出行日之一乘飞机和驾车返程。",
+    "pub": "Sun, 29 Nov 2026 17:15:04 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "克里姆林宫称欧洲阻碍乌克兰和平前景",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNjRGR0tZREt5WndKaGFGNnF1U0EtVTIxdlRqQkZtN0xkeGZfSkRIeEhOdlpITmpydkFRN2UtWDJjdVZJTkVDRGxtaXF4bmE5MGJvOTd0ejE3VzUyWHBPZ1k0ejY4ZW5BVHU1bzl6bjNuQzQ5YXp4Qk5idm14YVNIcG5wVVE3MTlWYVhCb3I4ZlVUZ3N6dW5mZlpodw?oc=5",
+    "summary": "克里姆林宫表示，欧洲正在阻碍乌克兰实现和平的前景。",
+    "pub": "Sun, 29 Nov 2026 21:07:48 GMT",
+    "image": ""
+   },
+   {
+    "headline": "以色列称将允许国际稳定部队先遣队进入加沙",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
+    "summary": "以色列表示，将允许国际稳定部队的一支先遣队进入加沙。",
+    "pub": "Sun, 29 Nov 2026 20:24:14 GMT",
+    "image": ""
+   },
+   {
+    "headline": "阿尔巴尼亚反政府抗议进入第二天，爆发暴力冲突",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
+    "summary": "阿尔巴尼亚反政府抗议进入第二天，现场爆发暴力冲突。",
+    "pub": "Sun, 29 Nov 2026 16:37:44 GMT",
+    "image": ""
+   },
+   {
+    "headline": "中国神舟二十三号飞船搭载巴基斯坦航天员着陆",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
+    "summary": "搭载巴基斯坦航天员的中国神舟二十三号飞船已着陆。",
+    "pub": "Sun, 29 Nov 2026 21:47:27 GMT",
+    "image": ""
+   },
+   {
+    "headline": "欧洲之星服务因里尔至布鲁塞尔线路事故大面积取消",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt4LUZGeU54LXVsWnJjRGp0dmxsb29fdmdTbEpVVWNfSUllX1hHX01IZWJuZlFDUE8tR1A3NFlZNnpMb1lxc3pYcmYzUHhGbzRPSEdSNlg5Q0VyY1JFdXFRZ19zbVgtTmVfVkZPU3g0ZV9aMm1mdjhZMzk2eXFPWVByMERtU2YxVzNFc18tdWRXTnVLRmt2SXFLem16NnNQSzdSMWZ1d09XdFZnZUYyZmZxY01McTFvb0RmMDZB?oc=5",
+    "summary": "里尔至布鲁塞尔线路发生事故后，欧洲之星服务大面积取消。",
+    "pub": "Sun, 29 Nov 2026 15:37:43 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "巴基斯坦将向沙特派兵，以在胡塞武装袭击后加强防务",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMFBIS1BJX2RQNUdTMTF3c3pzcGhzMHl1VWZ1Z0NXNVdKa2ZnMHlWVXd0bUpoU1VWSFE2UUZoRl84MHRLXzY2ckh5WURmVXhFM1FfV2VlcENXS3ZqZlFhd3FkbFNtOHpSZGNOT05PNW80UzRwUlIzbzdKSWdVa1FUc1BHTmhLb2hiRFJFWDhya05wMVhFLVQxM2tFR0xBUQ?oc=5",
+    "summary": "胡塞武装发动袭击后，巴基斯坦将向沙特阿拉伯派兵以加强防务。",
+    "pub": "Sun, 29 Nov 2026 07:40:41 GMT",
+    "image": ""
+   },
+   {
+    "headline": "联合国专家阿尔巴内塞被拒入境后离开哥斯达黎加，滞留机场",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkFPbkZCc05mNVh2U1QtckR0dUk3bzd3d1E5dDMxWXFUOEF3dExRclMxbm0tMEtJTXJaQTVWUmo4UlA4LXNvS1N6RkltT3Y3bkw5SV9SXzVRdTJqbTlWZVE3NUFwWENIVC1EcGdPamJkOWhCY3dRSWlKdWcyTF9ETmliMWpUTHllMWt5WlhSUEY0TlRHUnhJU2VZQTh4N1NxMTNHODRTMEtpMHNUcXU5SHdVbnlEWXN3?oc=5",
+    "summary": "联合国专家阿尔巴内塞被哥斯达黎加拒绝入境，在机场滞留后离开。",
+    "pub": "Sun, 29 Nov 2026 00:05:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美联社调查发现国际刑事法院在审查法官候选人方面存在疏漏",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNzU3QXNvY1NrZ21oaU1aU2J3dzVvSldyZlhtdFRzcnpQeTlQMjRZMU52emprM0J1QWgwazdiMW11b0hDU1ozLVRPWHFiRnNNeUI2YUUwUGJpQ3pCX29La2dQMFFGRVZIeS1ZdExnOW1NODN3TWhsbnJLdmpGY00ydlN5RGQwR21TLTBWSG1nekc?oc=5",
+    "summary": "美联社的调查发现，国际刑事法院在审查法官候选人方面做得不够。",
+    "pub": "Sun, 29 Nov 2026 18:49:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "孟加拉国前总理哈西娜宣布结束流亡后发生骚乱，2 人死亡、数十人受伤",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9SZzJNQnR5UzFfVXN6a1JOUXNHalNFb1Z5YjNadlJTQmFHU2xRN3dINlhQZ3RibnoxbVVId3F5Z1RONnJqNGY2Qk1tanFxNkFWRGlwQnhfeDlVX3o2dlEtMngzVzBPWkh6M2VGakZPTmVoLXpuNlRMVkdJSDNDcDdoUzBKXzFSek9XdU11NnFqSlhab1BqRg?oc=5",
+    "summary": "前总理哈西娜宣布结束流亡后，孟加拉国发生骚乱，造成 2 人死亡、数十人受伤。",
+    "pub": "Sun, 29 Nov 2026 17:51:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "南非最后努力抢救被挖出用于出口的百年猴面包树",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORjlGSHppdjRVcWp5ckQwbVEwcTVCQVRMSkwyTzlQdmVUS04xTTYxVGxqU0NsOTVMT3hpUUNNcW9ONTJyNkQxUnliVGdtaVlyNU54bFdwSXdmUUZqUGFjMXh6amExRUUxcVJ6UFhJYmV0RmtZWWpEVWpNZ2sxTHhwak9nNGRnWWhrNXRNWWRsbG9lT1N2Yk5JVm9YUjItT2ZYemxNUDJSUQ?oc=5",
+    "summary": "南非正做最后努力，抢救一批被挖出准备出口的百年猴面包树。",
+    "pub": "Sun, 29 Nov 2026 06:18:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "法国险胜南非，夺得国家锦标赛决赛冠军",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeV9WMzlMa0dsdHVnYW1sbjc1RmRnN19DUGVhcWhQaFdRV2ZHTTdHTnd6X3dpeG4xQk1qME1mcEFjMHQ4QUpwX3RCVjRkeFBnVzVtb1JoT2RVVmdMSFdFMzlibEpkcFZBaXRiZFdZSWxldVBzMkdtck80eUo3cFZhekNvQUFSOGVC?oc=5",
+    "summary": "法国在一场惊心动魄的决赛中险胜南非队。",
+    "pub": "Sun, 29 Nov 2026 20:02:19 GMT",
+    "image": ""
+   },
+   {
+    "headline": "曼城在争议平局中被阿森纳逼平，利物浦被埃弗顿逼平",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQVFQNGcwcW5fZGVrYWI3VC1NczFfNGlldTNVQkk2b1pSdk1YWGtKWTdpYnVaM2p5WXdET2lQcmpMdFBSWDNQekJBaTFwcF95Q0VKcWNnU1dud2llOWFQbUowdkNCUnprX2hmcTd1b0hxS0N2Q29mSFh0WTdTMk1FdVdlQVY1c2MxV3AtWWc0OTJBdw?oc=5",
+    "summary": "曼城在一场充满争议的比赛中被阿森纳逼平，利物浦则被埃弗顿逼平。",
+    "pub": "Sun, 29 Nov 2026 19:04:04 GMT",
+    "image": ""
+   },
+   {
+    "headline": "新西兰首日 133 比 3，领先 243 分，迪普脑震荡离场",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNTZwVkZHYkg1ZmRDVnhieWxuSEc0OC04cDNUS200cjhHZHItSXBZMV9IOGRVNjh6Zy1neDY3RXZ3NkExUnljNTBPYVlrdHFrc0M0dnBDbzdKSXZCRUNnMzVuT2plNmpoUWFUbTFlRlYyUWVwYVJqOGRjZVdEN0F3X0p6OG5qbGc?oc=5",
+    "summary": "新西兰首日结束时 133 比 3，领先 243 分，迪普因脑震荡离场。",
+    "pub": "Sun, 29 Nov 2026 07:02:38 GMT",
+    "image": ""
+   },
+   {
+    "headline": "皇马不敌马竞，贝林厄姆被罚下",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MNzkydi1HcW51eTN4cUVRU080ZWtLTGY3QXB3VXJ0RTdXaFI4UGRYWGdtWVZMWU5DWVc0V0huRTdYN2h2dE1Od3FKNGg3VmxYNVlCMkF2dktTWkg0VFRVcGQ3Z3R2STRhVC15ZXE5TXRCTVdrbkNsTWgyUQ?oc=5",
+    "summary": "贝林厄姆被红牌罚下，皇马落后于马德里竞技。",
+    "pub": "Sun, 29 Nov 2026 00:03:16 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "创纪录的金价正助长致命疾病暴发",
+    "url": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+    "summary": "为满足创纪录的黄金需求，非法采矿蓬勃发展，这些矿场已成为世界上一些最致命疾病的温床。",
+    "pub": "Sun, 29 Nov 2026 19:23:39 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "乌克兰收紧战争报道限制，引发新闻自由担忧",
+    "url": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
+    "summary": "基辅将禁止记者报道俄罗斯袭击关键基础设施的细节。",
+    "pub": "Sun, 29 Nov 2026 13:00:55 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-ukraine-media-zctw/29int-ukraine-media-zctw-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "特朗普选中的难民称自己被误认为白人民族主义者",
+    "url": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+    "summary": "一些白人南非人称，他们因被不公正地评估为极端分子，而被特朗普的特别难民计划拒绝。",
+    "pub": "Sun, 29 Nov 2026 17:40:32 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-safrica-afrikaners-hbfw/29int-safrica-afrikaners-hbfw-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "西班牙保守派反对党领袖费霍是谁？",
+    "url": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
+    "summary": "民调预计西班牙右翼反对党可能赢得周日的大选，费霍成为领导下届政府的热门人选。",
+    "pub": "Sun, 29 Nov 2026 08:49:36 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "“玛拉热”：自创舞蹈运动帮助尼日利亚年轻人逃离日常琐碎",
+    "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+    "summary": "一位艺术家因被排除在音乐录影带之外而发起的舞蹈，如今已成为尼日利亚文化版图中的一股力量。",
+    "pub": "Fri, 27 Nov 2026 06:00:56 GMT",
+    "image": "https://i.guim.co.uk/img/media/420a704a7b9337bcc84564de8c0db0836d052aac/433_0_5275_4223/master/5275.jpg?width=140&quality=85&auto=format&fit=max&s=558556ddc90089bd8666c299074f9675"
+   },
+   {
+    "headline": "“我不再是阿联酋官员”：联合国秘书长热门人选努塞贝试图摆脱苏丹履历",
+    "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
+    "summary": "作为美国和俄罗斯支持的秘书长候选人，努塞贝正展开魅力攻势，能否克服伦敦的阻力仍是未知数。",
+    "pub": "Thu, 26 Nov 2026 12:37:42 GMT",
+    "image": "https://i.guim.co.uk/img/media/5dab08ae82f0cdc38be48420021d99592e503797/0_0_3822_3059/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=a19115f842ffc6bbcb990cff25c5d26d"
+   },
+   {
+    "headline": "玛格丽特·阿特伍德加入反对在加拿大岛屿上建“鸟类寿司塔”的斗争",
+    "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+    "summary": "这座位于候鸟重要中转站皮利岛上的巨型建筑，将以快零点几秒的速度传输股市数据。",
+    "pub": "Sun, 29 Nov 2026 15:00:12 GMT",
+    "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/1103_587_4206_3365/master/4206.jpg?width=140&quality=85&auto=format&fit=max&s=e54fd38a925b6f0a5b42412d3434f814"
+   },
+   {
+    "headline": "强厄尔尼诺带来暴雨，秘鲁和厄瓜多尔河水泛滥",
+    "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "summary": "数周暴雨已在厄瓜多尔造成至少 34 人死亡，预报称还会有更多降雨。",
+    "pub": "Sat, 28 Nov 2026 21:47:53 GMT",
+    "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f"
+   },
+   {
+    "headline": "开罗高速公路油罐车撞车起火，至少 31 人死亡",
+    "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+    "summary": "开罗环城公路上的油罐车撞车引发大火，造成至少 31 人死亡、21 人受伤。",
+    "pub": "Thu, 26 Nov 2026 00:39:10 GMT",
+    "image": "https://i.guim.co.uk/img/media/6812ad2841dc33db22e057b035ee4c97d0e86530/187_212_1857_1486/master/1857.jpg?width=140&quality=85&auto=format&fit=max&s=383efbd03159a528ed80f89ede390c4b"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "布克尔威胁海地帮派成员：不投降就别怪后果",
+    "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+    "summary": "萨尔瓦多总统警告帮派放下武器、交出失踪的技术人员，否则“接下来的事不会好看”。",
+    "pub": "Sun, 29 Nov 2026 22:18:21 +0000",
+    "image": ""
+   },
+   {
+    "headline": "SpaceX 否认伊朗曾用星链攻击美军，称报道“明显失实”",
+    "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "summary": "SpaceX 要求《华盛顿邮报》撤回报道，称其刊登的故事不实。",
+    "pub": "Sun, 29 Nov 2026 21:14:23 +0000",
+    "image": ""
+   },
+   {
+    "headline": "新科冠军安东内利能否超越 F1 传奇汉密尔顿？",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+    "summary": "F1 最年轻的世界冠军安东内利赢得了周日的卡塔尔大奖赛。",
+    "pub": "Sun, 29 Nov 2026 20:55:32 +0000",
+    "image": ""
+   },
+   {
+    "headline": "枪手在巴基斯坦西南部杀害 11 名煤矿工人",
+    "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+    "summary": "俾路支省的袭击发生之际，针对资源丰富地区工人的暴力事件激增。",
+    "pub": "Sun, 29 Nov 2026 20:17:47 +0000",
+    "image": ""
+   }
+  ]
+ }
+]

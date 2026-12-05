@@ -1,0 +1,371 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美国司法部长回避回应英伟达调查问题",
+    "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+    "en": "US attorney general dodges questions about Nvidia investigation",
+    "desc": "Nvidia's share price have fallen 7% as lawmakers demand answers about President Donald Trump's involvement in Huang's reinstatement.",
+    "pub": "Tue, 24 Nov 2026 21:19:42 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/067a/live/dc6baca0-e839-11f1-a094-5fdc692f3e33.png"
+   },
+   {
+    "headline": "法国前总统萨科齐与妻子布鲁尼将受审",
+    "url": "https://www.bbc.co.uk/news/articles/c65y17pwv1z7o?at_medium=RSS&at_campaign=rss",
+    "en": "French ex-President Sarkozy and wife Carla Bruni to face trial",
+    "desc": "It is the latest case involving Nicolas Sarkozy who became the first French ex-president to go to jail last year.",
+    "pub": "Tue, 24 Nov 2026 16:49:07 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84cb/live/68cc7a10-e81e-11f1-ab42-55d8d8278025.jpg"
+   },
+   {
+    "headline": "被拒入境英国航班的印度政客批政府「失了分寸」",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y1ezx2gqyo?at_medium=RSS&at_campaign=rss",
+    "en": "Indian government has 'lost the plot', says 'cockroach' leader barred from UK flight",
+    "desc": "Saurav Das says immigration authorities at Delhi airport told him his passport had been flagged.",
+    "pub": "Tue, 24 Nov 2026 18:07:46 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e165/live/ec246c40-e825-11f1-93d4-6d580946ad80.jpg"
+   },
+   {
+    "headline": "华为被判窃取商业机密罪成，敲诈勒索罪不成立",
+    "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+    "en": "Huawei found guilty of stealing trade secrets but acquitted of racketeering",
+    "desc": "The verdict follows a months-long trial in New York.",
+    "pub": "Wed, 25 Nov 2026 01:11:57 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0cb/live/da83bf80-e849-11f1-aa88-031e8213533d.jpg"
+   },
+   {
+    "headline": "叙利亚地雷伤亡激增，战争结束已两年",
+    "url": "https://www.bbc.co.uk/news/articles/c893rl37ywdgo?at_medium=RSS&at_campaign=rss",
+    "en": "Land mine casualties soar in Syria, two years after war",
+    "desc": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict, figures show.",
+    "pub": "Tue, 24 Nov 2026 15:17:28 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf76/live/b1401ed0-e816-11f1-99b6-a35a62fa4264.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "曾力抗误遣萨尔瓦多的阿布雷戈·加西亚将自行离境前往西班牙",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcG1HVEl5OFFJbUMtcllrTmlxUlRUdXFjTkNiOXBJVmc5TVJ0eDdiUFVJX3dMeGpOR0N2UGRKVGgtMXdqY2piOFE5WGpaTkR3YTJva3EyMWtxdzJ4QmZBRm05TGF0NVRoOWpJVHdwMlpta3FVZWU2aWU3MXZQckMyLXhXd01PZ0Nwam1CTw?oc=5",
+    "en": "Kilmar Abrego Garcia, who fought his mistaken deportation, is leaving the US voluntarily for Spain",
+    "desc": "Kilmar Abrego Garcia, who fought his mistaken deportation, is leaving the US voluntarily for Spain &nbsp;&nbsp; CNN",
+    "pub": "Wed, 25 Nov 2026 01:07:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "一架飞机在密西西比州霍恩岛附近坠毁，搜救4名成人和2名儿童",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pOWV5VG1WLXJRRVZTMEVqMjdiYjI1Zkx2bGNRMFVGWkdjYlo0VGJoODNVU2ZIZl9aWGV2dkpfYm9LU1dSME1KMldYZmNJaUZrSnFTVjZtZ0RSNXRUWERHSWxZQWhGNWZORVJlVGR3SXl6VkUzd3NfSA?oc=5",
+    "en": "Authorities searching for 4 adults and 2 kids on plane that crashed near Mississippi’s Horn Island",
+    "desc": "Authorities searching for 4 adults and 2 kids on plane that crashed near Mississippi’s Horn Island &nbsp;&nbsp; CNN",
+    "pub": "Tue, 24 Nov 2026 23:32:06 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普称赦免黄仁勋「永远是一个选项」，但可能用不上",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEg4aDlMdzhneHQ5d3BwcGhHWjgxTXctM3RTVndfaFZSLS1sUTdyTG5fY0hENWJoSk1jek8yejZLRk1Fc05XZFIzc2ZDRk05M2padnk2V0luUkQ4WDJpQjVINGd6cXlXbjFQVGxGR3kxUUlXQjNoUE5MT0Nnc3VaU2pabEVjZw?oc=5",
+    "en": "Trump says pardon for Jensen Huang is ‘always an option’ but likely won’t be needed",
+    "desc": "Trump says pardon for Jensen Huang is ‘always an option’ but likely won’t be needed &nbsp;&nbsp; CNN",
+    "pub": "Wed, 25 Nov 2026 00:03:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "CIA遭黑客攻击，部分非机密信息受影响",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQXA1eUlQSi12a2ctcXZCOGVrQ3p1UmRncnM3S3l1Z2lCMXFudzg0X2JkT21kazNpd0dISHZkME4zQW9TY005TXBzVTRnZFhwb0FmTXM3bVQ5S3NYamhvdWJ2SjJPTGFjeFc5SmpjMnFHa09BT2NiWF9FdndsTWtIS3N4clY?oc=5",
+    "en": "CIA hit by hack impacting unclassified information",
+    "desc": "CIA hit by hack impacting unclassified information &nbsp;&nbsp; CNN",
+    "pub": "Tue, 24 Nov 2026 21:22:41 GMT",
+    "image": ""
+   },
+   {
+    "headline": "黄仁勋向员工道歉，称自己正在接受心理治疗",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOenhvOXJNOXJLSDRFUHo5WmItWXhCRFJ5MDNLdnJmV3VORHpLeENqdWpaWG9pRU9BMjVmWUl5Q0p3VVNXUnRhcVFGZTRIdmd2YnBrV0NlSmJ2Vjk0YzNMNzE2a1U2bzF3UmMxZ05ORWlYcUZ4NjFZYmRzX0JnNHg4YU1n?oc=5",
+    "en": "Jensen Huang apologizes to employees, says he’s in therapy",
+    "desc": "Jensen Huang apologizes to employees, says he’s in therapy &nbsp;&nbsp; CNN",
+    "pub": "Tue, 24 Nov 2026 19:57:36 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "金价小幅走低，市场等待美国通胀数据",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV1p3ZkduX2FrdGJhMEMtbmNXNTgxN05HeDFsX2xxNDBkWXZQVkFWS3NzNFpITzZ2RnRyYXVZQ1k5bmthekYzdG9aSDVxcGZGS1RxMnNTTHNRRkQyQWFoWm1zNXVfd2hVQW96VHQ1ZFd4eU04cXNTRWk0cFJ4LS1PLUd1eUFmN3Y4ZjJQbXZpVkd3UQ?oc=5",
+    "en": "Gold ticks lower ahead of US inflation data",
+    "desc": "Gold ticks lower ahead of US inflation data &nbsp;&nbsp; Reuters",
+    "pub": "Wed, 25 Nov 2026 00:49:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "以色列艾森科特达成首份组阁协议",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVR5QS1fSDJ5YWoyNmRLQ0t2Vm1lZTdWdDlXaU5MakhodlR5QmJyRlhKLTc0dmZuZ2pTYVNwYllvQTIxblMwcm1FZHhPRUl5RWJfRFoxRWNjREZLWjh1MGFlSUUxeDlHdVpIeWlxQmY4dFlDZE55SHFtZkVXazhXWFZiVVZXbkZSX2xySnE1MWtOLWk5ZldQSU10eUtuUjJwM2VEOEc3TExPVDBRekZZc1FsSmhfYWFMYjNZRlVPWGdVWFE?oc=5",
+    "en": "Israel's Eisenkot clinches first coalition agreement in bid to form government",
+    "desc": "Israel's Eisenkot clinches first coalition agreement in bid to form government &nbsp;&nbsp; Reuters",
+    "pub": "Tue, 24 Nov 2026 22:39:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "托马斯·马克尔在美被控第二项持有儿童性虐待材料罪",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTnllbUwzQ2tpUDV1TEV6M0gwMlBXSzNwTmVnR2N3TDJjQnhKRXZuVEVUNmpoaGhTMngtQVJZTFpaQnNBMUhPa2hTUURmSjEtNjloanZjN25QaTdSUVIybF9oN29nSTg1TzNEZXdMclA5Y0J0SEI1UnA2YUdRSWkwUjN0R25OTVFQUUZtZEZYY3lCZk5OOVVVTFlZT2hjMGwtOHpaOGhlTnZ4UVBvdFRUUDRXNWZzclNkS1E1Mg?oc=5",
+    "en": "Thomas Markle charged in US on second count of possessing child sexual abuse material",
+    "desc": "Thomas Markle charged in US on second count of possessing child sexual abuse material &nbsp;&nbsp; Reuters",
+    "pub": "Tue, 24 Nov 2026 23:20:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "雷达故障致芝加哥奥黑尔机场航班延误",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSjhpWUkxM0dhYm9Bd0ttQUViUWNfM1NiajJvQVZtREUtREUxaW5vX3pINHpyakFsTTVpLUh2dVRpTUgzWV9nQmZlZng2UUg4Z3Q3V3hxQW04WXBiaFRTaDgwdnM1Rk9iN214d3J0Sm0wYXc2d19taW5hQk9Eb1huRG9qWnR2TEUtWjloS2tPbXhIbmNCaWVKbnl2NEVTWDRheU1mOVd3?oc=5",
+    "en": "Radar issue delaying flights at Chicago O'Hare airport, FAA says",
+    "desc": "Radar issue delaying flights at Chicago O'Hare airport, FAA says &nbsp;&nbsp; Reuters",
+    "pub": "Tue, 24 Nov 2026 23:43:44 GMT",
+    "image": ""
+   },
+   {
+    "headline": "戴尔上调全年预期：AI服务器需求推动创纪录季度业绩",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZG1EVmJTYUpyMnJPVzlHNE9xZFZpYmZHdkZBOTgtSllCbnRLQnNuUWtLNktuYXJqZms4Tl85T2I2dU41UmEzTWpPY0Z6TU5uaVJJZWZxLXhVcWxSa0h6cUh5bkpSdk9VdDN5QlIzb3hSLUhRV0FaM2FrVzlkUDJoN2FaeUxKOEhlN2RsZ1VoUUUwNHdTcWp6cV9BNE90ejFEVWRTcWtnbW9XV1A0VEhnSDRhMWVhbkFia1E?oc=5",
+    "en": "Dell lifts annual forecasts after record quarter on surging AI server demand",
+    "desc": "Dell lifts annual forecasts after record quarter on surging AI server demand &nbsp;&nbsp; Reuters",
+    "pub": "Tue, 24 Nov 2026 23:15:07 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "英伟达董事会与黄仁勋一同受审视：复职争议CEO引质疑",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDBtR1FfWU5YMzBKWUlXWmc3YVotaWZ2eHBQTEdLd1ZJN0duSzA3RFNkQnFFM29rSXVrdnlzMk1ZYzJLbUd5dnJhYUQxb1pVYU9DT0wzMmlfSk84NW03TUZqTEtQNDNDRzQ0OWIyOWJ4OHNEdUV6c0hIWDNtRlk3WGFkbl9LbkpwNExRSS13SjFnQ0o2b0JrbjZKNHZJQmpmZ0VYMw?oc=5",
+    "en": "Nvidia board joins Jensen Huang under scrutiny after reinstating embattled CEO",
+    "desc": "Nvidia board joins Jensen Huang under scrutiny after reinstating embattled CEO &nbsp;&nbsp; AP News",
+    "pub": "Wed, 25 Nov 2026 00:21:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美军将在感恩节前一天于艾奥瓦州引爆库存炸药化学品",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkhUQ2g4MktLbDJLbVNZT3RFbXQ4NFZtcUJmVTZLb0lMYXV1dDZ6V0tfWVZxUlBnSkhPYTBtNWo3Q2ZzcEJRSWJZTmlqSFR5UnN3RVd2VXo5VTBPRmU3TXVTWENBNWpDV0lkRVdVVVlONUVlRkx2UTN2dDhOQUhja21BWWlXMjFzTEJmcHFFRXRmbHJ0ZDU2QXh3V2IzZw?oc=5",
+    "en": "Army to detonate US stockpile of bomb-making chemicals in Iowa the day before Thanksgiving",
+    "desc": "Army to detonate US stockpile of bomb-making chemicals in Iowa the day before Thanksgiving &nbsp;&nbsp; AP News",
+    "pub": "Wed, 25 Nov 2026 00:56:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "俄军空袭乌克兰致2死48伤，基辅解释其在利比亚的袭击",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnR2aXdGN1dOTnJ1QmhWQWhjWnEwOHQ3QzJ2VExKcHRVZEE3TlloVi11NnJRajdKaThMRGIxeElNM2ZvWWJ5c2dmT2xLbzA1ZHRra0JHTGdteC03dXA5RWFXWTMxejFtSC1odHJiem9QOTY1eWN6OXVEQjV4eUtXX1duQTFLellMcjBCb0NzLUIwT0c1S1FFZEU5N2ZLc3M?oc=5",
+    "en": "A Russian strike on Ukraine kills 2 and wounds 48 as Kyiv explains its attack in Libya",
+    "desc": "A Russian strike on Ukraine kills 2 and wounds 48 as Kyiv explains its attack in Libya &nbsp;&nbsp; AP News",
+    "pub": "Tue, 24 Nov 2026 16:25:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普在白宫举行感恩节火鸡赦免仪式",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JmVGVGUE9ZaW9JMnNkLTZtbm9oSFhJZl9wY0RDM0VwUVhrNWNrWmhFZzNGVW9XazlVcFFoTkdGZjAxLXpYN1VSb1lhU01OSzc0czhMbXI4RDhJZW9JdXAtNGZXNW8yUU16M3N6VnBDWGIyUGFTcXFBZDh0RW1Qc0w3eEMtX3RzOE1DcWU5SjZWUXhxb1FDeTAxTQ?oc=5",
+    "en": "Trump grants Thanksgiving pardons for turkeys Freedom and Feathers at the White House",
+    "desc": "Trump grants Thanksgiving pardons for turkeys Freedom and Feathers at the White House &nbsp;&nbsp; AP News",
+    "pub": "Tue, 24 Nov 2026 21:54:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "孟加拉国被推翻的领导人哈西娜计划12月16日回国",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUUxMLWY1amxiVVpwSlZwU2N1LXVEdVVMMU5uZXdRMXlLc2dRQ1ItendWLVVqOTVLdzExV1N4RE1ELWNFUG9QU2pLLXJPaUltcmRxbG5qWkVLRGJmSDBCQ0dmNXhjUWtHWEM2RTlacU5SbGZMblJKVWpyZllvanhkci00S0d5eTZGb21Oc013SVBSQjBNVWE5UHdORWQ?oc=5",
+    "en": "Bangladesh’s ousted leader Hasina plans to return home from exile on Dec 16",
+    "desc": "Bangladesh’s ousted leader Hasina plans to return home from exile on Dec 16 &nbsp;&nbsp; AP News",
+    "pub": "Tue, 24 Nov 2026 17:22:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "教皇方济各私人日记披露：他曾见过魔鬼",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUkpsTzl1c2RzaXdsUW9SRTZZd3dlMVJaYWZ1dmZtMV9aV0tOSDBzNVJtWkVscjduNi1NYUJFN09aQVFxV3ZMQmdMQzhuRmhVbWhmWkJUYlFLUUtGM1FwLUlTV09yT2VqQ01BYmU1QlB1WjF1czhzc3NDNGJuSGJBUlZpQQ?oc=5",
+    "en": "Pope Francis revealed in personal diary having seen devil",
+    "desc": "Pope Francis revealed in personal diary having seen devil &nbsp;&nbsp; AFP.com",
+    "pub": "Tue, 24 Nov 2026 08:03:02 GMT",
+    "image": ""
+   },
+   {
+    "headline": "赛诺菲将以410亿美元现金收购美国生物制药公司Insmed",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmVGV3JMV05nS3VYT2NjdDRYcERqUTNxNXJqcTI2N0VYVHQtQ2pNckUxcnBzd21lVm4tcjVudS1HVDVPX2Zwdm54UjViYlV0WTZnZmtNNVJ4ZDcxZDVjM2E2SnhzVm8xalVQYVhyYlp5YnhEN2lROGRydWRLSW1qYlhxcw?oc=5",
+    "en": "South Korea says Russian jets entered air defence zone",
+    "fill": true,
+    "desc": "South Korea says Russian jets entered air defence zone &nbsp;&nbsp; AFP.com",
+    "pub": "Tue, 24 Nov 2026 04:13:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "NBA：约基奇与穆雷救主掘金险胜，热火击败雷霆",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdWUxR01SeWc1czBTZmg4VVZRWW1yQlRHbDl4TFU2Y0JPLUM2cXFPTmc3TWFkajEtUGpOMHdmb2czVm04UFcyOWEtR3VfdDZNVkowN2VJb0VaZllFdUtzVU15bmk0S3NHVUFXbnlsNDIzamo3Zl9IRmd1NUstdzBmQlEwYw?oc=5",
+    "en": "Murray, Jokic rescue Nuggets in thriller, Heat down Thunder",
+    "desc": "Murray, Jokic rescue Nuggets in thriller, Heat down Thunder &nbsp;&nbsp; AFP.com",
+    "pub": "Tue, 24 Nov 2026 02:48:45 GMT",
+    "image": ""
+   },
+   {
+    "headline": "NBA：开拓者终结76人连胜，雷霆再败",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyMkM1UFZGTm5oYXh6b0JyLTVUTGdlV1hMYnhIYnE3VXAzdG5xMk9xWUJPdFBoQ3pZNkd5WlphUmhYNW9aWDdoQVVSRUJGbkJHVTFvTlNfa09DNWxvSFJvS2dRNkZLeHlpYS0zMnNOV2lOWjg?oc=5",
+    "en": "Blazers snap Sixers streak, Thunder stumble",
+    "desc": "Blazers snap Sixers streak, Thunder stumble &nbsp;&nbsp; AFP.com",
+    "pub": "Tue, 24 Nov 2026 04:04:05 GMT",
+    "image": ""
+   },
+   {
+    "headline": "巴基斯坦宇航员将执行中国空间站任务，承载「2.5亿人的希望」",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KWEN5QWp3V2pqN3g3WWZGbVUtTm9lUXVmdkpLUEx5cG0yRVlLZGxmalRQODhtWXdEejZnaUtqaE1UVWdBTy1mdDRXcEhlWDZQVGREOWUyOGVWUXF4VlZ3ZmlPS0NEVC16VEFWZ0piekR1QUJtVC1VZzdB?oc=5",
+    "en": "'Hopes of 250 million' for Pakistani on China space mission",
+    "desc": "'Hopes of 250 million' for Pakistani on China space mission &nbsp;&nbsp; AFP.com",
+    "pub": "Tue, 24 Nov 2026 10:03:29 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "伊拉克总理意图从库尔德地区收回更多权力",
+    "url": "https://www.nytimes.com/2026/11/24/world/middleeast/iraq-prime-minister-kurdistan-control.html",
+    "en": "Iraq’s Prime Minister Aims to Wrest More Power from Kurdistan Region",
+    "desc": "Ali al-Zaidi, who just scored a symbolic victory against a powerful Iran-backed militia, has now moved to assert control over Kurdish border crossings and oil resources.",
+    "pub": "Wed, 25 Nov 2026 00:38:34 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24int-iraq-pm-01-vgct/24int-iraq-pm-01-vgct-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "胡塞武装袭击沙特首都摩天大楼，致11人受伤",
+    "url": "https://www.nytimes.com/2026/11/24/world/middleeast/saudi-skyscraper-houthi-strike.html",
+    "en": "Houthi Attack on Skyscraper in Saudi Capital Wounds 11, Officials Say",
+    "desc": "The people were wounded in the strike on a building in Riyadh, the Saudi authorities said. The Iran-backed militia and Saudi Arabia have been exchanging escalating attacks for weeks.",
+    "pub": "Tue, 24 Nov 2026 19:18:15 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24Saudi-tower-qhtf/24Saudi-tower-qhtf-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "对中国而言，黄仁勋回归英伟达喜忧参半",
+    "url": "https://www.nytimes.com/2026/11/24/world/asia/jensen-huang-nvidia-china.html",
+    "en": "For China, Jensen Huang’s Return to Nvidia Is a Mixed Blessing",
+    "desc": "Beijing may welcome the return of the leading U.S. advocate for A.I. chip sales to China. But the saga could reinforce a Chinese push for self-reliance, analysts say.",
+    "pub": "Tue, 24 Nov 2026 11:55:30 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24int-china-chips-analysis-01-zjqb/24int-china-chips-analysis-01-zjqb-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "伊朗歌手因未戴头巾表演被判74下鞭刑",
+    "url": "https://www.nytimes.com/2026/11/24/world/middleeast/iran-singer-parastoo-ahmadi-flogging-lashes.html",
+    "en": "Iranian Singer Receives 74 Lashes for Performing With No Hijab",
+    "desc": "Parastoo Ahmadi sang without wearing the mandatory veil in a virtual concert in 2024 that spread quickly online and drew the ire of the Islamic republic authorities.",
+    "pub": "Tue, 24 Nov 2026 12:34:52 +0000",
+    "image": ""
+   },
+   {
+    "headline": "法国警察枪杀少年案：谋杀指控被恢复",
+    "url": "https://www.nytimes.com/2026/11/24/world/europe/france-nahel-merzouk.html",
+    "en": "Murder Charge Reinstated for French Police Officer in Teen’s Shooting",
+    "desc": "The killing of Nahel Merzouk, 17, sparked nationwide unrest. The case against the officer accused of involvement has undergone repeated twists and turns.",
+    "pub": "Tue, 24 Nov 2026 14:13:17 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/24/world/24int-france-trial-aaa/24int-france-trial-aaa-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "泄露数据：逾300名俄罗斯人在马里丧生，莫斯科正扶持其军政府",
+    "url": "https://www.theguardian.com/world/2026/nov/24/russian-fighters-killed-in-mali-africa-leaked-data",
+    "en": "More than 300 Russians killed as Moscow props up Mali’s junta, leaked data reveals",
+    "desc": "Exclusive: Records list 349 deaths in three years in Mali and also shed light on Russia’s military activity elsewhere in Africa When the attack on Kidal began before dawn on 25 April this year, the Russian fighters were ",
+    "pub": "Tue, 24 Nov 2026 16:00:50 GMT",
+    "image": "https://i.guim.co.uk/img/media/10e1ca6b5f3fb26e97a3db600a8ac46bde25afdf/1_0_4998_4000/master/4998.jpg?width=140&quality=85&auto=format&fit=max&s=847839bf6f4eb8b97ad9053e00a60478"
+   },
+   {
+    "headline": "乌克兰确认用海上无人艇在利比亚附近击中两艘俄舰",
+    "url": "https://www.theguardian.com/world/2026/nov/23/ukraine-naval-drones-strike-russian-warship-libya",
+    "en": "Ukraine confirms it used naval drones to strike two Russian ships off Libya",
+    "desc": "Ukraine’s security service says seven drones were launched from mothership in operation that sank Merkury warship Ukraine has confirmed it deployed naval drones in strikes on two Russian vessels off Libya on Sunday, incl",
+    "pub": "Mon, 23 Nov 2026 11:42:51 GMT",
+    "image": "https://i.guim.co.uk/img/media/cfb76673617a9119c98c92a444bacae6ca40eb5c/404_0_1800_1440/master/1800.jpg?width=140&quality=85&auto=format&fit=max&s=8c0889c3bdc2c172aa530662154d2f6c"
+   },
+   {
+    "headline": "加州沿海社区警戒：多年未见的大浪来袭",
+    "url": "https://www.theguardian.com/us-news/2026/nov/20/california-coastal-communities-alert-big-waves-hit-state",
+    "en": "California’s coastal communities on alert as biggest waves in years hit state",
+    "desc": "Hazard warnings issued throughout week after powerful swells and waves of more than 9 metres recorded Multiple coastal hazard warnings were issued this week across California as successive areas of low pressure generated",
+    "pub": "Fri, 20 Nov 2026 09:03:20 GMT",
+    "image": "https://i.guim.co.uk/img/media/5fa16e1c9eefe44e08e715a5f83a895ce2dd9ea6/376_0_2493_1995/master/2493.jpg?width=140&quality=85&auto=format&fit=max&s=cd548202b629035c561b80f699fa5ef7"
+   },
+   {
+    "headline": "南非五棵猴面包树因出口受阻，抢救性移栽展开",
+    "url": "https://www.theguardian.com/environment/2026/nov/19/baobab-five-trees-south-africa-dug-up-export-blocked-georgia-aoe",
+    "en": "Race to replant five South African baobabs after export blocked",
+    "desc": "The trees, intended for an unnamed buyer in Georgia, were reportedly dug up without the necessary permits Environmentalists in South Africa are racing to replant five centuries-old baobabs after the 20-tonne trees were d",
+    "pub": "Thu, 19 Nov 2026 11:03:24 GMT",
+    "image": "https://i.guim.co.uk/img/media/048c1619883c277fcef86d2ceda7a59071397137/0_191_1360_1088/master/1360.jpg?width=140&quality=85&auto=format&fit=max&s=beca2d51f3567cbad90b41ec6f97d5a4"
+   },
+   {
+    "headline": "古巴预期寿命自1950年以来首次下降，经济危机加剧",
+    "url": "https://www.theguardian.com/world/2026/nov/24/cuba-life-expectancy-decline",
+    "en": "Life expectancy in Cuba falls for first time since 1950 amid economic crisis",
+    "desc": "WHO chief says life expectancy has fallen from 78.8 years in 2020 to 74.4 in 2025, figures that predate US fuel blockade Life expectancy has fallen for the first time in Cuba since 1950 as the island reels from a severe ",
+    "pub": "Tue, 24 Nov 2026 19:07:26 GMT",
+    "image": "https://i.guim.co.uk/img/media/3b11d19a0b33be33833eb4b1d5b03400462e0fcb/799_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=b2a835ed36b4131c0a7af3d9f5794987"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "塞内加尔球迷庆祝非洲杯对摩洛哥的法律胜诉",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/senegal-fans-celebrate-afcon-legal-victory-over-morocco?traffic_source=rss",
+    "en": "Senegal fans celebrate AFCON legal victory over Morocco",
+    "desc": "Senegal have been reinstated as 2025 AFCON champions after the Court of Arbitration for Sport upheld their appeal.",
+    "pub": "Wed, 25 Nov 2026 01:39:53 +0000",
+    "image": ""
+   },
+   {
+    "headline": "民调：美国选民希望政府结束对伊战争，不论条件",
+    "url": "https://www.aljazeera.com/news/2026/11/25/poll-finds-us-voters-want-government-to-end-iran-war-regardless-of-terms?traffic_source=rss",
+    "en": "Poll finds US voters want government to end Iran war regardless of terms",
+    "desc": "New survey finds that 55 percent of voters, including 80 percent of Democrats, want war brought to an end immediately.",
+    "pub": "Wed, 25 Nov 2026 01:14:22 +0000",
+    "image": ""
+   },
+   {
+    "headline": "阿拉斯加终止向美国司法部提供选民记录的协议",
+    "url": "https://www.aljazeera.com/news/2026/11/25/alaska-ends-deal-to-give-voter-records-to-us-justice-department?traffic_source=rss",
+    "en": "Alaska ends deal to give voter records to US Justice Department",
+    "desc": "The decision follows the conclusion of the 2026 midterm elections and an effort under Trump to gather state voter rolls.",
+    "pub": "Wed, 25 Nov 2026 00:28:28 +0000",
+    "image": ""
+   },
+   {
+    "headline": "胡塞武装威胁沙特港口，回应联军荷台达命令",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/25/iran-war-live-houthis-threaten-saudi-ports-over-coalitions-hodeidah-order?traffic_source=rss",
+    "en": "Iran war live: Houthis threaten Saudi ports over coalition’s Hodeidah order",
+    "desc": "Houthis vow to target Jeddah and other Saudi ports if Hodeidah is hit, after the coalition issues an evacuation order.",
+    "pub": "Wed, 25 Nov 2026 00:00:00 +0000",
+    "image": ""
+   },
+   {
+    "headline": "刚果（金）反政府武装与政府军激战后撤退",
+    "url": "https://www.aljazeera.com/news/2026/11/24/rebel-group-retreats-in-dr-congo-after-heavy-clashes-with-government-forces?traffic_source=rss",
+    "en": "Rebel group retreats in DR Congo after heavy clashes with government forces",
+    "desc": "CRP halts advance towards Bunia, citing commitments made during Ugandan-mediated talks with government.",
+    "pub": "Tue, 24 Nov 2026 23:39:13 +0000",
+    "image": ""
+   }
+  ]
+ }
+]

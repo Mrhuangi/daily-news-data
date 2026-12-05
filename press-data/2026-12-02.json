@@ -1,0 +1,309 @@
+[
+  {
+    "outlet": "BBC",
+    "outlet_zh": "英国广播公司",
+    "items": [
+      {
+        "headline": "黄仁勋向美国国会作证：不认为曾向疑似中国间谍泄露敏感信息",
+        "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+        "summary": "英伟达CEO在国会两个委员会面前接受质询，否认向一名被指为间谍的女子提供敏感信息。",
+        "pub": "Tue, 01 Dec 2026 21:10:26 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+      },
+      {
+        "headline": "以色列极端分子纵火焚烧约旦河西岸教堂，美国特使谴责“令人作呕”",
+        "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+        "summary": "两座教堂受损，其中一座损毁严重，袭击者留下“圣战”字样涂鸦。",
+        "pub": "Tue, 01 Dec 2026 13:46:27 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png"
+      },
+      {
+        "headline": "西班牙胜选者誓言组阁，但不会不惜代价留任",
+        "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+        "summary": "保守派赢得周日大选，但须获反移民政党Vox支持才能获得多数席位。",
+        "pub": "Tue, 01 Dec 2026 15:36:57 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg"
+      },
+      {
+        "headline": "联合国称以色列与真主党可能在黎巴嫩冲突中犯下战争罪",
+        "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+        "summary": "以色列驳斥报告带有偏见，称联合国人权高专办传递的信息是“恐怖主义有回报”。",
+        "pub": "Tue, 01 Dec 2026 17:47:29 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "headline": "萨尔瓦多560多名疑似帮派成员集体受审",
+        "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+        "summary": "许多被告已被关押多年，未经指控、也未出示证据。",
+        "pub": "Tue, 01 Dec 2026 22:32:29 GMT",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
+      }
+    ]
+  },
+  {
+    "outlet": "CNN",
+    "outlet_zh": "美国有线电视新闻网",
+    "items": [
+      {
+        "headline": "传奇投资人巴菲特去世，享年96岁",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNaUxHTE9SSjJFWmpaTUhia1I5Y3BZNlgzUFM4bDh3cVIzLURtNWlaRWJxTTZZb3NlVlhSSzZzdmt4TFA4UWl0VXFNbnBXOWV1MFBrVHVsQ3lqallzeFBqMUJkcmJEb0dkOWc2QlBPMzNPRXd3?oc=5",
+        "summary": "巴菲特是传奇投资人，伯克希尔·哈撒韦创始人。",
+        "pub": "Tue, 01 Dec 2026 23:13:25 GMT",
+        "image": ""
+      },
+      {
+        "headline": "众议院通过法案，迫使司法部公开更多爱泼斯坦文件",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3ZXpFeUU1Ty1QZllVajdjVFlTWmZjU1duWTBaVWJJXzZXdFBGUXN4MlF1SWp2bmF4SUV6ZkM0YWtTOVZpMEFPTWNzc2dhNnZhRUtKYm9iN0NlWHpzMk9JZzBnOEwzdG9rdXpFV3g5VkJBcy1OWmY0ZTNJaw?oc=5",
+        "summary": "众议院通过法案，要求司法部公布更多与爱泼斯坦案相关的文件。",
+        "pub": "Tue, 01 Dec 2026 23:02:09 GMT",
+        "image": ""
+      },
+      {
+        "headline": "共和党内反弹，议长约翰逊被迫撤回股票交易法案",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TTzhGRmQ2cnprSlFFbjBQb1Vzc1U1Q2xTUmw3U281UTFyZjREc3JJZVB4R2dod3ZSRk9hLUd4bWtwcWNYQmtVLWhFeTh6azdsaHhBRTYxRUdneG90S3BUbEJyVTdJQmxWNjNJcEtTVGxuYnhTVE4zQg?oc=5",
+        "summary": "共和党议员反对，众议院议长约翰逊被迫撤回限制议员股票交易的法案。",
+        "pub": "Tue, 01 Dec 2026 22:12:51 GMT",
+        "image": ""
+      },
+      {
+        "headline": "英国空军基地可疑包裹事件已受控，美军称",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTEySTZKVDZpeFdUbUlQS3NsTjB1ZUxMbVlrUmJydTB4c0pvc1VpZmpfV2wtOVdvNVNXXzJXa2k5M19Td3lQNHhYMWZDcmNTc1hnbkRlWGNTdlN6RThXYlhOdHp0LVFxR2lGQXVnUEQyTjQzWDdiWlZmM0RXYzJsWWhmRWdSWEhHVWc?oc=5",
+        "summary": "美国空军表示，英国一处空军基地的可疑包裹事件已经得到控制。",
+        "pub": "Tue, 01 Dec 2026 19:18:38 GMT",
+        "image": ""
+      },
+      {
+        "headline": "奥斯卡影帝迈克尔·凯恩去世，享年93岁",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mOGVfWDRmVF9mYmdNVXgxT3RFZE5DaHBfZnNXTXd2VUNIclpIQ01jbExBTV81Y3kzQTFTU0NpZy1HZlpTMkRpNUpYZTVNQUlPYlpjb3JLdVJpUDJOcktPdnpmcUNvdnNZOWxCUUtrMGRUdw?oc=5",
+        "summary": "英国传奇影星迈克尔·凯恩去世，曾两次获得奥斯卡奖。",
+        "pub": "Tue, 01 Dec 2026 17:28:12 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "Reuters",
+    "outlet_zh": "路透社",
+    "items": [
+      {
+        "headline": "鲁比奥：任何国家有权击落其领空内的威胁",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQX2tETlFmNnB5cVRwRE9NY1NhQ2U4WF96a2xsVVIxU2tYTjlJNWVGdHVOTXRsLUpyelQ0RmtSMXFULXFsUUJMSUprWlpGZjZRdnRTQkh5WTZVdFFWSTBmQnhHV0lHR0o0Y2NzZ2ZVYjJMRHA4NkRqc0ZpaTZaWlFMX0VEVVVUVU5uZTZ5dFhLOVJvVE45Vk45S1lySEZJRDBYc1pZMHlGOE1UaDFTTUpVQVU0dw?oc=5",
+        "summary": "美国国务卿鲁比奥表示，任何国家都有权击落进入其领空的威胁。",
+        "pub": "Tue, 01 Dec 2026 20:42:55 GMT",
+        "image": ""
+      },
+      {
+        "headline": "美参议员预计将很快就阻止沙特核协议的提案投票",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQzNyVVVOd2pISlRxR280dTBWdTBNNmppMmRhbnFuOG5URWRjRTlOY2dNcXQ4ZEEzRGtIakxNVnVzOExyS0NYaFJNY1BiaHBYS3pxMGlvYi1KQm5RVnNrNzdoVkJ1RVVHXzlyZnQ3OXBzSXBsZFM4bE1ETUp3cU84dEtwdGdlOEhIcTlQRFZEZTVVZW1DVWtSa2ZCYWE1RmdjeUtPX2dYai1HLUU1RVhMaw?oc=5",
+        "summary": "美国参议员预计将很快就阻止与沙特核协议的提案进行投票。",
+        "pub": "Tue, 01 Dec 2026 20:48:40 GMT",
+        "image": ""
+      },
+      {
+        "headline": "美国众议院推进大规模能源许可法案",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX19zUHE5elJRZl9Za0NoTFVZZ21lTWdBcmVjRlNDY1pDX2luM0daLUlwZTVRSVc1WGJuVXFLZWpfZk5zOHNHaTU4anBmQWI3Q3hXbDNoZXp1Q0h3dEw4TS0tNThOSjRVSWliRlNCcUZBdXFDNzBOWkttcGlGRTk0RVpXRHN3VDJ6bXd0Mk5VU1RibHFKemYzbjVKeVFjcHlnenY2aA?oc=5",
+        "summary": "美国众议院推进一项旨在放宽能源项目审批的大规模法案。",
+        "pub": "Tue, 01 Dec 2026 19:19:29 GMT",
+        "image": ""
+      },
+      {
+        "headline": "特朗普称美国不寻求与伊朗达成协议",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA?oc=5",
+        "summary": "特朗普表示，美国目前不寻求与伊朗达成任何协议。",
+        "pub": "Tue, 01 Dec 2026 18:52:48 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "AP",
+    "outlet_zh": "美联社",
+    "items": [
+      {
+        "headline": "Anthropic称发现理论上破解互联网加密的方法",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1N3ck82cVZJTDlLbndKdDdpZDdnX2V0QUxZaURSa0ZtejZiNlR5UF9Jck01cWlxMWJyX285TTFOYU5LWk95TTB1MGh6LWkzUG9UeUZPX2hGRWpQUnFQazJGS0NMc0R3Nm5vNmhwcTJXVldzWU12R1A5dzVLU1dza3dpNzVpT0p1NzJOWGs2bE40Y1hqTEI3ZHNHSElBQTY1VkUw?oc=5",
+        "summary": "Anthropic表示发现了一种理论上可破解保护互联网的加密技术的方法。",
+        "pub": "Tue, 01 Dec 2026 00:23:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "印度下议院通过里程碑法案，扩大议会规模",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSTVhZjYydGVZcnpnYU9jeFVCOVJmcGxMbGcyLTVOY19VSVNTYUV3Q3NUNGpvZUU1alF3N0VLMEhMazlWZnZvWFhmU0ZMcjNnY2o5U2RUN0pKQmU2SnJHTWFwTnRIWDVGYmwtX09TLWNYQ0kxQU02Q3BabkpZZTFrQWZCcEE0SEpZc3gtN3djclNVQ2lHVjczQ1RUc0hkR0FtVE8wWEotZG4?oc=5",
+        "summary": "印度下议院通过一项里程碑式法案，扩大议会规模。",
+        "pub": "Tue, 01 Dec 2026 18:18:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "强风暴或给洛杉矶带来危及生命的洪水",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2ZJSWJndFFsbmJfYWFMV2Zka19hYzg0WXlKc2p4eEJBMTZXYmZwaWkzVVJQMXlBUFEtSkFYUDdWVHkzcVg5Wm52cVN0R2plaEZad3dWaWl0S0d2TWphcjEzY1NBZDFFVlphZl8tNUU1MUhBOTBBS1RYdEVWd3dHZ0dKTzNJelZfdDc2M19idlhOc0pzdE9sT0VkM3loX3dmTGdEdw?oc=5",
+        "summary": "一场强风暴可能给洛杉矶地区带来危及生命的洪水。",
+        "pub": "Tue, 01 Dec 2026 06:12:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "视频显示ICE特工将一男子从加州杂货店拖走",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaHJzYkdlYm1FeWZpWDVlZ0dHbVFBOHpTMXM3c1cyT05ZVE5zZVQ4U1RlNXdjTm5uV3d1UzNlSXFzT0k3MmQyX0FVdFV1WnVvRTRmWkRBU2sxT2RtZnA0ckZ2SEs0V2htNTd3RGhlU3BqTWtUYkxrY19PWmtjaTd5Zk4yajUwb0hXMjRhZmwyRUdFQzJhYU9ncUtTclFBYkZUWFVCZg?oc=5",
+        "summary": "视频显示，移民执法人员将一名男子从加州一家杂货店内拖走，旁人抱住他的腿试图阻止。",
+        "pub": "Tue, 01 Dec 2026 03:41:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "舒默连任民主党领袖，击败范霍伦的挑战",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOEs2eV9pQ0pGY1ZsNGgwb2VDdWx0ZERpZTJFQjVEdVRjS1pqcnlLSWhMSUJlX3RiZE9HcndoZGR4TE0teFFyRzJ2bzExYmlTODlyMTVXUTFzQXVFZFBIc2N1T200amVHMDdtUXdST3JXeUxNLTYxUXo5TllDVU5WdVRLc1M1cUJrSXQ3REFNaVF6a3lLdFhXbHBKdw?oc=5",
+        "summary": "舒默连任参议院民主党领袖，击败了范霍伦发起的挑战。",
+        "pub": "Tue, 01 Dec 2026 21:02:00 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "AFP",
+    "outlet_zh": "法新社",
+    "items": [
+      {
+        "headline": "Palantir与FIS合作，用AI改造制药生产",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMk5aV2o2Z3hKSmFpd19YMXBUbUZuOV84dnEtYk1kV1ZNRXBOeWx0UjJmQm5CWThtZDN2WlZrRWxQTFNBa1FFTWZTY243UlZpV0dHdURuczN2TUloRlBXME9UT2Z0QW8wbXgxTFpMMVcycU51TFVxdnhkRXdlQ1ZVWnB4a05kWWd0TDhWcC1EVXFJR2pfZWFUS21SdjRQdWpMUGhxcUhyNmVIY3RlaElhd0s5aw?oc=5",
+        "summary": "Palantir与FIS合作，以人工智能改造制药生产流程。",
+        "pub": "Tue, 01 Dec 2026 15:08:00 GMT",
+        "image": ""
+      },
+      {
+        "headline": "宝可梦在曼谷开设最大海外门店",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHNMcFRTcVYtOUVucElHcTFlbGM1R0xubTc2X0R6MG5XeDNVZHRiTlVkbzBheTZkV05KU3hWWUxBdUEyTXpkYkpxQTdlSGZXdno3NW9lY1ZYdklYbC0zaF9yZ1VHSkpwWEU4cFhRcFFUU1l4VzZYTUhUTlppMnZOYlJPN3JFRmdGcU5zUkE4TQ?oc=5",
+        "summary": "宝可梦在曼谷开设其最大的海外门店。",
+        "pub": "Tue, 01 Dec 2026 08:03:12 GMT",
+        "image": ""
+      },
+      {
+        "headline": "福特将于2028年中结束在德国的汽车生产",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vak9mTHpDUV96bE45emV4RVk1ZTdTTk9ia01uM1NPWG55WG55M0pkUjBSNkVwcWJDUmxLdzJvSWFMYmhyNEt4azlBMDNJQ08yZ01sMFlwdHQtank2aUZFcDVkaWtmYWpkcHpKTkwycThHQQ?oc=5",
+        "summary": "福特宣布将于2028年年中结束在德国的汽车生产。",
+        "pub": "Tue, 01 Dec 2026 14:23:00 GMT",
+        "image": ""
+      }
+    ]
+  },
+  {
+    "outlet": "The New York Times",
+    "outlet_zh": "纽约时报",
+    "items": [
+      {
+        "headline": "艾森科特有望组建不含内塔尼亚胡的新政府",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+        "summary": "艾森科特称已与反对内塔尼亚胡的政党达成组阁协议。",
+        "pub": "Tue, 01 Dec 2026 19:38:42 +0000",
+        "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-government-0001-bwhc/01int-israel-government-0001-bwhc-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "金正恩访华得到了什么？",
+        "url": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+        "summary": "朝鲜领导人的战略价值对中俄都在上升，其目标始终不变：被承认为拥核国家。",
+        "pub": "Tue, 01 Dec 2026 15:06:26 +0000",
+        "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-assess-01-mvtq/01int-nkorea-assess-01-mvtq-mediumSquareAt3X-v4.jpg"
+      },
+      {
+        "headline": "法国ISIS宣传人员被判16年监禁",
+        "url": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
+        "summary": "十多年前赴法加入“伊斯兰国”的法国女子埃米莉·科尼希被判16年监禁。",
+        "pub": "Tue, 01 Dec 2026 19:24:18 +0000",
+        "image": "https://static01.nyt.com/images/2026/12/01/world/01int-france-islamic-state-001/01int-france-islamic-state-001-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "以色列会换总理，还是会对伊朗发动新打击？",
+        "url": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+        "summary": "内塔尼亚胡正推动对伊朗发动新袭击，艾森科特则试图先把他赶下台。",
+        "pub": "Tue, 01 Dec 2026 16:59:22 +0000",
+        "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-israel-race-01-pgmb/01int-israel-race-01-pgmb-mediumSquareAt3X.jpg"
+      },
+      {
+        "headline": "乌克兰袭击远方俄舰，考验法律边界",
+        "url": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+        "summary": "盟友担忧，地中海与波罗的海的袭击可能波及欧洲国家。",
+        "pub": "Tue, 01 Dec 2026 10:12:31 +0000",
+        "image": "https://static01.nyt.com/images/2026/11/28/multimedia/01int-ukraine-strikes-legality-000002/01int-ukraine-strikes-legality-000002-mediumSquareAt3X.jpg"
+      }
+    ]
+  },
+  {
+    "outlet": "The Guardian",
+    "outlet_zh": "卫报",
+    "items": [
+      {
+        "headline": "阿联酋与美国在索马里的秘密空袭致平民死亡",
+        "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+        "summary": "调查披露，未公开的阿联酋空袭以“伊斯兰国”为目标，疑致平民死亡。",
+        "pub": "Mon, 30 Nov 2026 05:00:30 GMT",
+        "image": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc"
+      },
+      {
+        "headline": "开罗高速油罐车相撞起火，至少31人死亡",
+        "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+        "summary": "开罗环路上的油罐车事故引发大火，至少31人死亡、21人受伤。",
+        "pub": "Thu, 26 Nov 2026 00:39:10 GMT",
+        "image": "https://i.guim.co.uk/img/media/6812ad2841dc33db22e057b035ee4c97d0e86530/187_212_1857_1486/master/1857.jpg?width=140&quality=85&auto=format&fit=max&s=383efbd03159a528ed80f89ede390c4b"
+      },
+      {
+        "headline": "圣保罗圣诞装饰遭群嘲，市长被迫拆除",
+        "url": "https://www.theguardian.com/world/2026/dec/01/ghastly-eyesore-sao-paulo-christmas-decorations-spark-public-outcry",
+        "summary": "圣保罗的圣诞装饰引发公众抗议，市长被迫拆除，检方介入调查。",
+        "pub": "Tue, 01 Dec 2026 17:18:09 GMT",
+        "image": "https://i.guim.co.uk/img/media/0dc03ed913a8f83fee191f80458253942cbe1414/0_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=b98d65385b55591f3557e999db0f9fda"
+      },
+      {
+        "headline": "加拿大警告：发现AI驱动的网络攻击，部分政府网站或下线",
+        "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+        "summary": "加拿大称其数字网络遭到入侵，过去数周发现AI驱动的网络攻击。",
+        "pub": "Tue, 01 Dec 2026 03:19:08 GMT",
+        "image": "https://i.guim.co.uk/img/media/093d1b73f6a8d1a2e74ebecf217b4962d16a5c1e/115_0_5270_4214/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=d4b1b5a97a326105426b4807476d032f"
+      },
+      {
+        "headline": "马查多呼吁800万委内瑞拉侨民“回家帮忙”",
+        "url": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+        "summary": "委内瑞拉反对派领袖马查多在流亡归来后呼吁侨民回国参与重建。",
+        "pub": "Mon, 30 Nov 2026 19:51:44 GMT",
+        "image": "https://i.guim.co.uk/img/media/a362e8ff49e5db9360c164bbd9f8e63ca5992401/377_0_3767_3013/master/3767.jpg?width=140&quality=85&auto=format&fit=max&s=8033c5d29359a26bca70cd3a3ae3259a"
+      }
+    ]
+  },
+  {
+    "outlet": "Al Jazeera",
+    "outlet_zh": "半岛电视台",
+    "items": [
+      {
+        "headline": "也门政府军进攻胡塞控制区，战事蔓延",
+        "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+        "summary": "也门政府军在多个关键战场与胡塞武装的冲突加剧。",
+        "pub": "Tue, 01 Dec 2026 22:58:14 +0000",
+        "image": ""
+      },
+      {
+        "headline": "纽卡斯尔对阵曼联：英超前瞻与首发预测",
+        "url": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss",
+        "summary": "曼联带着岌岌可危的英超排名做客纽卡斯尔，保级威胁已成现实。",
+        "pub": "Tue, 01 Dec 2026 22:11:33 +0000",
+        "image": ""
+      },
+      {
+        "headline": "巴勒斯坦人要在2027年9月前投票，需要什么条件？",
+        "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
+        "summary": "巴勒斯坦方面称已准备好提前选举，但以色列的限制与加沙的流离失所构成障碍。",
+        "pub": "Tue, 01 Dec 2026 22:06:06 +0000",
+        "image": ""
+      },
+      {
+        "headline": "美国团体就加沙与制裁问题将特朗普和鲁比奥提交国际刑事法院",
+        "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+        "summary": "华盛顿一团体向国际刑事法院提交证据，称美国协助战争罪并试图破坏司法。",
+        "pub": "Tue, 01 Dec 2026 21:13:49 +0000",
+        "image": ""
+      },
+      {
+        "headline": "出生于加沙的进步派能否击败亲以色列参议员费特曼？",
+        "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+        "summary": "在2026年中期选举势头推动下，艾哈迈德·摩尔已提前启动2028年参议员竞选。",
+        "pub": "Tue, 01 Dec 2026 21:06:24 +0000",
+        "image": ""
+      }
+    ]
+  }
+]

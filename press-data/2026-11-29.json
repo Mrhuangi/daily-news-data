@@ -1,0 +1,302 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "国际法院驳回阿根廷阻止福克兰群岛石油钻探的申请",
+    "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+    "summary": "一家英以合资公司即将开始勘探油气，阿根廷以主权主张为由寻求阻止。",
+    "pub": "Sat, 28 Nov 2026 18:01:05 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+   },
+   {
+    "headline": "缅军空袭婚礼现场和学校，数十人丧生",
+    "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "summary": "缅甸军政府近几日对全国多地发动空袭，已造成数十名平民死亡。",
+    "pub": "Sat, 28 Nov 2026 16:53:20 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
+   },
+   {
+    "headline": "以军空袭加沙医疗诊所，无国界医生组织称两名工作人员遇难",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "summary": "以军称此次空袭打击的是“哈马斯恐怖分子”，世界卫生组织已予以谴责。",
+    "pub": "Sat, 28 Nov 2026 10:34:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
+   },
+   {
+    "headline": "OpenAI 反诉苹果，称其窃取商业机密",
+    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+    "summary": "ChatGPT 的开发商指控苹果通过一名前员工窃取商业机密。",
+    "pub": "Sat, 28 Nov 2026 11:35:34 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
+   },
+   {
+    "headline": "阿富汗爆炸致 10 名学生死亡、逾百人受伤",
+    "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+    "summary": "阿富汗内政部发言人称，爆炸由附近一处炸药库的疏忽引发。",
+    "pub": "Sat, 28 Nov 2026 14:10:01 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "洛杉矶机场地震现场：CNN 记者描述惊魂时刻",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5",
+    "summary": "CNN 记者萨拉·西德纳描述了洛杉矶机场在地震发生时的情景。",
+    "pub": "Sat, 28 Nov 2026 20:29:47 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普借洪水为高尔夫球场翻修计划造势",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTS3pHb3VnbnN6OHdZSWE2Y3pBbGZheXlaR00yOHJ1cTFTNGwxa3JLa3djU1g5OVdXVDVzNUE4VjdDTGVDc0oxdlQtcGVyb2Jld0tzTXBqeGpOUnFLWkVVMzIzckg0aXRwWV9aWjR1VjV0QVVMLWtDa3VuR1Y?oc=5",
+    "summary": "特朗普以洪水为例，为其高尔夫球场翻修计划进行辩护。",
+    "pub": "Sat, 28 Nov 2026 18:48:24 GMT",
+    "image": ""
+   },
+   {
+    "headline": "内塔尼亚胡走投无路，向主要对手艾森科特提出权力分享",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbXZlRDQ5YUU3RFQ0QXVSZzVxeGNlcXZTMVZiT3FqV01qcVBHelp1aE9RU1VZcGIzd0l2V1NraHBhTGpQbmx3T084Zk1LeDdEbDBSRWtQRUJRaWhFRXJORS1wY29OZEl5eXlIYktmcnVUX1R4Zjh5Y19WeDE?oc=5",
+    "summary": "在失去权力的风险下，内塔尼亚胡向主要对手提出权力分享方案。",
+    "pub": "Sat, 28 Nov 2026 17:55:23 GMT",
+    "image": ""
+   },
+   {
+    "headline": "湖人球星东契奇遭球迷推搡，安保介入",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw?oc=5",
+    "summary": "东契奇在被球迷扔腕带后遭推搡，安保人员随即介入。",
+    "pub": "Sat, 28 Nov 2026 16:51:59 GMT",
+    "image": ""
+   },
+   {
+    "headline": "万斯在 2028 年大选前面临新的尴尬现实",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3NzenkweDQ3NjFGMS1PbFA0cTlFcGJNZ3FQcFFhYjlsVmFGUFduczNKQkMtQ0lLOXJkakZLMC1YSDQ3RlV1a05vNlh1Y0VIcVlUMTNpX1ZzM25fMXVnVzlycllMRWlvTnIxNUNqNmhNdXBIWDV2cFRqUm80Zy1BVEpWVF9NTVFW?oc=5",
+    "summary": "万斯在 2028 年大选临近之际，面临新的不利现实。",
+    "pub": "Sat, 28 Nov 2026 17:00:15 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "特朗普支持的 World Liberty 加密代币一夜暴跌约 50%",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+    "summary": "特朗普支持的 World Liberty 加密代币一夜之间下跌约 50%。",
+    "pub": "Sat, 28 Nov 2026 16:46:13 GMT",
+    "image": ""
+   },
+   {
+    "headline": "联合国报告员阿尔巴内塞遭哥斯达黎加拒绝入境后抵达墨西哥",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+    "summary": "联合国报告员阿尔巴内塞在被哥斯达黎加拒绝入境后抵达墨西哥。",
+    "pub": "Sat, 28 Nov 2026 20:31:27 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国黑色星期五线上消费增长 11%，达 131 亿美元新高",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNTJIWUpidWRfdHdlYTBGRHFseHBGSm9rQnVTNzBfSGhZQnBnUFJFRVE2TDlCM3JSNEpieHJISnBhNDVsODZxYTktRjRrLVc1OFB1VnhWd0h4UktMa0JwSzBQdGlsUFU1RnRJWFdXMVJUWnBxcVdkdjltS1kyajFpSHE3RkhCZFM4aVlIQkJBVGFWWU9jblFFUXB1bGg3UlZ6SU85VTh2R09KWGNKWnBfZ3BjdnZXZ0FXdWx5UUZsSVBwUzNvSVFGaTZvZURqTnVIWGow?oc=5",
+    "summary": "美国黑色星期五线上消费增长 11%，创下 131 亿美元的新纪录。",
+    "pub": "Sat, 28 Nov 2026 15:52:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "瑞典萨博获乌克兰 4.92 亿美元雷达订单",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRWVwbWNBVW5IbjdYWkNfZzNjWEV5WTVKUHQ3bnI5SDl0QmRTTVNrNUdTLUY0dy1vTEZiSXFFMEt6ODBkeTV3MGZMb1dXZDhnT1MzQ1o3MGpKekgzRzRDdW9FVE8wQUtHV0U2V1lON1dfd21Ob3NRRnM4UUt5dkRSRURZX2o3UzRCdjNlZG13eTJqekFDdkVNcmdjWkJKRGQxOTY2LUdhdHdabU1EcDhmTDY5OA?oc=5",
+    "summary": "瑞典萨博公司获得乌克兰一份价值 4.92 亿美元的雷达订单。",
+    "pub": "Sat, 28 Nov 2026 16:43:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "阿尔巴尼亚学生领导的反政府抗议演变为暴力冲突",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+    "summary": "阿尔巴尼亚一场由学生领导的反政府抗议演变为暴力冲突。",
+    "pub": "Sat, 28 Nov 2026 16:48:01 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "台湾反对党在地方选举中保住台北，北京密切关注",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+    "summary": "台湾反对党在受到中国密切关注的地方选举中保住了台北市的控制权。",
+    "pub": "Sat, 28 Nov 2026 16:30:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "乌克兰至少 10 人丧生，俄方称击落近创纪录数量的无人机",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+    "summary": "乌克兰至少 10 人丧生，俄罗斯称击落了接近创纪录数量的无人机。",
+    "pub": "Sat, 28 Nov 2026 16:52:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国联合保真银行被接管，为 2024 年以来最大银行倒闭案",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5",
+    "summary": "美国联合保真银行被接管，成为 2024 年以来美国最大的银行倒闭案。",
+    "pub": "Sat, 28 Nov 2026 17:30:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "两天内逾 1200 名移民抵达希腊克里特岛和加夫佐斯岛，2 人死亡",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLU9LVnpJZzNNaUw1bVdYSWdDVkJOSDZ5eFJGZlZlZXNqZVByS3UyS0NBY0p4Ym9kVVg0T0xFWUxtTUhmQnNHSmRXNFlPcWs3dG44YXBEbVA2WmJ0X2V4MW5Xd3RDRGRkYlloNHZBQkZGWFFBMERuNXA2WjdSc2VrV0dQSFllbVFKLXFWQlEzWm9WaU91SjBYa3JqTGdYdHdaYVQzR0hoQnhrVlE?oc=5",
+    "summary": "两天内有 1200 多名移民抵达希腊克里特岛和加夫佐斯岛，据报 2 人死亡。",
+    "pub": "Sat, 28 Nov 2026 17:44:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "选民发出警告，但特朗普仍坚持既定议程",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSTFwWFpWV1dIMVdveDdWZWMxQnZLWHpVNHM2bDZlLUFTSHJoYXhWRV9wV0F5VzJjUXNFcG82Zm9jdkh2NFBwYkN5NmV2YnNlZUxwQlFKLU9CTDhZRnRRdHZacEMtNE1ydTZDbWl0SVJBdUNFZ0NwWGVFUlNwajZhN3plSG9JdFJiX1FUSUZsWWdiQ29wTUhmLUhNYnFZUklMaXNKbkk0YTJ3X3BlSXJZSVEzbW9vbXNEeFE?oc=5",
+    "summary": "选民已发出警告，但特朗普仍坚持推进自己的议程。",
+    "pub": "Sat, 28 Nov 2026 12:51:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "马里宁克服眩晕，夺得 NHK 杯冠军",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqd0wtR252LW5PWktnZGJvbWZfaEVvQmNFLUFLN05IUkI1elJyWE1odWR5R2pwRzNjRjc4QlF2V3BsZ3lpZzlMc0FoVQ?oc=5",
+    "summary": "马里宁在与眩晕作斗争的情况下赢得了 NHK 杯冠军。",
+    "pub": "Sat, 28 Nov 2026 14:32:15 GMT",
+    "image": ""
+   },
+   {
+    "headline": "协议还是没协议？英欧就学费问题讨价还价",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVYnRCSDJxU0E5eU5SSHZZd1J3QTAtSUR3cFozZVI3WUlVTDFPY3RQcUlWUHlGXy1QQlZxQXNxT3VreHJ0RjEtZXpuOW9OcGVHczVxS3VRTEJJM1JqUW9tbms2OTZPdmxsRFRjUDZtc2VGYVV0ZUpGdQ?oc=5",
+    "summary": "英国与欧盟正就学费问题展开讨价还价，协议前景未定。",
+    "pub": "Sat, 28 Nov 2026 07:05:30 GMT",
+    "image": ""
+   },
+   {
+    "headline": "拉齐奥客场击败都灵，继续意甲冲刺",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QNWc4ZEVVQ0kwSVhaVWROQ1NZVUFMblZiWFg0MXBwM0pmczZjdXkxMjlLOW93MWNXVk5uMkVSMWNQci1IbE1hVjBrSXIwbmtGY0hSeE1qa0ktekRaTElUMFVCSVkyaGg3aFBmWm13?oc=5",
+    "summary": "拉齐奥在客场击败都灵，继续保持意甲争冠势头。",
+    "pub": "Sat, 28 Nov 2026 19:04:03 GMT",
+    "image": ""
+   },
+   {
+    "headline": "老将旋转投球手里昂遭弃用后仍留一线希望",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3YwcXFiejhPQm1FLUZpdjNkXzF2bUw1aWtJMmdpd3M3ZXVURnA2YWs3MjJOZndHZGtrX0lKTGFnbldGT2RZcTZKU2M2cTY3cjRxTFRCQWFlOHVIMnN5VjU5aWpFWW9PUTNxMjFnZzVLTXJqcDZWUXNjMDYtaXh6UkdYbEJnLXI5Q1FKdWNMT2R4Zw?oc=5",
+    "summary": "里昂在被排除出对阵新西兰的测试赛阵容后，仍有机会重返国家队。",
+    "pub": "Sat, 28 Nov 2026 05:02:57 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "逃出叙利亚臭名昭著的监狱，却仍被其恐怖阴影困住",
+    "url": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+    "summary": "艾哈迈德·沙勒本以为会在塞德纳亚监狱中丧生，十年后突然获释，他享受婚姻与为人父的喜悦，却始终难以摆脱阴影。",
+    "pub": "Sat, 28 Nov 2026 22:56:52 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "乌克兰深入打击规模与范围不断扩大，遍及俄罗斯境内及以外",
+    "url": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+    "summary": "这场旨在切断莫斯科战争机器燃料、武器与资金的行动，已遭到特朗普政府的批评。",
+    "pub": "Sat, 28 Nov 2026 20:20:41 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg"
+   },
+   {
+    "headline": "加拿大北极预备役军人熟悉这片土地，年轻人却越来越不了解",
+    "url": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
+    "summary": "加拿大依靠因纽特人与原住民巡逻队员的传统土地知识守护最严酷的边疆，但这种知识正在消失。",
+    "pub": "Sat, 28 Nov 2026 10:00:44 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "西班牙大选或将赶下桑切斯，这位在海外备受推崇的左翼人物",
+    "url": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
+    "summary": "西班牙首相佩德罗·桑切斯是特朗普的坚定批评者，在周日全国大选中面临右翼挑战，形势严峻。",
+    "pub": "Sat, 28 Nov 2026 05:01:10 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-spain-election-zhfc/28int-spain-election-zhfc-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "“为 mara 疯狂”：自创舞蹈运动助尼日利亚年轻人逃离日常奔波",
+    "url": "https://www.theguardian.com/world/2026/nov/27/mad-about-mara-the-diy-dance-movement-helping-young-nigerians-escape-the-daily-grind",
+    "summary": "这场运动源于一位艺术家被排除在音乐视频之外，如今已在尼日利亚文化版图中掀起波澜。",
+    "pub": "Fri, 27 Nov 2026 06:00:56 GMT",
+    "image": "https://i.guim.co.uk/img/media/420a704a7b9337bcc84564de8c0db0836d052aac/433_0_5275_4223/master/5275.jpg?width=140&quality=85&auto=format&fit=max&s=558556ddc90089bd8666c299074f9675"
+   },
+   {
+    "headline": "“我不再是阿联酋官员”：联合国秘书长热门人选努塞贝试图摆脱苏丹问题包袱",
+    "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
+    "summary": "美国与俄罗斯支持的秘书长候选人正在展开魅力攻势，她能否克服伦敦的反对？",
+    "pub": "Thu, 26 Nov 2026 12:37:42 GMT",
+    "image": "https://i.guim.co.uk/img/media/5dab08ae82f0cdc38be48420021d99592e503797/0_0_3822_3059/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=a19115f842ffc6bbcb990cff25c5d26d"
+   },
+   {
+    "headline": "开罗高速公路油罐车相撞起火，至少 31 人死亡",
+    "url": "https://www.theguardian.com/world/2026/nov/25/people-killed-fuel-tanker-crash-ignites-large-fire-cairo-highway",
+    "summary": "环绕埃及首都的环路发生大火，造成至少 21 人受伤，多辆汽车与摩托车被烧毁。",
+    "pub": "Thu, 26 Nov 2026 00:39:10 GMT",
+    "image": "https://i.guim.co.uk/img/media/6812ad2841dc33db22e057b035ee4c97d0e86530/187_212_1857_1486/master/1857.jpg?width=140&quality=85&auto=format&fit=max&s=383efbd03159a528ed80f89ede390c4b"
+   },
+   {
+    "headline": "厄尔尼诺致秘鲁与厄瓜多尔河水泛滥",
+    "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "summary": "连绵数周的暴雨已在厄瓜多尔造成至少 34 人死亡，气象部门警告还将有更多降雨。",
+    "pub": "Sat, 28 Nov 2026 21:47:53 GMT",
+    "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&quality=85&auto=format&fit=max&s=b94ff5c87091037211c992dee3e2af2f"
+   },
+   {
+    "headline": "特朗普打击行动粉碎危地马拉气候移民的美国梦",
+    "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+    "summary": "随着干旱加剧，越来越多气候移民向北跋涉，但美国驱逐行动加码，危地马拉农村居民的选择越来越少。",
+    "pub": "Sat, 28 Nov 2026 16:00:44 GMT",
+    "image": "https://i.guim.co.uk/img/media/b89ec80234738b8d7d92f09174624f3e678927ab/1561_521_6229_4983/master/6229.jpg?width=140&quality=85&auto=format&fit=max&s=cdc42eb6d96ac3ca7855ceacd788690d"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "“GTA：约旦河西岸版”讽刺短剧呈现巴勒斯坦人真实生活",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+    "summary": "一则讽刺短剧以《侠盗猎车手：约旦河西岸版》调侃国家安全部长本-格维尔。",
+    "pub": "Sat, 28 Nov 2026 22:01:23 +0000",
+    "image": ""
+   },
+   {
+    "headline": "西班牙会 50 年来首次选出右翼政府吗？",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+    "summary": "在一场欧洲左翼政治最后堡垒之一举行的提前选举中，西班牙选民将做出选择。",
+    "pub": "Sat, 28 Nov 2026 20:47:34 +0000",
+    "image": ""
+   },
+   {
+    "headline": "巴拉圭乌埃诺银行倒闭余波：前部长被捕",
+    "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+    "summary": "一名前经济部长因涉嫌与倒闭的乌埃诺银行有关的金融犯罪被拘留。",
+    "pub": "Sat, 28 Nov 2026 19:17:10 +0000",
+    "image": ""
+   }
+  ]
+ }
+]
