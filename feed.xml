@@ -9,7 +9,7 @@
 <link>https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56</link>
 <guid isPermaLink="false">https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56#2026-12-05</guid>
 <pubDate>Fri, 04 Dec 2026 23:40:00 GMT</pubDate>
-<description>《华尔街日报》12 月 3 日晚援引知情人士报道，OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，比公司内部四季度目标低近两成，增长停滞主因是新模型 GPT-6.2 反响平平。值得注意：OpenAI 曾承诺年底前年化收入至少达到 700 亿美元，如今只剩一个月，这个缺口正从一家公司的财报变成整条 AI 供应链的估值问题，甲骨文等供应商股价应声下跌。</description>
+<description>《华尔街日报》12 月 3 日晚援引知情人士报道，OpenAI 11 月底年化收入约 500 亿美元，与两个月前基本持平，比内部四季度目标（约 620 亿美元）低近两成，增长停滞主因是新模型 GPT-6.2 反响平平。值得注意：OpenAI 曾承诺年底前年化收入至少达到 700 亿美元，距公开承诺仍差 200 亿、约三成，如今只剩一个月，这个缺口正从一家公司的财报变成整条 AI 供应链的估值问题，甲骨文等供应商股价应声下跌。</description>
 </item>
 <item>
 <title>DeepSeek 立下三级风险框架：最强模型可能不再开源</title>
@@ -30,7 +30,7 @@
 <link>https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/</link>
 <guid isPermaLink="false">https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/#2026-12-05</guid>
 <pubDate>Fri, 04 Dec 2026 23:40:00 GMT</pubDate>
-<description>阿里 12 月 4 日在 Hugging Face 开源 Qwen4-35B-A3B，Qwen4 家族首个开放权重模型：35 亿主参数、每步激活约 30 亿，原生支持文本、图片与视频输入，上下文 100 万 token，Apache 2.0 协议可商用。值得注意：模型小到可以塞进一台 32GB 内存的 Mac，却带着旗舰的架构，阿里赌的是，让更多人本地跑起来比参数大更重要。</description>
+<description>阿里 12 月 4 日在 Hugging Face 开源 Qwen4-35B-A3B，Qwen4 家族首个开放权重模型：350 亿总参数、每步激活约 30 亿，原生支持文本、图片与视频输入，上下文 100 万 token，Apache 2.0 协议可商用。值得注意：模型小到可以塞进一台 32GB 内存的 Mac，却带着旗舰的架构，阿里赌的是，让更多人本地跑起来比参数大更重要。</description>
 </item>
 <item>
 <title>Anthropic 将于 12 月 21 日加入纳斯达克 100，股价创收盘新高</title>
