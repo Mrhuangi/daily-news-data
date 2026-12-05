@@ -1,0 +1,309 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美军行刑队处决胡德堡枪击案凶手",
+    "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "summary": "美军执行了自 1961 年以来首次军方死刑，行刑方式为枪决，此前经历了多年的法律诉讼。",
+    "pub": "Sat, 05 Dec 2026 21:48:29 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+   },
+   {
+    "headline": "巴基斯坦矿场武装袭击致 8 死，多人被劫持",
+    "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "summary": "武装分子袭击俾路支省雷科迪克矿业项目，造成 8 人死亡，其中包括三名外国人，另有数十人一度被劫持。",
+    "pub": "Sat, 05 Dec 2026 23:09:51 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+   },
+   {
+    "headline": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁",
+    "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+    "summary": "沃尔兹将于明年 1 月上任，此前该职位自 10 月凯蒂·扎卡里亚短暂任职五天后一直空缺。",
+    "pub": "Sat, 05 Dec 2026 10:04:08 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+   },
+   {
+    "headline": "曼吉奥尼律师请求最高判处 25 年监禁",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+    "summary": "28 岁的曼吉奥尼已于 8 月承认联邦指控，罪名是 2024 年谋杀联合健康保险首席执行官布莱恩·汤普森。",
+    "pub": "Sat, 05 Dec 2026 20:46:13 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+   },
+   {
+    "headline": "美军战机在霍尔木兹海峡坠毁，飞行员获救",
+    "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "summary": "特朗普称飞行员“状态很好”，坠机原因尚不清楚。",
+    "pub": "Sat, 05 Dec 2026 19:04:15 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "泰勒·斯威夫特怀孕了吗？别多管闲事",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yNU9EZ25pRnVOYU0zVnBzNWpxVS1iMXFPRnhUUXlzc3UydWZTbnB4NXNsTWhNVEtQbWxReV8yWE4wZzZvVC1UNjg1NlBHWWpIS2lkY2EyWEY3aHZUSU5QQnNSV3NweDk3TlpyN29zeUJhUkx3?oc=5",
+    "summary": "针对有关泰勒·斯威夫特怀孕的猜测，文章认为这是她的私事，外界不必追问。",
+    "pub": "Sat, 05 Dec 2026 17:30:15 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普这项建设工程或成下一个“倒影池”式败笔",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3dfQXRzZWFNWkpYd1V2RVdzdEZqY25sYU1LM2FNeFVMb1JpZnBRMEJaSDRPOWR3b210OW1HdVhaZWk4RmlqLTNuX2dLRFVtMHhtaU8ySEc1MDY0VVlLTVRLQmhwdTEwTEgtZjYyZ0l4OXJvRl9KaDU1NE9FamN0b2Ryd1NnbUI0NGh4dlAxUVNlU1FzLUlfR0h5S2VlYW1qNmtEdHo0aDBoVHBIZEE?oc=5",
+    "summary": "文章认为，特朗普主导的这项建设工程存在重蹈“倒影池”覆辙的风险。",
+    "pub": "Sat, 05 Dec 2026 17:00:15 GMT",
+    "image": ""
+   },
+   {
+    "headline": "黄仁勋对自己的安全许可一无所知为何是个危险信号",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRW15d2owcVZ6aXBRS2xHZms0NEl4S29US0pzTXpUSUNmRVJRd1lVMDB2SHljVkFKZVJzTTFjZG9Ua0tRMmhMRGk3enRrdEMyWG9uWFJzN3c4UlNjbXRMZHd2eXJ5QTZ6UWRDQlZoVDVxUHNoSFd0Z3RudVpvSmJrQnJsRTBiaktq?oc=5",
+    "summary": "文章认为，黄仁勋不清楚自身安全许可状况，暴露出值得警惕的问题。",
+    "pub": "Sat, 05 Dec 2026 17:00:16 GMT",
+    "image": ""
+   },
+   {
+    "headline": "马斯克之父埃罗尔疑似轻微中风，在罗马住院",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1SkIxdm95SExMSXNxSmhCYWNmNUtPekxIUXo3cmV1NWJRU3lHbG5lbk1qT084RW1SM05LdnIxNC1xdkdhb3dPQzhDNkFWandPOXdFUy1kc0Jrckd4cVljSEpoZGp3NEZHQkMzRXpfNjlFaUhyZmFr?oc=5",
+    "summary": "埃隆·马斯克的父亲埃罗尔在罗马因疑似轻微中风住院。",
+    "pub": "Sat, 05 Dec 2026 15:38:08 GMT",
+    "image": ""
+   },
+   {
+    "headline": "军情六处处长：俄军在乌克兰战争中阵亡逾 60 万",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41cGVLV1JLaU9zdENRUVBsWHhnRDlRYnMzYTFaM1JJM29DU1NidUVva21VVHdMRmxHUlN0cUN1dlhoS3ZuUW9rZmRWT0s3NWd6eE1HdUMwejJKSHdmM0NwX3lKRi1NQWIyWGxkb3RYYkFqQQ?oc=5",
+    "summary": "军情六处处长在罕见公开讲话中称，自俄乌战争爆发以来，已有超过 60 万俄军士兵阵亡。",
+    "pub": "Sat, 05 Dec 2026 13:06:38 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "OpenAI 与 Anthropic 加快防范密码学攻击",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+    "summary": "两家公司正在加快采取措施，防止密码学攻击。",
+    "pub": "Sat, 05 Dec 2026 19:58:12 GMT",
+    "image": ""
+   },
+   {
+    "headline": "中国称在南海对菲律宾船只使用水炮",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53?oc=5",
+    "summary": "中国表示，其在南海对一艘菲律宾船只使用了水炮。",
+    "pub": "Sat, 05 Dec 2026 17:25:42 GMT",
+    "image": ""
+   },
+   {
+    "headline": "梅赛德斯达成劳资协议，德国工厂关闭计划暂缓",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZW9Vb3gxaE1oRlZiZ0c4RktZeHlKQXdhWVRIR2w4d3dCcFdZbjhYT3ZyOEg0WVJmVFdvNVVNSTZjaFFQLXB3U0RtYjZWWC16R0ZubGU3clF5dzdhaWpyazUtSHliLUQxWklPa1BLU2xZYlJtQnJ1RDRGb1ViQm9GYjhkMUZSTU1zbTdFRk9IeTVIbTVZd3JabmY4SlZjRThXdHQ1UEZzc3I5MjlZUTdLWlJaZ19yQ28?oc=5",
+    "summary": "梅赛德斯与工会达成劳资协议，德国工厂关闭的计划暂时搁置。",
+    "pub": "Sat, 05 Dec 2026 17:14:12 GMT",
+    "image": ""
+   },
+   {
+    "headline": "比特币下跌 13.8%，报 41399 美元",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41Y2VkSEpJNkhpZ0JOdl9FXzY3QXFaVnpmSmpFM1NUQXVSblo4LWtjWFlWWjdQMnVLLUx0RnZsNHd2V1RXZUVkUUFhSUdWeTNaclktRTdqUE02emJKZlBlVURDdnZXZjNrYVdFR1hxamIyTV9ESFE?oc=5",
+    "summary": "比特币下跌 13.8%，价格报 41399 美元。",
+    "pub": "Sat, 05 Dec 2026 13:15:15 GMT",
+    "image": ""
+   },
+   {
+    "headline": "克里姆林宫要求欧洲澄清在乌克兰谈判问题上的立场",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYXk5anlRUTRfQ3pmanVFWS1YMXlKbF9DNmMzV1dIamlreFU5aE9uTHowYUE1RWNJT1YxeC1fNC1vRjNneTFCQnJfcUk3VHBnWUg1UkMxZWYydWpTSVRKR25Ca2xiZFY0d2dSRi1tT29xS1pROUNmc1NLb2dIS1F6ZGxqQmNlZWpPWnkzS0xaUE1GTG9kLUNGRjYyOUZwck5IVXhTdnlVdzRIOGY1VnMtVVB1VEo0U2FjbDdOZGlZTi1WU3VuSktaag?oc=5",
+    "summary": "据官方媒体报道，克里姆林宫要求欧洲方面澄清其在乌克兰谈判问题上的立场。",
+    "pub": "Sat, 05 Dec 2026 13:05:43 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "华裔厨师在纽约地铁遇袭后身亡，12 岁少年在被指控者之列",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNemhwcEZDYzE1R0xCT1RWN2s4c3VCbkVDeEw2NjVpSjNVaEI0YXoyVnBydDd5bjhqekstTjJ5ZXppUVp2S0JOelRkQ25OWWtoYWxvZUlqc2Y1a1BkWVpYR0hiS1I2ckluSlFOVy1NaU5PMnhLM1FSQm8yRGI0T3ZJVDRfaS1QelBGVmlDNGVmaVRrb1NGWFVkc1ppVHQ?oc=5",
+    "summary": "一名华裔厨师在纽约地铁遇袭后身亡，被指控者中包括一名 12 岁少年。",
+    "pub": "Sat, 05 Dec 2026 15:37:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普将加州国家森林以约翰·韦恩命名",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNY2c0RlZxaDRWS0F1ME1RZ1p5aVhDYmlyOFhSdjVvcWQ1RGg1OV9URkxENmFBcE9fdTl6R0F4TWxKUl9WZ1BZQW5IVUZmUzJxZXI0T0ZvM0dmbXZWNExRQS1NU0tJUUVzVU1ybmdDbUNSQzlmaWVnSFdMSzduWWJuNmdYOW55VXMzZmY4Qjc2Z3lDVHNPR2E4bGhJUFQ3VzlBWUVhWnRn?oc=5",
+    "summary": "特朗普将加州一处国家森林以影星约翰·韦恩命名，此前几天附近一座机场刚移除了约翰·韦恩的名字。",
+    "pub": "Sat, 05 Dec 2026 04:29:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "曼联与考文垂的英超比赛因球迷抗议推迟",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUjZlX1FQR3VTNTNEaC13TXdSa0NjMDR1VHhxbHAzREd5NFF1NlpwTEY0QnJWeG44S2xabzhKdnlrRWZib2xjY3JpNUdsMEtxUUJ5RmdoUUpzeVJsZXNWTnQ1TVZoMEZmMmdyZXJydlEwakFJX2JIVmdsMlpsQ29kY2hfdkw3TUtsRGxZNHRBUmpEYVYwWlE?oc=5",
+    "summary": "球迷抗议导致曼联球队大巴无法离开训练场，曼联与考文垂的比赛因此推迟。",
+    "pub": "Sat, 05 Dec 2026 17:03:51 GMT",
+    "image": ""
+   },
+   {
+    "headline": "杜邦称赞法国队末段发力击败南非",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fd1FHZVRnM2huWmxnZnZoZHJCRDlOM1FwbHp1RGhHdnNxN01yWV9CX3ZTRkJiY3NtekwzVnVYY2lxUkd3TmJDU0RZNA?oc=5",
+    "summary": "杜邦称赞法国队在比赛末段发力，最终战胜南非队。",
+    "pub": "Sat, 05 Dec 2026 03:16:55 GMT",
+    "image": ""
+   },
+   {
+    "headline": "马刺击败独行侠、老鹰力克 76 人，晋级 NBA 杯半决赛",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT0NoUGFMbUxFMEo3NmktWUJ0YUJ4aHlSdXZYOGhjVEZZMmVmVHkyNFFDaWFpQ3ZabDdfYkpWOUZLMmQ5Tnpfa0RkdjJxZjVOdW52SkFXN3JrN0ozZi1ZMl8xd3dLdDBGVmtUdktENHgxMlhydmZsNnkzMVRJLUM4MXFOcmJLZw?oc=5",
+    "summary": "马刺击败独行侠、老鹰战胜 76 人，两队晋级 NBA 杯半决赛。",
+    "pub": "Sat, 05 Dec 2026 07:03:56 GMT",
+    "image": ""
+   },
+   {
+    "headline": "危机加深，德国汽车零部件供应商谋求转型",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9IQzBieGJlOE9OS1U2Z0FiNE1iWTZXVVZMdzZzU2lSVERvXzlVeHkxbGc0dWFkQmF6ajg1WlpOdndabkxIVzduOS14bw?oc=5",
+    "summary": "随着危机加深，德国汽车零部件供应商正在拓展新业务以谋求出路。",
+    "pub": "Fri, 04 Dec 2026 23:47:14 GMT",
+    "image": ""
+   },
+   {
+    "headline": "IonQ 入选英国 ProQure 国家量子计算计划",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVDg2Ujd5YnNfdVM5QTZyOGlaamdYTVdYVDl2Vkw0OXUyOHh4R1BDQjUyNy1HOEpGcGxua1ZWMGhySWVRRjZVQS1rc3JwazJxMVJnTHh6T0g2SWtxTnZwdW1yT3IyMExsWU1WclVPdzZ4VkJnTm9FZTZQN09PZURWVElLQWE0Vk5sVjR6U1hxaEdDaXhQVmN4RVgxYTVZMnd5VVF3VnZ4MlRJdGdvdGpENzdPSFdkUGw0SG5kRA?oc=5",
+    "summary": "IonQ 入选英国 ProQure 国家量子计算计划，成为同时获得英国与美国多个国家量子项目认可的唯一公司。",
+    "pub": "Sat, 05 Dec 2026 09:00:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "冈比亚独特的弹珠投票制度面临不确定的未来",
+    "url": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+    "summary": "冈比亚用弹珠投入大金属桶的选举传统已延续半个多世纪，有人希望用人工智能取而代之。",
+    "pub": "Sat, 05 Dec 2026 13:23:06 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Gambia-marbles-PROMO/05int-Gambia-marbles-PROMO-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "美中 AI 竞赛让世界其他国家感到不安",
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+    "summary": "两个超级大国正在重塑经济秩序，世界其他国家大多被排除在外，阵营分化正在加剧。",
+    "pub": "Sat, 05 Dec 2026 05:01:08 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "黄仁勋国会受质询后，中国国内既有同情也有愤慨",
+    "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+    "summary": "一些中国评论人士认为听证会带有种族因素，分析人士则认为两党对收紧先进芯片出口管制的共识正在硬化。",
+    "pub": "Sat, 05 Dec 2026 09:55:43 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "苏丹战争笼罩联合国秘书长竞选",
+    "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+    "summary": "英国以阿联酋在苏丹战争中的角色为由，阻止一名阿联酋外交官竞选联合国秘书长，此举考验着与这个海湾盟友的关系。",
+    "pub": "Sat, 05 Dec 2026 05:01:19 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg"
+   },
+   {
+    "headline": "小型飞机在哈瓦那上空撒传单，呼吁推翻古巴政府",
+    "url": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+    "summary": "一名加拿大飞行员驾驶小型飞机在古巴首都上空撒下传单，希望推动政府倒台，他还携带了卫星电话和牛肉等物资。",
+    "pub": "Sat, 05 Dec 2026 00:49:20 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04int-cuba-leaflets-ctkb/04int-cuba-leaflets-ctkb-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "肯尼亚野生动物保护区负责人被捕，引发保护争议",
+    "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "summary": "奥佩杰塔保护区负责人的拘留，正值对该保护区的审计期间，今年已有 17 头黑犀牛在该保护区死亡。",
+    "pub": "Fri, 04 Dec 2026 07:00:39 GMT",
+    "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
+   },
+   {
+    "headline": "尼日利亚记者因网络跟踪法被拘，引发愤慨",
+    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "summary": "曾调查政府腐败指控的两名尼日利亚记者在大选前夕被羁押，引发外界愤慨。",
+    "pub": "Thu, 03 Dec 2026 16:13:15 GMT",
+    "image": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78"
+   },
+   {
+    "headline": "易卜拉欣·马哈马连续第二年登顶年度艺术影响力榜",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
+    "summary": "加纳艺术家易卜拉欣·马哈马蝉联年度艺术影响力榜榜首，是该榜单 25 年历史上第二次有人蝉联。",
+    "pub": "Thu, 03 Dec 2026 00:01:35 GMT",
+    "image": "https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=140&quality=85&auto=format&fit=max&s=a9c9105bb7246019eecea9ceda4f30d0"
+   },
+   {
+    "headline": "数千人涌向古巴海滩，搜寻沉船冲上岸的货物",
+    "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+    "summary": "一艘货船在风暴中沉没后，巧克力、啤酒、香烟和电器等货物被冲上岸，数千人涌向古巴一处海滩搜寻。",
+    "pub": "Fri, 04 Dec 2026 18:38:47 GMT",
+    "image": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=61ca110d502a3d6f2681efeb35266c8e"
+   },
+   {
+    "headline": "委内瑞拉反对派人物埃德蒙多·冈萨雷斯结束流亡回国",
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "summary": "被广泛认为赢得委内瑞拉上次总统选举的冈萨雷斯，在为躲避马杜罗镇压流亡两年后回国。",
+    "pub": "Fri, 04 Dec 2026 14:14:50 GMT",
+    "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "谷歌地图如何让巴勒斯坦人失望",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+    "summary": "半岛电视台记者解释，谷歌的地图系统如何助长了以色列占领的常态化。",
+    "pub": "Sat, 05 Dec 2026 22:38:26 +0000",
+    "image": ""
+   },
+   {
+    "headline": "F-16 在霍尔木兹附近坠毁，美伊战争以来美军损失了多少飞机",
+    "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+    "summary": "自今年 2 月美以对伊朗开战以来，已有至少 82 架美军飞机损失或受损，其中大多是无人机。",
+    "pub": "Sat, 05 Dec 2026 22:16:18 +0000",
+    "image": ""
+   },
+   {
+    "headline": "亲巴勒斯坦游行者在罗马集会，担忧新的反犹主义法",
+    "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
+    "summary": "1000 多名示威者在罗马游行，挥舞巴勒斯坦旗帜，反对意大利新的反犹主义法。",
+    "pub": "Sat, 05 Dec 2026 21:44:31 +0000",
+    "image": ""
+   },
+   {
+    "headline": "迈亚丁电视台记者直播时被橡皮子弹击中",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
+    "summary": "迈亚丁电视台记者阿巴斯·萨巴格在报道黎巴嫩真主党支持者抗议时，直播中被橡皮子弹击中。",
+    "pub": "Sat, 05 Dec 2026 21:37:14 +0000",
+    "image": ""
+   },
+   {
+    "headline": "面对美以战争，伊朗的国家认同",
+    "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+    "summary": "马克·拉蒙特·希尔与哈米德·达巴希教授探讨美以战争期间伊朗的国家团结问题。",
+    "pub": "Sat, 05 Dec 2026 21:11:39 +0000",
+    "image": ""
+   }
+  ]
+ }
+]
