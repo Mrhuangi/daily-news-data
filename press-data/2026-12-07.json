@@ -1,0 +1,261 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "悉尼邦迪海滩民众集会，纪念大规模枪击一周年",
+    "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "summary": "数千人齐聚悉尼邦迪海滩，纪念一年前光明节庆祝活动期间发生的大规模枪击事件。",
+    "pub": "Sun, 06 Dec 2026 10:51:18 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
+   },
+   {
+    "headline": "参议院民主党领袖舒默宣布 2028 年不再竞选连任",
+    "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "summary": "即将出任参议院多数党领袖的舒默自 1974 年首度当选以来从政近五十载，他表示「到了交棒的时候」。",
+    "pub": "Sun, 06 Dec 2026 18:02:44 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg"
+   },
+   {
+    "headline": "以军空袭打死哈马斯军事首长",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "summary": "以色列国防军称，哈马斯军事部门负责人纳菲兹·萨比赫在夜间空袭中身亡，以方称此举是为消除其构成的威胁。",
+    "pub": "Sun, 06 Dec 2026 12:17:02 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
+   },
+   {
+    "headline": "冈比亚总统巴罗赢得第三任期",
+    "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss",
+    "summary": "计票结果显示，现任总统阿达马·巴罗以微弱优势击败主要对手、前副总统达博，赢得第三任期。",
+    "pub": "Sun, 06 Dec 2026 18:53:33 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f076/live/6c6ddc00-f19b-11f1-83d1-754153def42c.jpg"
+   },
+   {
+    "headline": "尼日利亚高原多地遇袭，数十人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+    "summary": "暴力已蔓延至至少 11 个村庄，房屋被毁、居民纷纷逃离家园。",
+    "pub": "Sun, 06 Dec 2026 17:18:08 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "美军称友军误击可能导致霍尔木兹海峡附近战机坠毁",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVdPWTh1aWNzdzVrUlIxcExLMzE3S25oVG54dUhrMEhuV21pY3BMU190YmI3T2FxSjBNRjVmWVpzbHpSdVViU1QzTkVkYmZlTWpOVGdNOGFCMTVGaXhadUpuS3hENmNUS2tPZFlWSnVHYXEyRk9ZZ095aThOeEdoOXdCR3lYYkJNZmtGN2tiTm1tcEE?oc=5",
+    "summary": "美军表示，一架战机在霍尔木兹海峡附近坠毁，很可能是友军误击所致。",
+    "pub": "Sun, 06 Dec 2026 22:07:21 GMT",
+    "image": ""
+   },
+   {
+    "headline": "司法部官员称无证据显示黄仁勋或英伟达违法",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5",
+    "summary": "司法部官员布兰奇表示，没有证据表明黄仁勋或英伟达触犯法律，议员们仍对该公司存有疑虑。",
+    "pub": "Sun, 06 Dec 2026 21:33:21 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美海军上将称中国太空武器在试验中拦截导弹",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG5IcEVYcmNkNENwNS15MFNtMWNsX1JsWUpqaGpMUFQzNHlXeHFjTkx1NWd4a25SZVhydnloUFFsaHBWVDNfOVRHOS1sS2x2dDVWTFk5UmNudXRVZ2cyWm5PbVJyUER1TF8wYV9RZThEVXp5TnBWUjZveDMzWkotN1VtbFpVQmYxZ2lXbjZn?oc=5",
+    "summary": "一名美国海军上将表示，中国的太空武器在一次试验中拦截了一枚导弹。",
+    "pub": "Sun, 06 Dec 2026 20:47:47 GMT",
+    "image": ""
+   },
+   {
+    "headline": "艾森科特宣布组建新政府，内塔尼亚胡面临下台",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5",
+    "summary": "艾森科特宣布组建新政府，内塔尼亚胡可能随之下台，但仍面临诸多挑战。",
+    "pub": "Sun, 06 Dec 2026 19:14:27 GMT",
+    "image": ""
+   },
+   {
+    "headline": "龙卷风袭击阿肯色州锡洛姆斯普林斯，数十人受伤",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5",
+    "summary": "龙卷风席卷阿肯色州锡洛姆斯普林斯，数十人受伤，当地宣布进入紧急状态。",
+    "pub": "Sun, 06 Dec 2026 16:23:29 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "独家：美国安局考虑限制人工智能加密相关工作",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5",
+    "summary": "据路透社独家消息，美国国家安全局正在考虑限制人工智能驱动的加密相关工作。",
+    "pub": "Sun, 06 Dec 2026 20:29:04 GMT",
+    "image": ""
+   },
+   {
+    "headline": "欧盟外交负责人称特朗普特使库什纳接受俄方叙事",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5",
+    "summary": "欧盟外交政策负责人表示，特朗普的特使库什纳接受了俄罗斯方面的说法。",
+    "pub": "Sun, 06 Dec 2026 19:12:09 GMT",
+    "image": ""
+   },
+   {
+    "headline": "胡塞无人机袭击利雅得地标费萨利亚塔",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5",
+    "summary": "胡塞武装的无人机击中了利雅得标志性建筑费萨利亚塔。",
+    "pub": "Sun, 06 Dec 2026 20:31:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "独家：卡尼计划出席莫迪多伦多集会",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5",
+    "summary": "据消息人士透露，加拿大总理卡尼计划出席莫迪在多伦多的集会。",
+    "pub": "Sun, 06 Dec 2026 21:07:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "泽连斯基抵英会晤首相并出席克里米亚平台会议",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5",
+    "summary": "乌克兰总统泽连斯基抵达英国，将与首相会谈并出席克里米亚平台会议。",
+    "pub": "Sun, 06 Dec 2026 20:02:52 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "巴基斯坦称矿场袭击后所有袭击者均已死亡",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5",
+    "summary": "巴基斯坦方面表示，在一起造成 8 名人质死亡的矿场袭击事件后，所有袭击者均已被击毙。",
+    "pub": "Sat, 05 Dec 2026 23:48:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "行刑队处决胡德堡枪击案凶手、前陆军少校哈桑",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
+    "summary": "行刑队在胡德堡处决了前陆军少校尼达尔·哈桑，他曾在该基地枪杀 13 人。",
+    "pub": "Sun, 06 Dec 2026 00:23:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "乌军总司令称与俄罗斯谈判「毫无理由」",
+    "url": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+    "summary": "乌军总司令德拉帕蒂在上任后首次新闻发布会上表示，前线已经稳定，与俄罗斯谈判「毫无理由」。",
+    "pub": "Sun, 06 Dec 2026 23:09:18 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "斯德哥尔摩一家酒吧只接待 55 岁以上顾客",
+    "url": "https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html",
+    "summary": "斯德哥尔摩一家只接待年长顾客的酒吧以对抗孤独为卖点，如今人气颇高，门外常排起长队。",
+    "pub": "Sun, 06 Dec 2026 05:01:10 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/04/world/04Int-Stockholm-bar-dispatch-top-art/04Int-Stockholm-bar-dispatch-top-art-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "中国公民是否必须向共产党和盘托出？",
+    "url": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+    "summary": "英伟达首席执行官黄仁勋在国会被问及，是否了解要求中国公民配合国家情报工作的相关法律。",
+    "pub": "Sun, 06 Dec 2026 08:05:30 +0000",
+    "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "父亲生锈的步枪与印度渐逝的枪支情结",
+    "url": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+    "summary": "一支半自动步枪曾伴随父亲执行警察任务与家庭庆典，如今锁在柜中，印度社会对枪支的热衷也已消退。",
+    "pub": "Sun, 06 Dec 2026 05:01:11 +0000",
+    "image": "https://static01.nyt.com/images/2026/08/25/world/00int-india-guns-promo/00int-india-guns-promo-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "英国军情六处负责人：全球冲突正在合流，更难结束",
+    "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "summary": "军情六处负责人警告，全球冲突正在相互交织、更难终结，俄罗斯与伊朗是对和平最严重的威胁。",
+    "pub": "Sat, 05 Dec 2026 23:31:49 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-uk-mi6-pjfq/05int-uk-mi6-pjfq-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "肯尼亚野生动物保护区负责人被捕，引发保护争议",
+    "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "summary": "奥尔佩杰塔保护区负责人被拘留，正值该保护区今年已有 17 头黑犀牛死亡并接受审计。",
+    "pub": "Fri, 04 Dec 2026 07:00:39 GMT",
+    "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
+   },
+   {
+    "headline": "尼日利亚记者因网络跟踪法被拘，引发愤慨",
+    "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
+    "summary": "两名调查政府腐败的尼日利亚记者依据有争议的网络跟踪法被羁押，大选临近引发争议。",
+    "pub": "Thu, 03 Dec 2026 16:13:15 GMT",
+    "image": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78"
+   },
+   {
+    "headline": "阿联酋退出苏丹问题四方联盟",
+    "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general",
+    "summary": "阿联酋退出相关外交联盟，似为证明其致力于苏丹停火与文官统治。",
+    "pub": "Wed, 02 Dec 2026 16:56:00 GMT",
+    "image": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01"
+   },
+   {
+    "headline": "加拿大飞行员驾机向哈瓦那空投传单惹怒古巴",
+    "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+    "summary": "一名加拿大男子偕爱犬驾驶超轻型水上飞机掠过哈瓦那，散发呼吁自由的传单后返回佛罗里达。",
+    "pub": "Sat, 05 Dec 2026 06:33:58 GMT",
+    "image": "https://i.guim.co.uk/img/media/ffc7008d27ff90b12c66076f041a6ae1dc7cb443/64_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=a10eb51b470be4e974e79d990807f730"
+   },
+   {
+    "headline": "委内瑞拉反对派人物冈萨雷斯结束流亡回国",
+    "url": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela",
+    "summary": "被广泛认为赢得委内瑞拉上届总统选举的冈萨雷斯，在逃离马杜罗打压两年后回国。",
+    "pub": "Fri, 04 Dec 2026 14:14:50 GMT",
+    "image": "https://i.guim.co.uk/img/media/0b338470eff279d20abe4d5ce47c2a38769747c1/559_0_5160_4128/master/5160.jpg?width=140&quality=85&auto=format&fit=max&s=0c08937ba595818c6f7e43dcd9656a78"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "卡塔尔首相：中东安全须由地区内部实现",
+    "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+    "summary": "卡塔尔首相表示，恢复巴勒斯坦人的权利是地区稳定与同以色列关系正常化的关键。",
+    "pub": "Sun, 06 Dec 2026 22:19:56 +0000",
+    "image": ""
+   },
+   {
+    "headline": "厄瓜多尔山体滑坡埋没民宅，五名儿童遇难",
+    "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss",
+    "summary": "与厄尔尼诺相关的强降雨引发山体滑坡，一户家庭的房屋被埋，五名儿童遇难，沿海洪水已造成至少三人死亡。",
+    "pub": "Sun, 06 Dec 2026 21:17:08 +0000",
+    "image": ""
+   },
+   {
+    "headline": "巴西最高法院支持或可大幅缩减博索纳罗刑期的法律",
+    "url": "https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss",
+    "summary": "巴西最高法院支持《量刑法》，该法可能削减针对民主制度犯罪的附加刑期，尽管卢拉表示反对。",
+    "pub": "Sun, 06 Dec 2026 21:07:38 +0000",
+    "image": ""
+   },
+   {
+    "headline": "缅甸终被追究种族灭绝责任始末",
+    "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+    "summary": "冈比亚在国际法院诉缅甸案的律师讲述这项历史性裁决如何达成。",
+    "pub": "Sun, 06 Dec 2026 20:25:29 +0000",
+    "image": ""
+   }
+  ]
+ }
+]

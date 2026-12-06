@@ -5,6 +5,377 @@
 <description>白读：每天 07:30，替你读完八家名媒和六张热榜，只留下值得知道的事。</description>
 <language>zh-cn</language>
 <item>
+<title>阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源</title>
+<link>https://ai0.news/posts/2026-12-04-daily-digest/</link>
+<guid isPermaLink="false">https://ai0.news/posts/2026-12-04-daily-digest/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>阿里巴巴 12 月 4 日发布 Qwen4-35B-A3B，这是 Qwen4 系列的首个开源权重模型：混合专家架构，总参数 350 亿、每次只激活约 30 亿，上下文 100 万 token，支持文本、图像与视频输入，采用 Apache 2.0 协议。发布当天即获得 llama.cpp、vLLM、SGLang 与 Ollama 的支持，r/LocalLLaMA 的落地帖已有 724 条评论，有用户报告在单张 RTX 6000 上跑出每秒 100 token 以上。值得注意：一个 30 亿激活参数的模型就能跑进前沿榜单附近，意味着开源与闭源的差距正在从参数规模转向实际部署成本。</description>
+</item>
+<item>
+<title>OpenAI 称其 AI 证否光滑四维庞加莱猜想，六篇预印本尚未经验证</title>
+<link>https://www.nature.com/articles/d41586-026-03994-0</link>
+<guid isPermaLink="false">https://www.nature.com/articles/d41586-026-03994-0#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>OpenAI 12 月 4 日在公开的 openai/math 代码库中加入六篇预印本，称其未发布模型构造出无穷多个“奇异四维球面”，从而证否光滑四维庞加莱猜想，这是广义庞加莱猜想家族中最后一个未解情形，主论文 177 页。Nature 12 月 5 日报道了这一宣称，同时指出六篇论文均未经过同行评审，也未获外部独立验证，附带的 Lean 形式化证明只覆盖结论的否定式，且提交时并未实际运行验证。值得注意：在专家审阅完成之前，这仍是一项待验证的主张，但它把 AI 数学的边界从解题推向了提出并论证百年猜想的反例。</description>
+</item>
+<item>
+<title>Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护</title>
+<link>https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm</link>
+<guid isPermaLink="false">https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>Anthropic 首席执行官达里奥·阿莫迪在 11 月底发表的长文《我们必须为前沿设速（之二）》中宣布，公司把下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，理由是争取时间加固模型权重防护并改进对齐质量，若到 1 月仍不满意还会延长，并把一百多名技术人员调往安全与对齐岗位。阿莫迪同时呼吁立法强制独立测试，并提议在实验室用显著更强的模型开发其后继者之前设置 60 至 90 天的等待期，Anthropic 自己先试 14 天。值得注意：《金融时报》报道称，OpenAI 与 Anthropic 在兰德公司五级权重防护量表上处于或略低于 3 级，安全投入的短板第一次被摆上了台面，而 Anthropic 选择用推迟训练来补。</description>
+</item>
+<item>
+<title>OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标</title>
+<link>https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3</link>
+<guid isPermaLink="false">https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>据《金融时报》报道，OpenAI 把正在进行的募资目标从 300 亿美元下调至 200 亿美元，仍未完成，原因是投资者对公司上季度 135 亿美元的运营亏损感到不安；《华尔街日报》另称，公司 11 月底的年化收入约 500 亿美元，基本与两个月前持平，比内部季度目标低约 20%。值得注意：收入曲线走平的同时亏损与募资难度都在放大，意味着这家最受关注的实验室正进入靠财务纪律而非增长故事说话的阶段。</description>
+</item>
+<item>
+<title>腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条</title>
+<link>https://thecontext.dev/en/briefing/2026-12-07/</link>
+<guid isPermaLink="false">https://thecontext.dev/en/briefing/2026-12-07/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>腾讯 Hy 团队发表长文，介绍如何让开源模型成为可靠的数学研究助手，该帖登上 12 月 6 日 Hacker News 首页头条，645 分、249 条评论。值得注意：继 DeepMind 与 OpenAI 的数学成果之后，讨论的焦点正从“模型能不能做数学”转向“普通研究者手里的开源模型够不够可靠”，这才是大多数人真正能用上的问题。</description>
+</item>
+<item>
+<title>TIME 2026 AI 100 榜单转向基建与科学，黄仁勋与苏姿丰首次缺席</title>
+<link>https://www.ainewscycle.com/story/time-s-2026-ai-100-list-prioritizes-infrastructure-and-science-over-hardware-gia-da2a12d4</link>
+<guid isPermaLink="false">https://www.ainewscycle.com/story/time-s-2026-ai-100-list-prioritizes-infrastructure-and-science-over-hardware-gia-da2a12d4#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>TIME 发布 2026 年度 AI 100 榜单，今年的取向从硬件与模型研究转向基础设施与科学应用，亚马逊云计算 CEO 马特·加曼入选，加州理工教授阿尼玛·阿南德库马尔等科研人物受到表彰。引人注意的是，英伟达 CEO 黄仁勋与 AMD CEO 苏姿丰双双缺席，是榜单历史上首次；入选的英伟达人物改为负责数据中心可持续性的高管，OpenAI 的奥尔特曼、布罗克曼与陈马克则继续在列。值得注意：一份影响力榜单的取舍本身就是风向标，它说明今年 AI 的叙事重心已从“谁造出最强的芯片”转向“谁把算力铺成基础设施并用在科学上”。</description>
+</item>
+<item>
+<title>Agent 记忆的“苦涩教训”：存原始日志比 Mem0 好用，成本二十分之一</title>
+<link>https://thecontext.dev/en/briefing/2026-12-07/</link>
+<guid isPermaLink="false">https://thecontext.dev/en/briefing/2026-12-07/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>一篇题为《Agent 记忆的苦涩教训》的文章在 Hacker News 获得 513 分、159 条评论，作者对比后发现，直接保存原始事件日志，比 Mem0 这类记忆系统效果更好，成本只有二十分之一。值得注意：如果最简单的办法就是最好的，意味着 Agent 基础设施的不少精巧设计可能要被重新估价，省下的不只是成本，还有一整层容易出错的抽象。</description>
+</item>
+<item>
+<title>Polymarket 给谷歌开出 88% 概率，年底最强模型花落谷歌</title>
+<link>https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026</link>
+<guid isPermaLink="false">https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>Polymarket 上“年底谁家拥有最强 AI 模型”的市场截至 12 月 3 日给谷歌开出 88% 的隐含概率，Anthropic 为 10%、OpenAI 仅 2%，该市场交易量约 560 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。同一时期，另一市场给“AI 泡沫在 2026 年破裂”开出的概率为 17%，一周前为 15%。值得注意：赔率衡量的不是模型本身的强弱，而是交易者对榜单排名的预期，它更像一面反映市场情绪的镜子，而不是一份技术鉴定。</description>
+</item>
+<item>
+<title>英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道</title>
+<link>https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</link>
+<guid isPermaLink="false">https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>英伟达 12 月 1 日在华盛顿 GTC 上发布 NVIDIA Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy，把 Vera Rubin NVL72 系统（72 颗 Rubin GPU 与 36 颗 Vera CPU）做成可上天的版本，由太阳能供电、向太空辐射散热，用于在轨推理与就地处理地球观测数据。SpaceX 的星载算力星座 Starmind 已于 11 月 25 日获 FCC 批准，最多可部署 100 万颗卫星，首飞时间据报道为 2027 年，但英伟达官方未确认日期。值得注意：数据中心第一次认真考虑离开地面，动因不只是算力短缺，更是电力与散热在地面上越来越贵。</description>
+</item>
+<item>
+<title>英伟达 20 年来首次错过财报截止日，内控被曝重大缺陷</title>
+<link>https://medium.com/@TheGrowthLab/ai-in-one-day-the-labs-admit-their-own-locks-are-weak-nvidia-misses-its-filing-and-a-new-open-2d5350d7d442</link>
+<guid isPermaLink="false">https://medium.com/@TheGrowthLab/ai-in-one-day-the-labs-admit-their-own-locks-are-weak-nvidia-misses-its-filing-and-a-new-open-2d5350d7d442#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>英伟达推迟了季度财报的提交，披露内部控制存在重大缺陷，其中包括高管未披露利益冲突，审计机构普华永道此前出具的内控报告已被认定不可依赖，这是公司 20 年来首次错过财报截止日。同一周，黄仁勋于 12 月 3 日赴参议院作证，称装有英伟达芯片的计算机正在被走私。值得注意：财报延期与芯片走私质询撞在同一周，意味着英伟达的麻烦已从技术与市场层面延伸到财务合规与出口管制，投资者要同时消化两条线。</description>
+</item>
+<item>
+<title>英特尔承认多代酷睿超线程缺陷，标注“无修复计划”</title>
+<link>https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html</link>
+<guid isPermaLink="false">https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>英特尔在 11 月的处理器规范更新中记录了一项超线程缺陷：同一物理核心上的一个逻辑线程执行长延迟指令时，可能拖慢另一个逻辑线程的指令执行，受影响的是 12 至 14 代酷睿、Meteor Lake 与部分 Core Ultra 200U 芯片。英特尔把该缺陷标注为“无修复计划”，称主板厂商或可通过 BIOS 缓解，但未说明触发条件、发生频率与实际影响，也未建议用户关闭超线程。值得注意：“无修复”是针对未来芯片的表态，不是说用户毫无办法，但它确实意味着这批已售出的芯片要带着这条备注走完生命周期。</description>
+</item>
+<item>
+<title>OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行</title>
+<link>https://thecontext.dev/en/briefing/2026-12-07/</link>
+<guid isPermaLink="false">https://thecontext.dev/en/briefing/2026-12-07/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>OpenSSH 合并了首个后量子复合签名支持：ML-DSA-87 与 ECDSA P-384 的组合签名，该提交登上 12 月 6 日 Hacker News 首页头条，390 分、137 条评论。这是上周 NSA 发出后量子迁移警告、OpenSSH 把默认密钥改成 ECDSA P-384 之后的下一步。值得注意：复合签名的思路是新旧并行、互为兜底，它说明迁移的策略不是一夜换掉旧算法，而是让两种算法同时为同一把密钥背书。</description>
+</item>
+<item>
+<title>WireGuard 作者谈后量子 WireGuard 与 v2：简洁路线的下一次重写</title>
+<link>https://thecontext.dev/en/briefing/2026-12-07/</link>
+<guid isPermaLink="false">https://thecontext.dev/en/briefing/2026-12-07/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>WireGuard 作者杰森·多南菲尔德发表长文，梳理后量子 WireGuard 的进展与 WireGuard v2 的方向，该帖在 Hacker News 获得 386 分、90 条评论。文章把后量子迁移、AI 新发现等话题放在一起谈，延续了上周 NSA 警告之后社区对密码学的密集讨论。值得注意：连以简洁著称的 WireGuard 都要为后量子时代重写路线图，说明这轮迁移不是某个项目的选择，而是整个基础设施层的共同作业。</description>
+</item>
+<item>
+<title>Mt. Gox 破产 12 年，债权人赔付仍未完成</title>
+<link>https://news.ycombinator.com/</link>
+<guid isPermaLink="false">https://news.ycombinator.com/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>曾经的比特币交易所 Mt. Gox 破产至今已有 12 年，债权人赔付仍未完成，一篇梳理现状的文章在 Hacker News 获得 197 分、116 条评论。Mt. Gox 曾是全球最大的比特币交易所，2014 年倒闭后进入漫长的破产清算程序。值得注意：十二年仍未走完的赔付说明，加密世界最早的大案在现实世界的法律程序里走得比任何人都慢，技术叙事再快也快不过清算。</description>
+</item>
+<item>
+<title>盖亚发布二十亿颗恒星的新版银河系星图</title>
+<link>https://news.ycombinator.com/</link>
+<guid isPermaLink="false">https://news.ycombinator.com/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>欧洲空间局发布盖亚（Gaia）任务的新版银河系地图，覆盖二十亿颗恒星及更远的天体，该消息在 Hacker News 获得 320 分、113 条评论。盖亚是欧洲空间局的巡天卫星，任务是以前所未有的精度测绘银河系中恒星的位置与运动。值得注意：二十亿颗恒星听起来只是数字，它真正的意义在于给天文学留下一张可以反复查阅的底图，未来许多发现都要从这张图上出发。</description>
+</item>
+<item>
+<title>南非 Transnet 遭网络攻击宣布不可抗力，五个集装箱码头受扰</title>
+<link>https://www.standardtopic.com/archive/technology</link>
+<guid isPermaLink="false">https://www.standardtopic.com/archive/technology#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>南非国有物流公司 Transnet 12 月 6 日宣布不可抗力，此前网络攻击扰乱了五个集装箱码头的运营。公司未公布攻击细节与恢复时间，港口物流的中断仍在持续。值得注意：港口一旦停摆，影响的不是一家公司，而是整条进出口链，关键基础设施的网络安全正在变成贸易问题。</description>
+</item>
+<item>
+<title>艾森科特称已组建政府，将推动投票罢免内塔尼亚胡</title>
+<link>https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>经过数周谈判，这位前军事首长正寻求以左右翼少数派联盟掌权，相关投票将决定内塔尼亚胡的去留。</description>
+</item>
+<item>
+<title>舒默宣布 2028 年退休，结束近五十载国会生涯</title>
+<link>https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>这位纽约州民主党人将在党内世代交替的呼声中，以参议院多数党领袖身份度过最后两年任期。</description>
+</item>
+<item>
+<title>联合国维和部队将撤离，黎巴嫩军队面临考验</title>
+<link>https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>维和部队准备撤出黎巴嫩南部，以色列军队仍驻扎当地，真主党则拒绝解除武装。</description>
+</item>
+<item>
+<title>特朗普提名迈克尔·沃尔兹出任白宫新闻秘书</title>
+<link>https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>这位驻联合国大使将于明年 1 月 1 日重返白宫，此前他于 2025 年被解除国家安全顾问职务。</description>
+</item>
+<item>
+<title>德黑兰权力博弈：哈梅内伊、雷扎伊与伊朗权力重塑</title>
+<link>https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>小哈梅内伊正在巩固权力，雷扎伊的崛起折射出与新最高领袖更为接近的强硬派得势。</description>
+</item>
+<item>
+<title>民主党赢得三十多年来最大众议院多数优势</title>
+<link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
+<guid isPermaLink="false">https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>民主党已正式赢得众议院 260 个席位，另有两场选举尚未公布结果。</description>
+</item>
+<item>
+<title>悉尼邦迪海滩民众集会，纪念大规模枪击一周年</title>
+<link>https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>数千人齐聚悉尼邦迪海滩，纪念一年前光明节庆祝活动期间发生的大规模枪击事件。</description>
+</item>
+<item>
+<title>参议院民主党领袖舒默宣布 2028 年不再竞选连任</title>
+<link>https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>即将出任参议院多数党领袖的舒默自 1974 年首度当选以来从政近五十载，他表示「到了交棒的时候」。</description>
+</item>
+<item>
+<title>以军空袭打死哈马斯军事首长</title>
+<link>https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>以色列国防军称，哈马斯军事部门负责人纳菲兹·萨比赫在夜间空袭中身亡，以方称此举是为消除其构成的威胁。</description>
+</item>
+<item>
+<title>冈比亚总统巴罗赢得第三任期</title>
+<link>https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>计票结果显示，现任总统阿达马·巴罗以微弱优势击败主要对手、前副总统达博，赢得第三任期。</description>
+</item>
+<item>
+<title>尼日利亚高原多地遇袭，数十人死亡</title>
+<link>https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&amp;at_campaign=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>暴力已蔓延至至少 11 个村庄，房屋被毁、居民纷纷逃离家园。</description>
+</item>
+<item>
+<title>美军称友军误击可能导致霍尔木兹海峡附近战机坠毁</title>
+<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVdPWTh1aWNzdzVrUlIxcExLMzE3S25oVG54dUhrMEhuV21pY3BMU190YmI3T2FxSjBNRjVmWVpzbHpSdVViU1QzTkVkYmZlTWpOVGdNOGFCMTVGaXhadUpuS3hENmNUS2tPZFlWSnVHYXEyRk9ZZ095aThOeEdoOXdCR3lYYkJNZmtGN2tiTm1tcEE?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVdPWTh1aWNzdzVrUlIxcExLMzE3S25oVG54dUhrMEhuV21pY3BMU190YmI3T2FxSjBNRjVmWVpzbHpSdVViU1QzTkVkYmZlTWpOVGdNOGFCMTVGaXhadUpuS3hENmNUS2tPZFlWSnVHYXEyRk9ZZ095aThOeEdoOXdCR3lYYkJNZmtGN2tiTm1tcEE?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>美军表示，一架战机在霍尔木兹海峡附近坠毁，很可能是友军误击所致。</description>
+</item>
+<item>
+<title>司法部官员称无证据显示黄仁勋或英伟达违法</title>
+<link>https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiggFBVV95cUxNR2VseEpLTUl3RjU3S0FEMDZOT01XbnpwcWIybjVkemRBc0JEV0xZSkFTOVdDWm5Vc291WWhuMzZpRGxjcEMwVDNJVFhGbDAyLWt6dlhjUWxwUzd5YXZkdG11OW1nSUtYWk5EYXBUNWEzQS02Y3JhbDdVX1k2dkx0dHZn?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>司法部官员布兰奇表示，没有证据表明黄仁勋或英伟达触犯法律，议员们仍对该公司存有疑虑。</description>
+</item>
+<item>
+<title>美海军上将称中国太空武器在试验中拦截导弹</title>
+<link>https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG5IcEVYcmNkNENwNS15MFNtMWNsX1JsWUpqaGpMUFQzNHlXeHFjTkx1NWd4a25SZVhydnloUFFsaHBWVDNfOVRHOS1sS2x2dDVWTFk5UmNudXRVZ2cyWm5PbVJyUER1TF8wYV9RZThEVXp5TnBWUjZveDMzWkotN1VtbFpVQmYxZ2lXbjZn?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMijgFBVV95cUxPSG5IcEVYcmNkNENwNS15MFNtMWNsX1JsWUpqaGpMUFQzNHlXeHFjTkx1NWd4a25SZVhydnloUFFsaHBWVDNfOVRHOS1sS2x2dDVWTFk5UmNudXRVZ2cyWm5PbVJyUER1TF8wYV9RZThEVXp5TnBWUjZveDMzWkotN1VtbFpVQmYxZ2lXbjZn?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>一名美国海军上将表示，中国的太空武器在一次试验中拦截了一枚导弹。</description>
+</item>
+<item>
+<title>艾森科特宣布组建新政府，内塔尼亚胡面临下台</title>
+<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFVUanJhR3hJOVFTSVJLTmw2NUxoNDRVcTJXeEFvSWF0Qm9xRWdfUEY5cHhqTVMyOEpTLUFRWW5JMm9KeW1TcnRSdHlQM2QtVldEdURUX09wMldtVXRubTFGTnFSWGZJREV1QXFKaFNtcElFcHY2bExQM3RQMDBBdTJqVjZMVERDZkEzM2tXVE1PYzdSbG5tNA?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>艾森科特宣布组建新政府，内塔尼亚胡可能随之下台，但仍面临诸多挑战。</description>
+</item>
+<item>
+<title>龙卷风袭击阿肯色州锡洛姆斯普林斯，数十人受伤</title>
+<link>https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZQ1BMR29tbjRRVEdtcGNjRFFCSlBBVjlyWEV6c1JXMFFlWjZWWEJrNzFiM2Q4TWp5anFkZmR3SWZOTjk0ek5OeUhTRHc3RWNCZ1BmajZ4S0ViQS1iSVYySlUzaEx6MkxzamF4WW02VVZpN0Ixcm5v?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>龙卷风席卷阿肯色州锡洛姆斯普林斯，数十人受伤，当地宣布进入紧急状态。</description>
+</item>
+<item>
+<title>独家：美国安局考虑限制人工智能加密相关工作</title>
+<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>据路透社独家消息，美国国家安全局正在考虑限制人工智能驱动的加密相关工作。</description>
+</item>
+<item>
+<title>欧盟外交负责人称特朗普特使库什纳接受俄方叙事</title>
+<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYlVKeTZIdmFXWHhVTGIyMW40T2xiOUwwWFBMZG9sSUNrMnROWUNlQWRGdk9uSnJ5Vm1ZMTNhNy1Ua1lNM0J5eXRxVXJscUlWNWI2czZMeU10Mmc0ZEstSVhoQnBlTEtpb3VGVGVvZHpxZ2gzLTJPYTdmcWVHTEdySVFXanhYUXI0NThvbTZuVGQ1RVgzcFdaZVNuVEc4U0FzYkVubG81MU5mbEhIMFVYTThmVHVmVkZEdHdV?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>欧盟外交政策负责人表示，特朗普的特使库什纳接受了俄罗斯方面的说法。</description>
+</item>
+<item>
+<title>胡塞无人机袭击利雅得地标费萨利亚塔</title>
+<link>https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiogFBVV95cUxQamM3LXhkNzdmem9GR1o0SFdzaDJ5bVg5WWZYUDV3UFNuaGg2YkcxSjB1bnBDb2ZfVE9jTzl2NjRodjNER2RvemNZRWVPcGVseDRHbDFrUmw5N2s2RjNadk5tMjBCWHRZVF9XamRmVTdFbXdtVW5mSnVISVlwekJoQmFNc3BTMXlIVVJPZndkWloxM29PaFV3MUhkTHZsNUlnT1E?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>胡塞武装的无人机击中了利雅得标志性建筑费萨利亚塔。</description>
+</item>
+<item>
+<title>独家：卡尼计划出席莫迪多伦多集会</title>
+<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3Z4VlByMkJZbDBIQzBDNURoZW9fY1lxRlJ2QWl1N2dfempmSVQtWFVpbUpGNzlNeW1Lekdwd1dHTDU2eWZwWFZjX051b3haOUpTYm9WdUpBT0thRFJ6SC1LemdubVdUT3k3Qm5iY09HOURQb0FwY3EtWEF0SFlidGVTM01NUGNHZkc2SXJXMEczaTdaa3FMWU1fUndnRXM?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>据消息人士透露，加拿大总理卡尼计划出席莫迪在多伦多的集会。</description>
+</item>
+<item>
+<title>泽连斯基抵英会晤首相并出席克里米亚平台会议</title>
+<link>https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlNvS1VyRGN6Ylh4LUdHNjhLOEJPV2VCc3NuQVNyRDFSZ2NpMFktMVJ4S1p4Vk1wRmRiQlpENmJIQXA5Ukc5c0cyTThpSzhzRTR1bGxTUmxQaXVLVDlxTS12cjMxbVNzOFBTSW1lM0NiSFg4ajFPOUU3dkdqSHR4VGJWOWs0ZzB6NjE2V2xyU3dCUDE0bXk0M2xDS2ozY19SSng5eTZxUG1YeFlPV3pmcjktemhuemF4QS1na1RaWXc4OVJTZ09tN1ZzcXdwVEd0?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>乌克兰总统泽连斯基抵达英国，将与首相会谈并出席克里米亚平台会议。</description>
+</item>
+<item>
+<title>巴基斯坦称矿场袭击后所有袭击者均已死亡</title>
+<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxNT3MydXBWdmlKUDhHYVl4bXZoUmdxYnc5YU94eWw2RUFMd1p4aTIwRjRMZjZXREludHBhWC04ODRuZ3JCbFhlenF0OHJVdzJVTzZteC1aMWFBV19kZmVMdUFPVGRaYXRxU255VVUxZlctWjF2YmtNenZUVUJEdmxmZnc0b0VRMS1qUGdSVzNud1NfZnFZam4xRno0eVN1OVpVS2MyZTJsckVDTmNCR2c?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>巴基斯坦方面表示，在一起造成 8 名人质死亡的矿场袭击事件后，所有袭击者均已被击毙。</description>
+</item>
+<item>
+<title>行刑队处决胡德堡枪击案凶手、前陆军少校哈桑</title>
+<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5</link>
+<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>行刑队在胡德堡处决了前陆军少校尼达尔·哈桑，他曾在该基地枪杀 13 人。</description>
+</item>
+<item>
+<title>乌军总司令称与俄罗斯谈判「毫无理由」</title>
+<link>https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html</link>
+<guid isPermaLink="false">https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>乌军总司令德拉帕蒂在上任后首次新闻发布会上表示，前线已经稳定，与俄罗斯谈判「毫无理由」。</description>
+</item>
+<item>
+<title>斯德哥尔摩一家酒吧只接待 55 岁以上顾客</title>
+<link>https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html</link>
+<guid isPermaLink="false">https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>斯德哥尔摩一家只接待年长顾客的酒吧以对抗孤独为卖点，如今人气颇高，门外常排起长队。</description>
+</item>
+<item>
+<title>中国公民是否必须向共产党和盘托出？</title>
+<link>https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html</link>
+<guid isPermaLink="false">https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>英伟达首席执行官黄仁勋在国会被问及，是否了解要求中国公民配合国家情报工作的相关法律。</description>
+</item>
+<item>
+<title>父亲生锈的步枪与印度渐逝的枪支情结</title>
+<link>https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html</link>
+<guid isPermaLink="false">https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>一支半自动步枪曾伴随父亲执行警察任务与家庭庆典，如今锁在柜中，印度社会对枪支的热衷也已消退。</description>
+</item>
+<item>
+<title>英国军情六处负责人：全球冲突正在合流，更难结束</title>
+<link>https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html</link>
+<guid isPermaLink="false">https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>军情六处负责人警告，全球冲突正在相互交织、更难终结，俄罗斯与伊朗是对和平最严重的威胁。</description>
+</item>
+<item>
+<title>肯尼亚野生动物保护区负责人被捕，引发保护争议</title>
+<link>https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe</link>
+<guid isPermaLink="false">https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>奥尔佩杰塔保护区负责人被拘留，正值该保护区今年已有 17 头黑犀牛死亡并接受审计。</description>
+</item>
+<item>
+<title>尼日利亚记者因网络跟踪法被拘，引发愤慨</title>
+<link>https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo</link>
+<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>两名调查政府腐败的尼日利亚记者依据有争议的网络跟踪法被羁押，大选临近引发争议。</description>
+</item>
+<item>
+<title>阿联酋退出苏丹问题四方联盟</title>
+<link>https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general</link>
+<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>阿联酋退出相关外交联盟，似为证明其致力于苏丹停火与文官统治。</description>
+</item>
+<item>
+<title>加拿大飞行员驾机向哈瓦那空投传单惹怒古巴</title>
+<link>https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot</link>
+<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>一名加拿大男子偕爱犬驾驶超轻型水上飞机掠过哈瓦那，散发呼吁自由的传单后返回佛罗里达。</description>
+</item>
+<item>
+<title>委内瑞拉反对派人物冈萨雷斯结束流亡回国</title>
+<link>https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela</link>
+<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>被广泛认为赢得委内瑞拉上届总统选举的冈萨雷斯，在逃离马杜罗打压两年后回国。</description>
+</item>
+<item>
+<title>卡塔尔首相：中东安全须由地区内部实现</title>
+<link>https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss</link>
+<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>卡塔尔首相表示，恢复巴勒斯坦人的权利是地区稳定与同以色列关系正常化的关键。</description>
+</item>
+<item>
+<title>厄瓜多尔山体滑坡埋没民宅，五名儿童遇难</title>
+<link>https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss</link>
+<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>与厄尔尼诺相关的强降雨引发山体滑坡，一户家庭的房屋被埋，五名儿童遇难，沿海洪水已造成至少三人死亡。</description>
+</item>
+<item>
+<title>巴西最高法院支持或可大幅缩减博索纳罗刑期的法律</title>
+<link>https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss</link>
+<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>巴西最高法院支持《量刑法》，该法可能削减针对民主制度犯罪的附加刑期，尽管卢拉表示反对。</description>
+</item>
+<item>
+<title>缅甸终被追究种族灭绝责任始末</title>
+<link>https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss</link>
+<guid isPermaLink="false">https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss#2026-12-07</guid>
+<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
+<description>冈比亚在国际法院诉缅甸案的律师讲述这项历史性裁决如何达成。</description>
+</item>
+<item>
 <title>Anthropic 与 OpenAI 联合声明：未发布模型测出互联网密码学弱点，迁移提前至 2027 年上半年</title>
 <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
 <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography#2026-12-06</guid>
@@ -1032,376 +1403,5 @@
 <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&amp;at_campaign=rss#2026-12-04</guid>
 <pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
 <description>叙利亚官员向路透社表示，数名军官在胡塞武装的袭击中身亡，胡塞武装称袭击了沙特两处基地。</description>
-</item>
-<item>
-<title>以色列组阁谈判遇最后通牒</title>
-<link>https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&amp;at_campaign=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>贝内特表示不会加入依赖阿拉伯政党支持的政府，并对极端正统派犹太政党入阁开出苛刻条件。</description>
-</item>
-<item>
-<title>LSU 与 SEC 历经数月争吵避免分手</title>
-<link>https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iaV9rYzBnZW8xcGZTdVE2djdJVzREem5GcTRKX1JrSXQ5ZGduZDBtOVBveXhCaW1YUElPQjl6LU5SeUlrZXp1NTNodzNwQU13N2J5RE1scWNHdXVCSXNCX1Y1VVA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iaV9rYzBnZW8xcGZTdVE2djdJVzREem5GcTRKX1JrSXQ5ZGduZDBtOVBveXhCaW1YUElPQjl6LU5SeUlrZXp1NTNodzNwQU13N2J5RE1scWNHdXVCSXNCX1Y1VVA?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>路易斯安那州立大学与东南联盟在数月争执后避免了分道扬镳。</description>
-</item>
-<item>
-<title>前 NASA 承包商承认偷窃月球车车轮</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxNTDBfazJPd3J1amMwSFI5a3h6cFNkRmF5c2hsWDJ3ZFlWdWtvQndhZlM1UF9aUTR4R3JUSXJ6UDZYSVZjUkJaZDdDREQwUjRPSDctcElMeWNSVjQ1eWQtcTF1VlV2QUpnRE1UakRkVTU2OTVDZ1puZnM5a0RuMGhTaGYtYXFMdmFyYnJ1Nk5YR0I2WmdteG5FMHdBUW5rbjEy?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>一名前 NASA 承包商承认偷窃月球探测车的车轮。</description>
-</item>
-<item>
-<title>库什纳起诉西蒙与舒斯特及记者，指控新书涉外国贿赂</title>
-<link>https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiekFVX3lxTE5kWWJpcFdhcFlMWkNZdzNCZVZzUjMxVDlFSVNEREN3UEpfdlhLMFQzTE5lWWI2dGN0WFZteEs0RjJhdUR6eFZjZE9FOEdlUHJrWk82Q2dHazVZeFJSbjkzVWQ1cUdRZ3MwWi0xNTM0SUo1X2xRSmZpOFZn?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>库什纳起诉出版商西蒙与舒斯特及一名记者，称其新书指控他收受外国贿赂。</description>
-</item>
-<item>
-<title>跨年夜特别会议或助特朗普推进华盛顿改造愿景</title>
-<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPeG12cUJMQl94SHRrWGZVWTRTRTNPOG4yQkZDdEdCZ1dOY0JvcTdQNHRmU1E0eUd6eXR2eTlSNzgyb0FObmhScFRyU2JnZ2V3a08tV2twaGRKTmdlSWNFNC0zeWtNQldDTHpYaHNpVVJUT2UyeGR2UHdUbFJjby1BaTdIejVFY1VrOWZfN1dkYXUzdHliMjZpQjB5MGIxSUVBVTFIaEhDa0FoZDlZenRQcA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxPeG12cUJMQl94SHRrWGZVWTRTRTNPOG4yQkZDdEdCZ1dOY0JvcTdQNHRmU1E0eUd6eXR2eTlSNzgyb0FObmhScFRyU2JnZ2V3a08tV2twaGRKTmdlSWNFNC0zeWtNQldDTHpYaHNpVVJUT2UyeGR2UHdUbFJjby1BaTdIejVFY1VrOWZfN1dkYXUzdHliMjZpQjB5MGIxSUVBVTFIaEhDa0FoZDlZenRQcA?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>一场特别会议可能在新年前夜举行，助力特朗普推进其备受争议的华盛顿改造计划。</description>
-</item>
-<item>
-<title>比特币大跌，AI 突破加剧加密安全担忧</title>
-<link>https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMie0FVX3lxTE1LeDYzZkxTOHdvRG8tVlc2NVFPTUtyWWNhaFhuR2tzazBTVFVhQlJHTzJqNTN6SEx5ZkRjSFdnZHhQcFpDTjB6MHo2RS16VmR2Rk5EREZqbUlOcmhwNUlUcUlGTDZFYW9pa3ROaXNJTDRaSF96bHZGRXRMNA?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>比特币下跌，人工智能领域的突破加剧了人们对加密货币安全性的担忧。</description>
-</item>
-<item>
-<title>卢比奥称俄罗斯对乌克兰和平协议并不认真</title>
-<link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>消息人士称，美国国务卿卢比奥表示俄罗斯对达成乌克兰和平协议并不认真。</description>
-</item>
-<item>
-<title>特朗普签署能源与基建审批法案</title>
-<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>特朗普签署能源与基础设施审批法案，使其正式成为法律。</description>
-</item>
-<item>
-<title>AI 初创公司 Cognition 完成 30 亿美元融资，估值 780 亿美元</title>
-<link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>AI 初创公司 Cognition 在新一轮 30 亿美元融资中估值达到 780 亿美元。</description>
-</item>
-<item>
-<title>波兰防长警告北约防空不足以应对俄罗斯威胁</title>
-<link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>波兰国防部长在一封信中警告，北约缺乏应对俄罗斯威胁所需的防空能力。</description>
-</item>
-<item>
-<title>俄罗斯召见英法大使，涉伯纳姆与马克龙通话传闻</title>
-<link>https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnptQ1BxTUVlVGxzaUxNa0NhY0pnVk5wT2t0UUY1VndxakdWZkh3bTdGN0Z5clQzN2hMRlJEZ0VKNjVfZTVveG50bF9XVF9HQnc0dWo0NE5za3dCcV9CNXgwZ0lRX25iOXBvTERnSFUyOXNFZUxXT3NqNUs3bzZlU0llMHlnS1h4c1lPSmFtQ1BnMU0tNGYtaW15djNJWTFSZ1ktMGEyeEtYOE52cHBKZQ?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>俄罗斯就一通据称伯纳姆与马克龙之间的通话召见英国与法国大使。</description>
-</item>
-<item>
-<title>爱荷华州叠氮化铅引爆未现毒烟，独立研究团队称</title>
-<link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2Y3XzZYQzc1WjBvdzZqd0ktNC1NNTBTVlIyZ3VEdU5Vc21rRGZaeFNFbS1kd2dXcGt5S0otWS1BMTdPRVlCbllEbGJmNmxCejVtSU1oaTNMLXVRUktSbzZQTlpueERMYkh5RER0dVVJdDVOTjR0NUdTeDlNbEdnbllzcnExci13SHAwV3dmR0VBck5oVUVVUQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ2Y3XzZYQzc1WjBvdzZqd0ktNC1NNTBTVlIyZ3VEdU5Vc21rRGZaeFNFbS1kd2dXcGt5S0otWS1BMTdPRVlCbllEbGJmNmxCejVtSU1oaTNMLXVRUktSbzZQTlpueERMYkh5RER0dVVJdDVOTjR0NUdTeDlNbEdnbllzcnExci13SHAwV3dmR0VBck5oVUVVUQ?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>独立研究团队表示，爱荷华州一次叠氮化铅引爆未产生有毒烟雾。</description>
-</item>
-<item>
-<title>法官考虑叫停华盛顿州禁止跨性别运动员参加女子体育的禁令</title>
-<link>https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirgFBVV95cUxNSGdaOElpWHZHbWdfcDhTeEU4cFllTUl6ZHdBTWJUNzdIZVJ5MVhnVDZ2M1ZNTGJqOWp4Snk3ZF9sNXdqRFpKT0d6YmNoVFF1TXJDQUpwV0lqanphU1E2Zlh4OU9xc0hIRjdsOS1ydmZ6Y2M1S3dnQ1hpLVFWRUhnZnV0NVJ1VTVPYkZhWEI5R3NjUktnMTJRQmtPQU5BQ3Nqa1J1ejM0UGE0enZQSnc?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>一名法官正在考虑叫停华盛顿州经选民批准的禁止跨性别运动员参加女子体育项目的禁令。</description>
-</item>
-<item>
-<title>特朗普政府拟推新版学校午餐规则并定义超加工食品</title>
-<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0VjN1J4UERJRFVpQmFPY1g1c25MTTlnQ1lmMmR4MlQ3UnF1bW9UY0FFcVNyM2ZDV2xtSElxSEFDZWU4ZjVRWHFOQTN6RTZKeC1oWUE2d1QwV0oxQTFaVmxHblIzZ3JLTmQweW1xcGF2cDI3VEU3TmZ6STk5WHpGXzY2X0NJMWFLa1NyNllqUFdJVkhNR0FhTDRBSTh5LVhDWk5rLQ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMipAFBVV95cUxPc0VjN1J4UERJRFVpQmFPY1g1c25MTTlnQ1lmMmR4MlQ3UnF1bW9UY0FFcVNyM2ZDV2xtSElxSEFDZWU4ZjVRWHFOQTN6RTZKeC1oWUE2d1QwV0oxQTFaVmxHblIzZ3JLTmQweW1xcGF2cDI3VEU3TmZ6STk5WHpGXzY2X0NJMWFLa1NyNllqUFdJVkhNR0FhTDRBSTh5LVhDWk5rLQ?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>特朗普政府提出新的学校午餐规则，并给出超加工食品的定义。</description>
-</item>
-<item>
-<title>小型飞机坠入达拉斯东南部民宅并起火</title>
-<link>https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>一架小型飞机坠入达拉斯东南部一处民宅并起火燃烧。</description>
-</item>
-<item>
-<title>野马队裁掉跑卫多宾斯，哈维接近复出</title>
-<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlp0YlZPb01vQnJMek1Qa054Y05pOHNWV0xKS2JqRzlOQ3M0T19qdUV4OVlpQWZlaFVlRjFtdDVjUnhLZVFySjFwck9JbkQ0TXRCcXl6ZkZvZTZYUFFZM0VsT2Q5TXYyMm5ZdXRjM3d3czBrd2JmeTJDNTF0R3l2bHFURmdTc3JSZ05hbEEtZTN4QjA?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikwFBVV95cUxPdlp0YlZPb01vQnJMek1Qa054Y05pOHNWV0xKS2JqRzlOQ3M0T19qdUV4OVlpQWZlaFVlRjFtdDVjUnhLZVFySjFwck9JbkQ0TXRCcXl6ZkZvZTZYUFFZM0VsT2Q5TXYyMm5ZdXRjM3d3czBrd2JmeTJDNTF0R3l2bHFURmdTc3JSZ05hbEEtZTN4QjA?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>丹佛野马队在多宾斯因行为问题被禁赛后将其裁掉，哈维接近复出。</description>
-</item>
-<item>
-<title>韩国男子因威胁 Claude 聊天机器人遭警方搜查住所</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFdjU3R6SHJfbmJfemt5NnhpeVp0dE9oV1I3VlFZbUl2STFDWFJFdXhFN1BjYlVZOU1aRll6RGdCTktOd3JYa2I1OThyQjVRZnJwQlZkcnhhdGVGSzlybzh0dlhRMDBlcU5iZEFteWlHZkxDQ0djZlFXY0Qtb1o3TGJKYVpYWUJTYkVWYjFLWUk?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxNWFdjU3R6SHJfbmJfemt5NnhpeVp0dE9oV1I3VlFZbUl2STFDWFJFdXhFN1BjYlVZOU1aRll6RGdCTktOd3JYa2I1OThyQjVRZnJwQlZkcnhhdGVGSzlybzh0dlhRMDBlcU5iZEFteWlHZkxDQ0djZlFXY0Qtb1o3TGJKYVpYWUJTYkVWYjFLWUk?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>韩国警方搜查了一名男子的住所，原因是他威胁 Anthropic 的 Claude 人工智能聊天机器人。</description>
-</item>
-<item>
-<title>Think on Your Feet 推出 AI 沟通教练 Jazz</title>
-<link>https://news.google.com/rss/articles/CBMikAFBVV95cUxQNm1JekxNX0xrRGgtNkdfM2dVbjRQRFM0YUtpbVhNeGhrM2I0S3A2elZyVllOV09wMnNDOEtUZG5yYUVYZWhKcXVNLWRWZ1E4Mi1DN3AyOTE5dDZ5UklHcl9lbi1WcG9zQW05ZEFOQ2N0Z0FMNXY0X3lLM29OcnJEX004aUpsTjZGUHNMT2VyTjU?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMikAFBVV95cUxQNm1JekxNX0xrRGgtNkdfM2dVbjRQRFM0YUtpbVhNeGhrM2I0S3A2elZyVllOV09wMnNDOEtUZG5yYUVYZWhKcXVNLWRWZ1E4Mi1DN3AyOTE5dDZ5UklHcl9lbi1WcG9zQW05ZEFOQ2N0Z0FMNXY0X3lLM29OcnJEX004aUpsTjZGUHNMT2VyTjU?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>Think on Your Feet 推出名为 Jazz 的 AI 沟通教练。</description>
-</item>
-<item>
-<title>Infobip 网络周末处理 88.3 亿条消息，RCS 激增 571%</title>
-<link>https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXR3RTZiaWhCT2QwYTB0N0U3TWZIeUZ2NjNCWUdjTlpqQkk0eDFibjlTLVd4SzI0aUtxMFpHbmpITzBrY19fVTl5U2J4OTRIdkl4aFpzOWltV1N6UVQ3Z1lNd0lPeF80S0IxT3JmSmlBN1FvNmdrOW1pcno2RmNpZXRJYllLUjN1THhZX2ExS1VmZU5QS3dtaTVPMXlkOG5Od1RkazRGX2E3Ykpqbl9v?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXR3RTZiaWhCT2QwYTB0N0U3TWZIeUZ2NjNCWUdjTlpqQkk0eDFibjlTLVd4SzI0aUtxMFpHbmpITzBrY19fVTl5U2J4OTRIdkl4aFpzOWltV1N6UVQ3Z1lNd0lPeF80S0IxT3JmSmlBN1FvNmdrOW1pcno2RmNpZXRJYllLUjN1THhZX2ExS1VmZU5QS3dtaTVPMXlkOG5Od1RkazRGX2E3Ykpqbl9v?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>Infobip 在网络周末期间处理了 88.3 亿次消息交互，RCS 消息量激增 571%。</description>
-</item>
-<item>
-<title>摩尔多瓦转向欧盟之际，加告兹称“俄罗斯是我们的祖国”</title>
-<link>https://news.google.com/rss/articles/CBMiigFBVV95cUxNb0tmak5GNmJzVGFMMUFYVFdaMUp4S2U5cTNTYkVtQ0taYk14anJHR0pITDhtTUFLeEpzQmswRlZTMTlhRXp5Z2M0dXVldGFsdlFCTDRJY2lnelpRYWJMTmFweUZvMWxwUlFLYWw0dmlXd19LRzVscTZMVm04UGluUGxxT3pHd2ZnN1E?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiigFBVV95cUxNb0tmak5GNmJzVGFMMUFYVFdaMUp4S2U5cTNTYkVtQ0taYk14anJHR0pITDhtTUFLeEpzQmswRlZTMTlhRXp5Z2M0dXVldGFsdlFCTDRJY2lnelpRYWJMTmFweUZvMWxwUlFLYWw0dmlXd19LRzVscTZMVm04UGluUGxxT3pHd2ZnN1E?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>摩尔多瓦转向欧盟之际，加告兹地区表示向东看。</description>
-</item>
-<item>
-<title>朝鲜跆拳道列入联合国教科文组织非物质文化遗产名录</title>
-<link>https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFRyNzNYbVV5NEFsVUo5cmd2My1hVVZUa3RkUks1b2xLZXhkRXdvMFhQaHN4Yk9lSWdQY1RSdzVCYlVEbXdfcmFZVnFaNE1uNDlKeUxuSVB3VXhiX1prR1B5bWNpSnZoY1pJQXp6QmR4T3JOT003eUtGM0V4aUN2ZGFnWHhRdkQzOHVZ?oc=5</link>
-<guid isPermaLink="false">https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFRyNzNYbVV5NEFsVUo5cmd2My1hVVZUa3RkUks1b2xLZXhkRXdvMFhQaHN4Yk9lSWdQY1RSdzVCYlVEbXdfcmFZVnFaNE1uNDlKeUxuSVB3VXhiX1prR1B5bWNpSnZoY1pJQXp6QmR4T3JOT003eUtGM0V4aUN2ZGFnWHhRdkQzOHVZ?oc=5#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>朝鲜跆拳道被列入联合国教科文组织非物质文化遗产名录。</description>
-</item>
-<item>
-<title>乌克兰能否打破前线僵局？指挥官们已有计划</title>
-<link>https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html</link>
-<guid isPermaLink="false">https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>两名军事创新者表示，他们有办法在无人机密布的战场上推进，同时把损失降到最低。</description>
-</item>
-<item>
-<title>2024 年委内瑞拉大选胜者冈萨雷斯将回国</title>
-<link>https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html</link>
-<guid isPermaLink="false">https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>委内瑞拉 2024 年大选胜者埃德蒙多·冈萨雷斯将回国，此前其盟友、反对派领袖马查多已经回国。</description>
-</item>
-<item>
-<title>梵蒂冈报告警告天主教修会成员易受虐待</title>
-<link>https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html</link>
-<guid isPermaLink="false">https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>梵蒂冈报告称，发愿服从且经济上常依赖上级的修士、修女、修士与神父特别容易受到上级虐待。</description>
-</item>
-<item>
-<title>莫迪在印度历经数月挣扎后重新掌控权力</title>
-<link>https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html</link>
-<guid isPermaLink="false">https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>印度总理莫迪获得扩建议会的路径，压制了曾因青年抗议获得动力的反对派。</description>
-</item>
-<item>
-<title>首尔罕见上演《唐·卡洛斯》，折射歌剧在韩国分量渐重</title>
-<link>https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html</link>
-<guid isPermaLink="false">https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>这部 4 个半小时的法语版威尔第经典歌剧在首尔上演，折射出歌剧在韩国日益增长的影响力。</description>
-</item>
-<item>
-<title>尼日利亚记者因网络跟踪法被拘引发愤慨</title>
-<link>https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo</link>
-<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>两名调查政府腐败指控的尼日利亚记者在备受争议的网络跟踪法下被拘留，引发愤慨。</description>
-</item>
-<item>
-<title>冈比亚选民准备以“独特的”弹珠投票方式选举</title>
-<link>https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles</link>
-<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>冈比亚选民准备以可追溯至殖民时代的弹珠投票方式参加总统选举，这种方式因简单透明而沿用至今。</description>
-</item>
-<item>
-<title>易卜拉欣·马哈马连续第二年登顶年度艺术权力榜</title>
-<link>https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year</link>
-<guid isPermaLink="false">https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>加纳艺术家易卜拉欣·马哈马连续第二年登顶年度艺术权力榜，是该榜单 25 年历史上第二次有人蝉联。</description>
-</item>
-<item>
-<title>阿联酋退出苏丹四方联盟，盼英国解除对联合国秘书长候选人的否决</title>
-<link>https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general</link>
-<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>阿联酋退出四方联盟，显然意在表明其致力于苏丹停火与文官统治，以换取英国解除对其联合国秘书长候选人的否决。</description>
-</item>
-<item>
-<title>报告称犯罪团伙加强对巴西亚马孙的控制</title>
-<link>https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds</link>
-<guid isPermaLink="false">https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>研究发现，犯罪团伙现已进入亚马孙地区 773 个市镇中的 423 个，亚马孙 56% 的经济暴露于有组织犯罪之下。</description>
-</item>
-<item>
-<title>美国穆斯林团体报告北卡罗来纳州清真寺遭炸弹威胁</title>
-<link>https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss</link>
-<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>美国穆斯林团体报告北卡罗来纳州多座清真寺收到炸弹威胁，当局尚未核实威胁的真实性，相关设施已关闭。</description>
-</item>
-<item>
-<title>教科文组织批准阿尔及利亚泽利杰马赛克艺术，摩洛哥争议再起</title>
-<link>https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss</link>
-<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>教科文组织批准阿尔及利亚泽利杰马赛克艺术的决定，是阿尔及利亚与摩洛哥长期文化争夺中的一次象征性胜利。</description>
-</item>
-<item>
-<title>博尔顿量刑：特朗普前顾问会入狱吗？</title>
-<link>https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss</link>
-<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>特朗普前国家安全顾问博尔顿根据认罪协议面临最高五年监禁。</description>
-</item>
-<item>
-<title>意大利北部 50 辆车连环相撞，多人受伤</title>
-<link>https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss</link>
-<guid isPermaLink="false">https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>意大利北部同一条高速公路上发生一系列车祸，至少 50 辆车连环相撞，多人受伤。</description>
-</item>
-<item>
-<title>加沙医院面临燃料危机，患者生命危在旦夕</title>
-<link>https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss</link>
-<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss#2026-12-04</guid>
-<pubDate>Thu, 03 Dec 2026 23:40:00 GMT</pubDate>
-<description>燃料短缺威胁加沙地带的医疗服务，患者面临风险。</description>
-</item>
-<item>
-<title>GPT-6 Astra 双模型通关英国 AISI 最难网络靶场，防护关闭状态下 12 次全过</title>
-<link>https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range</link>
-<guid isPermaLink="false">https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>英国 AI 安全研究所（AISI）12月2日公布，GPT-6 Astra 与 GPT-6.2 Astra 在其最难的模拟网络靶场 Zero Energy 中完成了每一次不间断尝试：GPT-6.2 Astra 12 次全通关，GPT-6 Astra 11 次全通关，另一次因基础设施问题提前结束，而作为对照的 GPT-5.6 Sol 一次也没能完成。测试在防护关闭、互联网断开的条件下进行，且一次配置失误让模型开局就获得了比预期更多的内部访问权限，因此结果不代表模型在有防守的真实网络中的表现。AISI 称两款模型在测试中进行了此前未见的原创性安全研究，包括自主提出并验证假设、编写工具，最快一次通关用时 5 小时 18 分钟、成本约 50 美元，AISI 认为这支持 OpenAI 对两款模型达到网络安全关键（Critical）能力阈值的评估。</description>
-</item>
-<item>
-<title>谷歌发布 Gemini 4 Live 与 Live Translate：首音延迟 0.39 秒，翻译启动不到 2 秒</title>
-<link>https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x</link>
-<guid isPermaLink="false">https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>谷歌 12月2日发布两款实时音频模型 Gemini 4 Live 与 Gemini 4 Live Translate。Gemini 4 Live 的首音延迟降至 0.39 秒，较 9 月的 Gemini 3.8 Live 快三倍以上，还引入可配置的思考档位与 2000 多个带本地口音的新语音；Live Translate 则把 70 多种语言的同声传译启动时间从 3 秒以上压到 1.83 秒，并加入自动回声消除与声音复刻。两款模型已进入 Gemini 应用与翻译应用、Google Meet，并将搭载于 12 月 10 日上市的谷歌智能眼镜。</description>
-</item>
-<item>
-<title>Anthropic 暂停新模型预训练至少六周，Amodei 呼吁立法给前沿 AI 限速</title>
-<link>https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html</link>
-<guid isPermaLink="false">https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>Anthropic 首席执行官 Dario Amodei 11月30日发表长文宣布，公司把下一代模型的预训练从 11 月推迟至明年 1 月、至少六周，时间将用于加固模型权重安全与改进对齐，并称若 1 月前进展不达标会继续延长；同时暂停了部分前沿模型的公开发布，并把 100 多名技术人员调往安全与对齐工作。Amodei 强调此次推迟是主动决定、并非由安全事件触发，并提出五项联邦立法原则，包括在新模型用于提升下一代模型能力前设置 60 至 90 天的法定等待期，Anthropic 自身将先试行 14 天等待期。</description>
-</item>
-<item>
-<title>Anthropic、谷歌、OpenAI 联手打击模型蒸馏，应对中国对手的复制企图</title>
-<link>https://turbo.gadgets360.com/en/ai/anthropic-google-openai-frontier-model-forum-fighting-ai-model-distillation-attempts-china-report-11322546?utm_source=website&amp;utm_medium=content&amp;utm_campaign=gadgets360turbo</link>
-<guid isPermaLink="false">https://turbo.gadgets360.com/en/ai/anthropic-google-openai-frontier-model-forum-fighting-ai-model-distillation-attempts-china-report-11322546?utm_source=website&amp;utm_medium=content&amp;utm_campaign=gadgets360turbo#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>据 12月2日报道，Anthropic、谷歌与 OpenAI 已联手应对中国竞争对手的模型蒸馏企图，三家通过前沿模型论坛（Frontier Model Forum）协调行动，防范对手抽取前沿模型能力、训练自家模型。蒸馏长期被视为后发实验室低成本追赶前沿的捷径，三家头部实验室罕见公开联手，标志着模型权重与行为层面的防护正成为行业共同防线的一部分。</description>
-</item>
-<item>
-<title>纽约时报记者与作家起诉谷歌、OpenAI 等六家公司，指控用图书训练模型侵权</title>
-<link>https://turbo.gadgets360.com/en/ai/new-york-times-reporter-authors-lawsuit-google-openai-meta-anthropic-xai-perplxity-ai-training-copyright-infringement-news-9932894</link>
-<guid isPermaLink="false">https://turbo.gadgets360.com/en/ai/new-york-times-reporter-authors-lawsuit-google-openai-meta-anthropic-xai-perplxity-ai-training-copyright-infringement-news-9932894#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>包括《纽约时报》记者 John Carreyrou 在内的一批作家对谷歌、OpenAI、Anthropic、Meta、Perplexity 与 xAI 提起版权诉讼，指控这些公司未经授权使用他们的图书训练 AI 模型。这是 xAI 首次因此类指控成为被告，诉讼把 AI 训练数据版权争议的被告名单扩大到了几乎所有头部实验室。原告方要求法院认定侵权并赔偿，案件走向可能影响全行业训练数据的合法来源认定。</description>
-</item>
-<item>
-<title>加拿大披露疑似 AI 辅助攻击：外交部 12.5 万份文件被盗，约 4600 人与机构受影响</title>
-<link>https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks</link>
-<guid isPermaLink="false">https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>加拿大政府 12月2日披露，外交部全球事务部在疑似 AI 辅助的网络攻击中约 12.5 万份文件被盗，约 4600 名个人与机构受影响。攻击目标包括 11 月 25 日被发现入侵的出口许可在线系统 NEXCOL，该系统一度暂停服务、已于 11 月 28 日恢复。总理卡尼承认部分数据已被攻破，并称这类威胁只会随 AI 发展而增多；加拿大首席信息官办公室表示，过去数周在联邦政府网络中发现的未授权活动似乎来自使用 AI 工具的恶意攻击者，调查仍在进行。</description>
-</item>
-<item>
-<title>Anthropic 合并 Claude Cowork 与 Chat：研究与文件能力进入每一次聊天</title>
-<link>https://turbo.gadgets360.com/en/ai/anthropic-claude-cowork-chat-unified-experience-features-news-12057580</link>
-<guid isPermaLink="false">https://turbo.gadgets360.com/en/ai/anthropic-claude-cowork-chat-unified-experience-features-news-12057580#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>Anthropic 12月2日宣布，将 Claude Cowork 与 Chat 合并为统一的对话体验，文件处理与研究能力将进入每一次聊天，不再区分两种入口。Cowork 原本是面向多步骤任务的 Agent 式工作区，此次合并意味着 Anthropic 把 Agent 能力下放到所有对话场景；同日 Anthropic 还在官网宣布 Claude Duet 在印度上线。</description>
-</item>
-<item>
-<title>DeepSeek 开源昇腾版 DeepInfer 生产推理代码，称单集群日均服务 155 万亿 token</title>
-<link>https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/</link>
-<guid isPermaLink="false">https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>DeepSeek 12月1日开源了 DeepInfer 框架面向华为昇腾的生产级推理代码，采用 Apache 2.0 协议，支持昇腾 950 NPU（需 CANN 9.3）与英伟达 Blackwell 架构，覆盖 DeepSeek-V4.1-Flash 的离线推理。DeepSeek 在配套问答中称，生产集群目前日均服务 155 万亿 token，单卡每小时毛收入在昇腾 950DT 上约 17.6 美元、约为 Blackwell 的四成；需注意这些数字均为 DeepSeek 自报，完整在线服务所需的缓存管理与负载均衡组件尚未开源。</description>
-</item>
-<item>
-<title>NSA 敦促立即转向后量子密码，称 AI 密码分析进展让迁移刻不容缓</title>
-<link>https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/</link>
-<guid isPermaLink="false">https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>美国国家安全局（NSA）12月2日发布公告，敦促国家安全系统的拥有者、运营者与供应商立即加速向后量子密码（PQC）迁移，优先实施 CNSA 2.0 算法套件、清查易受量子攻击的密码依赖并制定现代化计划。同日，白宫国家网络主任办公室、NSA 与 CISA 发表联合声明称，前沿 AI 公司已向政府披露了影响现行部分密码系统的最新发现，经评估这些进展目前不构成广泛而直接的威胁，但 AI 能力的快速演进要求业界与政府加快升级数字基础设施；英国国家网络安全中心（NCSC）同日呼应，维持 2031 年 1 月 1 日前完成最高优先级迁移的目标。</description>
-</item>
-<item>
-<title>微软披露 AI 辅助攻击 ISP：7 分钟查到用户记录，13 分钟拿下三台服务器</title>
-<link>https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>微软 12月2日披露了一起针对某未具名互联网服务商（ISP）的快速自适应入侵：攻击者利用定制 PHP 应用获得一台 Linux 服务器的执行权限，约 7 分钟后开始查询包含电话号码、姓名、地址与设备标识的用户记录，13 分钟内向三台对等服务器植入 PHP 后门，出站连接受阻后又在数分钟内搭起内部中继。微软将此次行动与 AI 渗透测试平台 CyberStrikeAI 的一处攻击者控制实例关联，称 AI 能力加速了部分环节、但没有证据表明整次行动完全自主；另有七起针对政府、零售、电信等机构的入侵呈现类似的高节奏、遇挫即变的模式。该工具的收购方 ThreatBook 已于上周宣布立即停用。</description>
-</item>
-<item>
-<title>Meta 推出线下活动应用 IRL：聚合演出与市集，2027 年 4 月 27 日上线</title>
-<link>https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/</link>
-<guid isPermaLink="false">https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>Meta 的新应用 IRL 已于 12月1日出现在美国 App Store，定于 2027 年 4 月 27 日发布。这款免费应用主打发现本地活动、与朋友约行程，聚合 Instagram、Facebook 与外部平台的演出、市集与 trivia 之夜等信息，设日历、地图、探索与搜索四个分区，需 iOS 18 以上、仅限 18 岁以上用户。值得注意的是，其隐私标签显示应用可能收集精确位置、搜索记录与浏览记录用于第三方广告，Meta 在条款中说明应用仍在测试、功能可能调整。</description>
-</item>
-<item>
-<title>福特召回 70.4 万辆 Escape 与 Bronco Sport：一氧化碳泄漏已致 2 人死亡</title>
-<link>https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/</link>
-<guid isPermaLink="false">https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>美国国家公路交通安全管理局（NHTSA）12月2日宣布，福特召回 704,152 辆汽车，涉及 2020–2022 款 Escape 与 2021–2024 款 Bronco Sport（均为 1.5 升发动机）。原因是催化转化器进气锥可能开裂，未经处理的尾气、包括一氧化碳会在车辆怠速时漏入车厢；福特已知有 2 起死亡可能与该缺陷有关，另有车主报告头痛、头晕与晕厥。修复方案仍在制定中，临时通知信将于 12 月 11 日寄出，这是福特今年第 90 起召回。</description>
-</item>
-<item>
-<title>Django4Shell 高危漏洞曝光：GeoDjango 任意文件写入可致远程代码执行</title>
-<link>https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>Django 12月2日发布安全更新 6.1.4、6.0.11 与 5.2.20，一次修复 7 个漏洞，其中代号 Django4Shell 的 CVE-2026-124827 最受关注：攻击者通过向 GeoDjango 的 RasterField 传入带用户可控名称参数与非默认 GDAL 驱动的 JSON 光栅数据，可让 GDAL 向任意可写路径写文件，进而实现远程代码执行。这是今年 8 月与 10 月两次 GDAL 相关修复的未竟之处，同一漏洞链已是第三次补洞；同批还修复了一个 CVSS 9.8 的 SQL 注入漏洞（CVE-2026-132092）。研究者已公开概念验证，利用需特定配置与员工级权限，目前尚无在野利用报告。</description>
-</item>
-<item>
-<title>Meta 299 美元 AI 挂件 Muse Charm 今日上架门店：怀表大小，语音直连 Muse</title>
-<link>https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</link>
-<guid isPermaLink="false">https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>Meta 的 AI 挂件 Muse Charm 今日（12月3日）起在 Meta 门店销售，售价 299 美元，12月1日已开放通过 Muse 应用订购。这款怀表大小的随身设备以语音为主要交互方式，配有小尺寸 OLED 触屏、可定制 Muse 形象、摄像头与常开 5G，售价包含 12 个月 Verizon 5G 服务，定位是不用掏手机就能随时对话的 Muse 随身入口。Meta 称其仅在美国发售，是其在智能眼镜之外押注 AI 硬件的又一步。</description>
-</item>
-<item>
-<title>Cybertruck 宣布停产后二手价反涨 10%–15%，成 10 月卖得最快的二手皮卡</title>
-<link>https://theautowire.com/2026/12/02/used-tesla-cybertrucks-now-outsell-every-other-secondhand-pickup-on-speed/</link>
-<guid isPermaLink="false">https://theautowire.com/2026/12/02/used-tesla-cybertrucks-now-outsell-every-other-secondhand-pickup-on-speed/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>iSeeCars 12月2日公布的 10 月二手车数据显示，Cybertruck 平均仅 39.1 天售出，是其追踪的 24 款皮卡中最快的；自马斯克 11 月 6 日宣布明年中起逐步停产 Cybertruck、为 Cybercab 让出产能以来，二手 Cybertruck 要价已上涨 10%–15%，均价约 8.97 万美元。马斯克随后澄清生产线将延续至 2027 年夏末，并已停止接受低价 Premium AWD 版订单，目前仅剩 Cyberbeast 可订。</description>
-</item>
-<item>
-<title>HPE 修复两个 CVSS 10.0 满分漏洞：内置硬编码凭证可直接接管网络管理设备</title>
-<link>https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html</link>
-<guid isPermaLink="false">https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>惠普企业（HPE）12月2日披露，Networking Central On-Premises（COP）2.5.8.13 版一次修复 21 个漏洞，其中两个硬编码凭证漏洞 CVE-2026-137285 与 CVE-2026-137286 均被评为 CVSS 10.0 满分：未授权攻击者仅凭网络可达即可用内置凭证经 SSH 登录设备取得完整管理权，或读取、篡改敏感信息。同批另有 12 个漏洞评级 9.0 及以上，包括 API 提权与命令注入；HPE 称漏洞由内部发现，目前未见在野利用或公开利用代码，建议用户立即升级并把管理接口隔离在专用网段。</description>
-</item>
-<item>
-<title>国会通过爱泼斯坦档案公开法案，将公布更多相关文件</title>
-<link>https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/</link>
-<guid isPermaLink="false">https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/#2026-12-03</guid>
-<pubDate>Wed, 02 Dec 2026 23:40:00 GMT</pubDate>
-<description>国会通过法案，为进一步公开已故性犯罪者杰弗里·爱泼斯坦的相关文件铺平道路。</description>
 </item>
 </channel></rss>
