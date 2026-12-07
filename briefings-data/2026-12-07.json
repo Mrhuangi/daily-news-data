@@ -198,5 +198,63 @@
     }
    ]
   }
+ ],
+ "top": [
+  {
+   "source": "AI0 News",
+   "headline": "阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源",
+   "summary": "阿里巴巴 12 月 4 日发布 Qwen4-35B-A3B，这是 Qwen4 系列的首个开源权重模型：混合专家架构，总参数 350 亿、每次只激活约 30 亿，上下文 100 万 token，支持文本、图像与视频输入，采用 Apache…",
+   "url": "https://ai0.news/posts/2026-12-04-daily-digest/",
+   "note": "开源与闭源的差距，正从参数规模转向实际部署成本"
+  },
+  {
+   "source": "RTHK",
+   "headline": "Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护",
+   "summary": "Anthropic 首席执行官达里奥·阿莫迪在 11 月底发表的长文《我们必须为前沿设速（之二）》中宣布，公司把下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，理由是争取时间加固模型权重防护并改进对齐质量，若到 1 月仍…",
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm",
+   "note": "安全投入的短板第一次被摆上台面"
+  },
+  {
+   "source": "The Context",
+   "headline": "腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条",
+   "summary": "腾讯 Hy 团队发表长文，介绍如何让开源模型成为可靠的数学研究助手，该帖登上 12 月 6 日 Hacker News 首页头条，645 分、249 条评论",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "note": "焦点从「能不能做数学」转向「普通研究者的模型够不够可靠」"
+  },
+  {
+   "source": "DEV Community",
+   "headline": "OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标",
+   "summary": "据《金融时报》报道，OpenAI 把正在进行的募资目标从 300 亿美元下调至 200 亿美元，仍未完成，原因是投资者对公司上季度 135 亿美元的运营亏损感到不安；《华尔街日报》另称，公司 11 月底的年化收入约 500 亿美元，基本…",
+   "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3",
+   "note": "实验室正进入靠财务纪律说话的阶段"
+  },
+  {
+   "source": "The Context",
+   "headline": "Agent 记忆的“苦涩教训”：存原始日志比 Mem0 好用，成本二十分之一",
+   "summary": "一篇题为《Agent 记忆的苦涩教训》的文章在 Hacker News 获得 513 分、159 条评论，作者对比后发现，直接保存原始事件日志，比 Mem0 这类记忆系统效果更好，成本只有二十分之一",
+   "url": "https://www.maximem.ai/blog/raw-event-log-vs-agent-memory",
+   "note": "最简单的办法可能是最好的，精巧设计要被重新估价"
+  },
+  {
+   "source": "The Context",
+   "headline": "OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行",
+   "summary": "OpenSSH 合并了首个后量子复合签名支持：ML-DSA-87 与 ECDSA P-384 的组合签名，该提交登上 12 月 6 日 Hacker News 首页头条，390 分、137 条评论。这是上周 NSA 发出后量子迁移警告、…",
+   "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+   "note": "复合签名新旧并行、互为兜底——迁移不是一夜换掉旧算法"
+  },
+  {
+   "source": "Morningstar",
+   "headline": "英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道",
+   "summary": "英伟达 12 月 1 日在华盛顿 GTC 上发布 NVIDIA Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy，把 Vera Rubin NVL72 系统（72 颗 Rubin GPU…",
+   "url": "https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+   "note": "电力与散热在地面上越来越贵，数据中心第一次考虑离开地面"
+  },
+  {
+   "source": "Polymarket",
+   "headline": "Polymarket 给谷歌开出 88% 概率，年底最强模型花落谷歌",
+   "summary": "Polymarket 上“年底谁家拥有最强 AI 模型”的市场截至 12 月 3 日给谷歌开出 88% 的隐含概率，Anthropic 为 10%、OpenAI 仅 2%，该市场交易量约 560 万美元，结算依据是 12 月 31 日 …",
+   "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
+   "note": "赔率衡量的不是模型强弱，而是市场对榜单排名的预期"
+  }
  ]
 }
