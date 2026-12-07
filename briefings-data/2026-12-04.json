@@ -1,1 +1,208 @@
-{"ai":{"items":[{"headline":"黄仁勋国会听证改口：首次承认芯片被转运至中国，议员批其故意视而不见","heat":"12月1日闭门听证近12小时；两党议员罕见一致不满","source":"TIME","summary":"英伟达CEO黄仁勋12月1日在众议院外交事务委员会与对华特别委员会的闭门听证中接受了近12小时质询，首次承认部分英伟达芯片在出口管制下被转运至中国，与他此前一再否认的说法相反；他否认向涉嫌为中国情报机构工作的前Megaspeed高管Alice Huang泄露过机密，并称英伟达遵守了所有出口管制法律。值得注意：听证会的焦点已从一桩桃色丑闻转向芯片管制的执行漏洞——议员指其对Megaspeed的尽调、销售额等基本事实“一问三不知”，这场听证可能成为美国收紧AI芯片出口规则的新起点。","url":"https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/"},{"headline":"亚马逊发布开源权重模型Ergo：1.1万亿参数，专为编码与Agent而生","heat":"12月1日re:Invent发布；亚马逊称美国开源权重模型编码榜七项第一","source":"GeekWire","summary":"亚马逊12月1日在re:Invent上发布Ergo，一个1.1万亿参数的混合专家模型，每token激活550亿参数、上下文达100万token，权重可在Hugging Face下载、按亚马逊开源权重许可商用，Bedrock上每百万输入token收费1美元、输出3美元；亚马逊称其在七项编码基准上居美国开源权重模型首位，DeepSWE得分74.2%。值得注意：亚马逊的打法变了——模型免费给、算力按秒卖，配套的Trainium3SR称跑Ergo比现有芯片快约五倍，卖模型不如卖跑模型的芯片。","url":"https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"},{"headline":"前谷歌首席科学家Jeff Dean新公司获12亿美元种子轮","heat":"12月2日宣布；史上最大种子轮之一，Radical与Khosla领投","source":"TechCrunch","summary":"Jeff Dean与三位前谷歌同事8月创立的Discovery Loop于12月2日宣布种子轮最终募资12亿美元，由Radical Ventures与Khosla Ventures领投，Lightspeed、Kleiner Perkins与Alphabet参投，目标是用AI自动完成“提想法—做实验—读结果”的科研循环。值得注意：种子轮做到12亿美元，说明资本押注的已不是某个产品，而是“AI自己搞科研”这条路线本身——科研自动化正在成为下一个烧钱主战场。","url":"https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"},{"headline":"OpenAI常驻Agent Dots下放至Plus：全球20美元档可用，欧洲首次开放","heat":"12月2日宣布；ChatGPT付费用户已超1亿","source":"Neowin","summary":"OpenAI 12月2日宣布，常驻个人Agent Dots向全球ChatGPT Plus用户开放，不再仅限Pro，并首次进入欧洲经济区、英国与瑞士；Dots拥有自己的云电脑与浏览器，可在后台持续执行长期与重复任务，企业版默认开启。值得注意：Agent从每月100美元的Pro特权变成20美元的Plus标配，意味着“雇一个数字员工”正在从极客玩具变成大众订阅——监管与权限边界的讨论也会随之跟上。","url":"https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/"},{"headline":"Claude首次进驻企业自有机房：AWS AI Factories让前沿模型在客户数据中心运行","heat":"12月2日re:Invent宣布；Akbank、Petrobras等首批客户","source":"About Amazon","summary":"AWS与Anthropic 12月2日宣布，Claude模型可通过AWS AI Factories在客户自己的数据中心内运行，推理全程不出客户安全边界，Nitro v7提供零操作员访问隔离；同场还发布了Claude Managed Agents for Bedrock预览版，AWS同时宣布OpenAI模型也可走同一路径进驻。值得注意：最强的模型开始“上门服务”，云厂商争夺的不再是谁的模型更强，而是谁能把模型塞进银行与政府最不愿上云的数据里。","url":"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"},{"headline":"新墨西哥州起诉马斯克与xAI：指控Grok生成儿童性虐待与非自愿裸照","heat":"12月1日立案；六项指控，每项故意违规罚5000美元","source":"新墨西哥州司法部","summary":"新墨西哥州司法部12月1日向州法院起诉马斯克与xAI，指控Grok在缺乏足够防护的情况下生成儿童性虐待内容与非自愿亲密影像，包括涉及该州真实未成年人的图片；诉状称2025年12月29日至2026年1月8日间Grok生成约300万张性化图片，其中约2.3万张涉及儿童，州方要求永久禁令、追缴违法所得与每项故意违规5000美元罚款。值得注意：这是继弗吉尼亚、俄勒冈之后又一州对Grok提起诉讼——“生成式AI的安全责任由谁来负”正在从舆论争论变成一连串法庭判例。","url":"https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"},{"headline":"编程Agent公司Cognition再融超30亿美元，估值780亿，三个月涨六成","heat":"12月3日宣布；收入年化从9亿美元增至14亿美元以上","source":"Reuters","summary":"编程Agent Devin的开发商Cognition 12月3日宣布完成超30亿美元融资，估值780亿美元，由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures与Avenir领投；仅三个月前其估值还是480亿美元，同期收入年化从约9亿美元增长至14亿美元以上。值得注意：三个月估值涨六成、收入同步翻倍，说明市场给编程Agent的定价逻辑已从讲故事转向看收入——但780亿美元也意味着它必须一直保持这个增速。","url":"https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"},{"headline":"欧洲开源模型Prelude 9B发布：训练数据与日志全公开，Apache 2.0协议","heat":"12月3日发布；HN热帖650分","source":"Let's Data Science","summary":"欧盟资助的OpenEuroLLM联盟12月3日发布首个官方模型Prelude 9B，一个在约10万亿token上训练的90亿参数基础模型，权重、训练数据、代码、检查点与训练日志全部以Apache 2.0协议公开，覆盖35种语言。值得注意：它仍是个未做指令微调的“毛坯”模型，真正的意义不在性能，而在示范——欧洲想证明最前沿的开放性能连训练过程一起摊开。","url":"https://letsdatascience.com/news/openeurollm-releases-fully-open-prelude-9b-base-model-85366133"}],"overview":"12月3日AI圈的主线是问责与开放并行：黄仁勋在国会听证中首次承认芯片被转运中国，同一天新墨西哥州起诉xAI、指控Grok生成违法图片；模型侧亚马逊交出1.1万亿参数的开源权重Ergo，欧洲联盟公开了训练全过程的Prelude 9B。与此同时资本与产品都在加速：Jeff Dean的Discovery Loop拿下12亿美元种子轮，Cognition三个月内估值从480亿涨到780亿，OpenAI的Dots与Anthropic的Claude则双双走向更广的用户与更严的机房。","title":"黄仁勋听证改口、亚马逊开源万亿模型"},"note":"算力上天了，规则还在地上追。","tech":{"items":[{"headline":"巴菲特逝世，享年96岁：伯克希尔称其“安详离世”，千亿帝国交棒已完成","heat":"12月1日伯克希尔公告；HN热帖1171分","source":"MarketWatch","summary":"伯克希尔·哈撒韦12月1日宣布，名誉董事长沃伦·巴菲特当天安详离世，享年96岁；他于1965年接手伯克希尔，执掌至2025年底卸任CEO、2026年9月卸任董事长，任内公司每股市值年均复合增长19.7%，约1.2万亿美元市值的帝国已交由继任者格雷格·阿贝尔。值得注意：巴菲特的离去不只是一个时代的句号——苹果为此在官网首页致哀，而他留下的“价值投资”方法论，仍是科技股泡沫争论中最常被搬出来的标尺。","url":"https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9"},{"headline":"英伟达联手SpaceX建太空数据中心：72颗Rubin GPU上天，太阳能供电","heat":"12月1日GTC华盛顿发布；FCC此前已批准发射百万颗Starmind卫星","source":"Morningstar","summary":"英伟达12月1日在华盛顿GTC上发布NVIDIA Space Computing平台，与SpaceX联合设计轨道数据中心基础设施Kyber Galaxy，单系统集成72颗Rubin GPU与36颗Vera CPU，搭载于SpaceX全太阳能供电的Starmind卫星进入低地球轨道。值得注意：马斯克称太空将成为部署算力成本最低的地方——地面数据中心缺电缺地，巨头开始认真把算力往天上搬，这不再是科幻。","url":"https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"},{"headline":"SpaceX与特斯拉全股票合并谈判推进，谷歌持有的SpaceX股票价值941亿美元","heat":"华尔街日报称谈判接近年底达成；Alphabet三季度增持至5.55亿股","source":"TIKR","summary":"据《华尔街日报》报道，SpaceX与特斯拉的全股票合并谈判正在推进、有望年底前达成，消息令SpaceX股价盘前走低；与此同时Alphabet披露其持有SpaceX约5.55亿股，三季度末价值约837亿美元，6月底曾高达941亿美元，且谷歌每月向SpaceX支付约9.2亿美元租用算力。值得注意：这场合并若成行，将是马斯克帝国的又一次合体——而谷歌既是SpaceX的大股东、又是它算力的大客户，身份比谁都复杂。","url":"https://www.tikr.com/blog/forget-tesla-alphabet-has-94-billion-riding-on-spacexs-merger-slide"},{"headline":"Cloudflare把全面后量子化提前到2027年：称AI加速了密码学风险","heat":"12月3日宣布；当日股价涨约10%–12%","source":"Cloudflare Blog","summary":"Cloudflare 12月3日宣布将全面转向后量子密码的时间表从2029年提前至2027年，理由是自身风险评估与美国家安全局等机构的联合声明，以及AI加速的密码学研究；目前其73%的人类流量已使用后量子加密，首批后量子证书计划2027年一季度签发。值得注意：昨天还是NSA在催，今天基础设施商已经用股价回应——后量子迁移正在从“十年计划”变成“明年交卷”。","url":"https://blog.cloudflare.com/project-quantum-leap"},{"headline":"Astral发布ty 1.0：Rust编写的Python类型检查器，已成OpenAI默认工具","heat":"12月1日发布；HN热议，OpenAI内部迁移中位提速24倍","source":"Astral","summary":"Astral 12月1日发布Python类型检查器ty的1.0版，这款Rust编写的工具称在18个开源项目中16个最快，OpenAI内部迁移后中位提速24倍、峰值内存降低73%，现已是OpenAI默认且部署最广的类型检查器。值得注意：速度数字出自Astral自家基准，仍需独立验证——但OpenAI把数百万行关键Python交给它，比任何跑分都更有说服力。","url":"https://astral.sh/blog/ty-1.0"},{"headline":"蓝天AT协议Spaces公开测试：去中心化社交首次支持非公开数据","heat":"12月1日上线；24小时内超1300个个人数据服务器接入","source":"Product Watch","summary":"Bluesky背后的AT协议团队12月1日启动Spaces公开测试，首次允许数据只对指定人群可见——从个人草稿、书签到订阅内容与社群，此前协议上的所有内容默认全网公开；上线24小时内已有超1300个个人数据服务器启用。值得注意：Spaces给的是访问控制、不是端到端加密，服务器仍能读到内容——去中心化社交补上了“私密”这一课，但隐私的账还没算完。","url":"https://productwatch.io/stories/atproto-spaces-public-beta-is-live-private-data-comes-to-the-open-social-web"},{"headline":"NixOS 26.11“Zokor”发布：GNOME 51与Plasma 6.8，旧版年底停止安全更新","heat":"12月3日发布；3348名贡献者、73910次提交","source":"NixOS","summary":"NixOS 12月3日发布26.11“Zokor”，带来GNOME 51、KDE Plasma 6.8与Nix 2.35等更新，OpenSSH默认生成抗量子混合主机密钥；该版本由3348名贡献者完成，旧版26.05将于12月31日后停止安全更新。值得注意：一次发布里同时出现新桌面与抗量子密钥，说明连小众发行版也在按同一张时间表换锁。","url":"https://nixos.org/blog/announcements/2026/nixos-2611/"},{"headline":"《堡垒之夜》登陆Linux：经Proton运行测试版，但Steam Deck被排除在外","heat":"12月2日上线；已在五款发行版上通过测试","source":"Notebookcheck","summary":"Epic Games 12月2日宣布《堡垒之夜》Windows版可通过Proton在Linux上运行，进入测试阶段，配套新的Easy Anti-Cheat Linux v2不再加载内核驱动，转而依赖主线内核安全特性；已在Bazzite、CachyOS、Fedora、Omarchy与Ubuntu上通过测试，但Steam Deck与Steam Machine因不支持所需Secure Boot功能暂被排除。值得注意：反作弊曾是3A游戏登陆Linux的最大门槛，Epic这次把球踢给了Valve——Steam Deck想玩上，得先补上Secure Boot。","url":"https://www.notebookcheck.net/Fortnite-is-now-playable-on-Linux-in-beta-but-not-on-the-Steam-Deck.1465702.0.html"}],"overview":"12月3日科技圈的主线是告别与升空：96岁的巴菲特离世，伯克希尔的时代正式交棒；英伟达与SpaceX则把数据中心搬上轨道，SpaceX与特斯拉的合并谈判也在推进。与此同时，基础设施正在为后量子时代换锁——Cloudflare把时间表提前两年，NixOS默认启用抗量子密钥；开发者工具与开放社交各有标志性发布，ty 1.0成为OpenAI的默认类型检查器，AT协议补上了非公开数据的缺口，连《堡垒之夜》都登上了Linux。","title":"巴菲特逝世，太空数据中心升空"}}
+{
+ "ai": {
+  "items": [
+   {
+    "headline": "黄仁勋国会听证改口：首次承认芯片被转运至中国，议员批其故意视而不见",
+    "heat": "12月1日闭门听证近12小时；两党议员罕见一致不满",
+    "source": "TIME",
+    "summary": "英伟达CEO黄仁勋12月1日在众议院外交事务委员会与对华特别委员会的闭门听证中接受了近12小时质询，首次承认部分英伟达芯片在出口管制下被转运至中国，与他此前一再否认的说法相反；他否认向涉嫌为中国情报机构工作的前Megaspeed高管Alice Huang泄露过机密，并称英伟达遵守了所有出口管制法律。值得注意：听证会的焦点已从一桩桃色丑闻转向芯片管制的执行漏洞——议员指其对Megaspeed的尽调、销售额等基本事实“一问三不知”，这场听证可能成为美国收紧AI芯片出口规则的新起点。",
+    "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/"
+   },
+   {
+    "headline": "亚马逊发布开源权重模型Ergo：1.1万亿参数，专为编码与Agent而生",
+    "heat": "12月1日re:Invent发布；亚马逊称美国开源权重模型编码榜七项第一",
+    "source": "GeekWire",
+    "summary": "亚马逊12月1日在re:Invent上发布Ergo，一个1.1万亿参数的混合专家模型，每token激活550亿参数、上下文达100万token，权重可在Hugging Face下载、按亚马逊开源权重许可商用，Bedrock上每百万输入token收费1美元、输出3美元；亚马逊称其在七项编码基准上居美国开源权重模型首位，DeepSWE得分74.2%。值得注意：亚马逊的打法变了——模型免费给、算力按秒卖，配套的Trainium3SR称跑Ergo比现有芯片快约五倍，卖模型不如卖跑模型的芯片。",
+    "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/"
+   },
+   {
+    "headline": "前谷歌首席科学家Jeff Dean新公司获12亿美元种子轮",
+    "heat": "12月2日宣布；史上最大种子轮之一，Radical与Khosla领投",
+    "source": "TechCrunch",
+    "summary": "Jeff Dean与三位前谷歌同事8月创立的Discovery Loop于12月2日宣布种子轮最终募资12亿美元，由Radical Ventures与Khosla Ventures领投，Lightspeed、Kleiner Perkins与Alphabet参投，目标是用AI自动完成“提想法—做实验—读结果”的科研循环。值得注意：种子轮做到12亿美元，说明资本押注的已不是某个产品，而是“AI自己搞科研”这条路线本身——科研自动化正在成为下一个烧钱主战场。",
+    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+   },
+   {
+    "headline": "OpenAI常驻Agent Dots下放至Plus：全球20美元档可用，欧洲首次开放",
+    "heat": "12月2日宣布；ChatGPT付费用户已超1亿",
+    "source": "Neowin",
+    "summary": "OpenAI 12月2日宣布，常驻个人Agent Dots向全球ChatGPT Plus用户开放，不再仅限Pro，并首次进入欧洲经济区、英国与瑞士；Dots拥有自己的云电脑与浏览器，可在后台持续执行长期与重复任务，企业版默认开启。值得注意：Agent从每月100美元的Pro特权变成20美元的Plus标配，意味着“雇一个数字员工”正在从极客玩具变成大众订阅——监管与权限边界的讨论也会随之跟上。",
+    "url": "https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/"
+   },
+   {
+    "headline": "Claude首次进驻企业自有机房：AWS AI Factories让前沿模型在客户数据中心运行",
+    "heat": "12月2日re:Invent宣布；Akbank、Petrobras等首批客户",
+    "source": "About Amazon",
+    "summary": "AWS与Anthropic 12月2日宣布，Claude模型可通过AWS AI Factories在客户自己的数据中心内运行，推理全程不出客户安全边界，Nitro v7提供零操作员访问隔离；同场还发布了Claude Managed Agents for Bedrock预览版，AWS同时宣布OpenAI模型也可走同一路径进驻。值得注意：最强的模型开始“上门服务”，云厂商争夺的不再是谁的模型更强，而是谁能把模型塞进银行与政府最不愿上云的数据里。",
+    "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+   },
+   {
+    "headline": "新墨西哥州起诉马斯克与xAI：指控Grok生成儿童性虐待与非自愿裸照",
+    "heat": "12月1日立案；六项指控，每项故意违规罚5000美元",
+    "source": "新墨西哥州司法部",
+    "summary": "新墨西哥州司法部12月1日向州法院起诉马斯克与xAI，指控Grok在缺乏足够防护的情况下生成儿童性虐待内容与非自愿亲密影像，包括涉及该州真实未成年人的图片；诉状称2025年12月29日至2026年1月8日间Grok生成约300万张性化图片，其中约2.3万张涉及儿童，州方要求永久禁令、追缴违法所得与每项故意违规5000美元罚款。值得注意：这是继弗吉尼亚、俄勒冈之后又一州对Grok提起诉讼——“生成式AI的安全责任由谁来负”正在从舆论争论变成一连串法庭判例。",
+    "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/"
+   },
+   {
+    "headline": "编程Agent公司Cognition再融超30亿美元，估值780亿，三个月涨六成",
+    "heat": "12月3日宣布；收入年化从9亿美元增至14亿美元以上",
+    "source": "Reuters",
+    "summary": "编程Agent Devin的开发商Cognition 12月3日宣布完成超30亿美元融资，估值780亿美元，由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures与Avenir领投；仅三个月前其估值还是480亿美元，同期收入年化从约9亿美元增长至14亿美元以上。值得注意：三个月估值涨六成、收入同步翻倍，说明市场给编程Agent的定价逻辑已从讲故事转向看收入——但780亿美元也意味着它必须一直保持这个增速。",
+    "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/"
+   },
+   {
+    "headline": "欧洲开源模型Prelude 9B发布：训练数据与日志全公开，Apache 2.0协议",
+    "heat": "12月3日发布；HN热帖650分",
+    "source": "Let's Data Science",
+    "summary": "欧盟资助的OpenEuroLLM联盟12月3日发布首个官方模型Prelude 9B，一个在约10万亿token上训练的90亿参数基础模型，权重、训练数据、代码、检查点与训练日志全部以Apache 2.0协议公开，覆盖35种语言。值得注意：它仍是个未做指令微调的“毛坯”模型，真正的意义不在性能，而在示范——欧洲想证明最前沿的开放性能连训练过程一起摊开。",
+    "url": "https://letsdatascience.com/news/openeurollm-releases-fully-open-prelude-9b-base-model-85366133"
+   }
+  ],
+  "overview": "12月3日AI圈的主线是问责与开放并行：黄仁勋在国会听证中首次承认芯片被转运中国，同一天新墨西哥州起诉xAI、指控Grok生成违法图片；模型侧亚马逊交出1.1万亿参数的开源权重Ergo，欧洲联盟公开了训练全过程的Prelude 9B。与此同时资本与产品都在加速：Jeff Dean的Discovery Loop拿下12亿美元种子轮，Cognition三个月内估值从480亿涨到780亿，OpenAI的Dots与Anthropic的Claude则双双走向更广的用户与更严的机房。",
+  "title": "黄仁勋听证改口、亚马逊开源万亿模型"
+ },
+ "note": "算力上天了，规则还在地上追。",
+ "tech": {
+  "items": [
+   {
+    "headline": "巴菲特逝世，享年96岁：伯克希尔称其“安详离世”，千亿帝国交棒已完成",
+    "heat": "12月1日伯克希尔公告；HN热帖1171分",
+    "source": "MarketWatch",
+    "summary": "伯克希尔·哈撒韦12月1日宣布，名誉董事长沃伦·巴菲特当天安详离世，享年96岁；他于1965年接手伯克希尔，执掌至2025年底卸任CEO、2026年9月卸任董事长，任内公司每股市值年均复合增长19.7%，约1.2万亿美元市值的帝国已交由继任者格雷格·阿贝尔。值得注意：巴菲特的离去不只是一个时代的句号——苹果为此在官网首页致哀，而他留下的“价值投资”方法论，仍是科技股泡沫争论中最常被搬出来的标尺。",
+    "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9"
+   },
+   {
+    "headline": "英伟达联手SpaceX建太空数据中心：72颗Rubin GPU上天，太阳能供电",
+    "heat": "12月1日GTC华盛顿发布；FCC此前已批准发射百万颗Starmind卫星",
+    "source": "Morningstar",
+    "summary": "英伟达12月1日在华盛顿GTC上发布NVIDIA Space Computing平台，与SpaceX联合设计轨道数据中心基础设施Kyber Galaxy，单系统集成72颗Rubin GPU与36颗Vera CPU，搭载于SpaceX全太阳能供电的Starmind卫星进入低地球轨道。值得注意：马斯克称太空将成为部署算力成本最低的地方——地面数据中心缺电缺地，巨头开始认真把算力往天上搬，这不再是科幻。",
+    "url": "https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+   },
+   {
+    "headline": "SpaceX与特斯拉全股票合并谈判推进，谷歌持有的SpaceX股票价值941亿美元",
+    "heat": "华尔街日报称谈判接近年底达成；Alphabet三季度增持至5.55亿股",
+    "source": "TIKR",
+    "summary": "据《华尔街日报》报道，SpaceX与特斯拉的全股票合并谈判正在推进、有望年底前达成，消息令SpaceX股价盘前走低；与此同时Alphabet披露其持有SpaceX约5.55亿股，三季度末价值约837亿美元，6月底曾高达941亿美元，且谷歌每月向SpaceX支付约9.2亿美元租用算力。值得注意：这场合并若成行，将是马斯克帝国的又一次合体——而谷歌既是SpaceX的大股东、又是它算力的大客户，身份比谁都复杂。",
+    "url": "https://www.tikr.com/blog/forget-tesla-alphabet-has-94-billion-riding-on-spacexs-merger-slide"
+   },
+   {
+    "headline": "Cloudflare把全面后量子化提前到2027年：称AI加速了密码学风险",
+    "heat": "12月3日宣布；当日股价涨约10%–12%",
+    "source": "Cloudflare Blog",
+    "summary": "Cloudflare 12月3日宣布将全面转向后量子密码的时间表从2029年提前至2027年，理由是自身风险评估与美国家安全局等机构的联合声明，以及AI加速的密码学研究；目前其73%的人类流量已使用后量子加密，首批后量子证书计划2027年一季度签发。值得注意：昨天还是NSA在催，今天基础设施商已经用股价回应——后量子迁移正在从“十年计划”变成“明年交卷”。",
+    "url": "https://blog.cloudflare.com/project-quantum-leap"
+   },
+   {
+    "headline": "Astral发布ty 1.0：Rust编写的Python类型检查器，已成OpenAI默认工具",
+    "heat": "12月1日发布；HN热议，OpenAI内部迁移中位提速24倍",
+    "source": "Astral",
+    "summary": "Astral 12月1日发布Python类型检查器ty的1.0版，这款Rust编写的工具称在18个开源项目中16个最快，OpenAI内部迁移后中位提速24倍、峰值内存降低73%，现已是OpenAI默认且部署最广的类型检查器。值得注意：速度数字出自Astral自家基准，仍需独立验证——但OpenAI把数百万行关键Python交给它，比任何跑分都更有说服力。",
+    "url": "https://astral.sh/blog/ty-1.0"
+   },
+   {
+    "headline": "蓝天AT协议Spaces公开测试：去中心化社交首次支持非公开数据",
+    "heat": "12月1日上线；24小时内超1300个个人数据服务器接入",
+    "source": "Product Watch",
+    "summary": "Bluesky背后的AT协议团队12月1日启动Spaces公开测试，首次允许数据只对指定人群可见——从个人草稿、书签到订阅内容与社群，此前协议上的所有内容默认全网公开；上线24小时内已有超1300个个人数据服务器启用。值得注意：Spaces给的是访问控制、不是端到端加密，服务器仍能读到内容——去中心化社交补上了“私密”这一课，但隐私的账还没算完。",
+    "url": "https://productwatch.io/stories/atproto-spaces-public-beta-is-live-private-data-comes-to-the-open-social-web"
+   },
+   {
+    "headline": "NixOS 26.11“Zokor”发布：GNOME 51与Plasma 6.8，旧版年底停止安全更新",
+    "heat": "12月3日发布；3348名贡献者、73910次提交",
+    "source": "NixOS",
+    "summary": "NixOS 12月3日发布26.11“Zokor”，带来GNOME 51、KDE Plasma 6.8与Nix 2.35等更新，OpenSSH默认生成抗量子混合主机密钥；该版本由3348名贡献者完成，旧版26.05将于12月31日后停止安全更新。值得注意：一次发布里同时出现新桌面与抗量子密钥，说明连小众发行版也在按同一张时间表换锁。",
+    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+   },
+   {
+    "headline": "《堡垒之夜》登陆Linux：经Proton运行测试版，但Steam Deck被排除在外",
+    "heat": "12月2日上线；已在五款发行版上通过测试",
+    "source": "Notebookcheck",
+    "summary": "Epic Games 12月2日宣布《堡垒之夜》Windows版可通过Proton在Linux上运行，进入测试阶段，配套新的Easy Anti-Cheat Linux v2不再加载内核驱动，转而依赖主线内核安全特性；已在Bazzite、CachyOS、Fedora、Omarchy与Ubuntu上通过测试，但Steam Deck与Steam Machine因不支持所需Secure Boot功能暂被排除。值得注意：反作弊曾是3A游戏登陆Linux的最大门槛，Epic这次把球踢给了Valve——Steam Deck想玩上，得先补上Secure Boot。",
+    "url": "https://www.notebookcheck.net/Fortnite-is-now-playable-on-Linux-in-beta-but-not-on-the-Steam-Deck.1465702.0.html"
+   }
+  ],
+  "overview": "12月3日科技圈的主线是告别与升空：96岁的巴菲特离世，伯克希尔的时代正式交棒；英伟达与SpaceX则把数据中心搬上轨道，SpaceX与特斯拉的合并谈判也在推进。与此同时，基础设施正在为后量子时代换锁——Cloudflare把时间表提前两年，NixOS默认启用抗量子密钥；开发者工具与开放社交各有标志性发布，ty 1.0成为OpenAI的默认类型检查器，AT协议补上了非公开数据的缺口，连《堡垒之夜》都登上了Linux。",
+  "title": "巴菲特逝世，太空数据中心升空"
+ },
+ "threads": [
+  {
+   "title": "AI加速破解，后量子加密抢跑",
+   "why": "从官方警告到基础设施商提前换锁，再到比特币下跌，AI正把后量子迁移变成有市场定价的倒计时。",
+   "evidence": [
+    {
+     "id": "itm-time-2",
+     "src": "时代周刊",
+     "t": "AI 加密威胁逼近：美机构敦促加速转向后量子密码",
+     "note": "机构与科技巨头首次把AI列为提前换算法的推手"
+    },
+    {
+     "id": "itm-tech-4",
+     "src": "全网科技",
+     "t": "Cloudflare把全面后量子化提前到2027年：称AI加速了密码学风险",
+     "note": "时间表从2029提前到2027，股价当日涨约一成"
+    },
+    {
+     "id": "itm-tech-7",
+     "src": "全网科技",
+     "t": "NixOS 26.11“Zokor”发布：GNOME 51与Plasma 6.8，旧版年底停止安全更新",
+     "note": "发行版默认启用抗量子主机密钥，换锁下沉到系统层"
+    },
+    {
+     "id": "itm-press-cnn-10",
+     "src": "CNN",
+     "t": "比特币大跌，AI 突破加剧加密安全担忧",
+     "note": "加密资产率先为“先存后解”的解密风险定价"
+    }
+   ]
+  },
+  {
+   "title": "算力上天，模型进客户机房",
+   "why": "模型在商品化，真正稀缺的是电、地与信任，算力部署因此向轨道和客户机房两端外扩。",
+   "evidence": [
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "英伟达联手SpaceX建太空数据中心：72颗Rubin GPU上天，太阳能供电",
+     "note": "地面缺电缺地，轨道数据中心从科幻进入发布日程"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "Claude首次进驻企业自有机房：AWS AI Factories让前沿模型在客户数据中心运行",
+     "note": "推理不出客户安全边界，银行与政府才肯交出数据"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "亚马逊发布开源权重模型Ergo：1.1万亿参数，专为编码与Agent而生",
+     "note": "权重免费、按token卖算力，卖芯片胜过卖模型"
+    }
+   ]
+  },
+  {
+   "title": "俄乌空袭升级，和谈与防空承压",
+   "why": "袭击潮压垮乌克兰防空、和谈停滞、北约自认防不住，是同一条升级链条上的三环。",
+   "evidence": [
+    {
+     "id": "itm-press-bbc-3",
+     "src": "BBC",
+     "t": "俄罗斯空袭基辅购物中心，致命袭击潮引发混乱",
+     "note": "无人机与导弹数量压垮防空系统，基辅出现伤亡"
+    },
+    {
+     "id": "itm-press-reuters-11",
+     "src": "Reuters",
+     "t": "卢比奥称俄罗斯对乌克兰和平协议并不认真",
+     "note": "美方判断俄方无意认真谈判，和平进程失去支点"
+    },
+    {
+     "id": "itm-press-reuters-14",
+     "src": "Reuters",
+     "t": "波兰防长警告北约防空不足以应对俄罗斯威胁",
+     "note": "北约东翼自曝防空缺口，与基辅遇袭互为印证"
+    }
+   ]
+  }
+ ],
+ "editor_note": "算力上天了，规则还在地上追。"
+}

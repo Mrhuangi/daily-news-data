@@ -1,1 +1,196 @@
-{"ai":{"items":[{"headline":"阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源","heat":"r/LocalLLaMA 落地帖 724 条评论；单张 RTX 6000 上每秒逾 100 token","source":"AI0 News","summary":"阿里巴巴 12 月 4 日发布 Qwen4-35B-A3B，这是 Qwen4 系列的首个开源权重模型：混合专家架构，总参数 350 亿、每次只激活约 30 亿，上下文 100 万 token，支持文本、图像与视频输入，采用 Apache 2.0 协议。发布当天即获得 llama.cpp、vLLM、SGLang 与 Ollama 的支持，r/LocalLLaMA 的落地帖已有 724 条评论，有用户报告在单张 RTX 6000 上跑出每秒 100 token 以上。值得注意：一个 30 亿激活参数的模型就能跑进前沿榜单附近，意味着开源与闭源的差距正在从参数规模转向实际部署成本。","url":"https://ai0.news/posts/2026-12-04-daily-digest/"},{"headline":"OpenAI 称其 AI 证否光滑四维庞加莱猜想，六篇预印本尚未经验证","heat":"Nature 12 月 5 日报道；主论文 177 页、尚未经同行评审","source":"Nature","summary":"OpenAI 12 月 4 日在公开的 openai/math 代码库中加入六篇预印本，称其未发布模型构造出无穷多个“奇异四维球面”，从而证否光滑四维庞加莱猜想，这是广义庞加莱猜想家族中最后一个未解情形，主论文 177 页。Nature 12 月 5 日报道了这一宣称，同时指出六篇论文均未经过同行评审，也未获外部独立验证，附带的 Lean 形式化证明只覆盖结论的否定式，且提交时并未实际运行验证。值得注意：在专家审阅完成之前，这仍是一项待验证的主张，但它把 AI 数学的边界从解题推向了提出并论证百年猜想的反例。","url":"https://www.nature.com/articles/d41586-026-03994-0"},{"headline":"Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护","heat":"预训练从 11 月推迟至明年 1 月；《金融时报》称两家在 RAND 五级量表上处于或略低于 3 级","source":"RTHK","summary":"Anthropic 首席执行官达里奥·阿莫迪在 11 月底发表的长文《我们必须为前沿设速（之二）》中宣布，公司把下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，理由是争取时间加固模型权重防护并改进对齐质量，若到 1 月仍不满意还会延长，并把一百多名技术人员调往安全与对齐岗位。阿莫迪同时呼吁立法强制独立测试，并提议在实验室用显著更强的模型开发其后继者之前设置 60 至 90 天的等待期，Anthropic 自己先试 14 天。值得注意：《金融时报》报道称，OpenAI 与 Anthropic 在兰德公司五级权重防护量表上处于或略低于 3 级，安全投入的短板第一次被摆上了台面，而 Anthropic 选择用推迟训练来补。","url":"https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm"},{"headline":"OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标","heat":"募资目标从 300 亿砍至 200 亿美元；上季度亏损 135 亿美元","source":"DEV Community","summary":"据《金融时报》报道，OpenAI 把正在进行的募资目标从 300 亿美元下调至 200 亿美元，仍未完成，原因是投资者对公司上季度 135 亿美元的运营亏损感到不安；《华尔街日报》另称，公司 11 月底的年化收入约 500 亿美元，基本与两个月前持平，比内部季度目标低约 20%。值得注意：收入曲线走平的同时亏损与募资难度都在放大，意味着这家最受关注的实验室正进入靠财务纪律而非增长故事说话的阶段。","url":"https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3"},{"headline":"腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条","heat":"HN 当日头条，645 分、249 条评论","source":"The Context","summary":"腾讯 Hy 团队发表长文，介绍如何让开源模型成为可靠的数学研究助手，该帖登上 12 月 6 日 Hacker News 首页头条，645 分、249 条评论。值得注意：继 DeepMind 与 OpenAI 的数学成果之后，讨论的焦点正从“模型能不能做数学”转向“普通研究者手里的开源模型够不够可靠”，这才是大多数人真正能用上的问题。","url":"https://thecontext.dev/en/briefing/2026-12-07/"},{"headline":"TIME 2026 AI 100 榜单转向基建与科学，黄仁勋与苏姿丰首次缺席","heat":"黄仁勋与苏姿丰首次缺席；AWS CEO 加曼入选","source":"AI NewsCycle","summary":"TIME 发布 2026 年度 AI 100 榜单，今年的取向从硬件与模型研究转向基础设施与科学应用，亚马逊云计算 CEO 马特·加曼入选，加州理工教授阿尼玛·阿南德库马尔等科研人物受到表彰。引人注意的是，英伟达 CEO 黄仁勋与 AMD CEO 苏姿丰双双缺席，是榜单历史上首次；入选的英伟达人物改为负责数据中心可持续性的高管，OpenAI 的奥尔特曼、布罗克曼与陈马克则继续在列。值得注意：一份影响力榜单的取舍本身就是风向标，它说明今年 AI 的叙事重心已从“谁造出最强的芯片”转向“谁把算力铺成基础设施并用在科学上”。","url":"https://www.ainewscycle.com/story/time-s-2026-ai-100-list-prioritizes-infrastructure-and-science-over-hardware-gia-da2a12d4"},{"headline":"Agent 记忆的“苦涩教训”：存原始日志比 Mem0 好用，成本二十分之一","heat":"HN 513 分、159 条评论；成本仅为 Mem0 的二十分之一","source":"The Context","summary":"一篇题为《Agent 记忆的苦涩教训》的文章在 Hacker News 获得 513 分、159 条评论，作者对比后发现，直接保存原始事件日志，比 Mem0 这类记忆系统效果更好，成本只有二十分之一。值得注意：如果最简单的办法就是最好的，意味着 Agent 基础设施的不少精巧设计可能要被重新估价，省下的不只是成本，还有一整层容易出错的抽象。","url":"https://thecontext.dev/en/briefing/2026-12-07/"},{"headline":"Polymarket 给谷歌开出 88% 概率，年底最强模型花落谷歌","heat":"截至 12 月 3 日谷歌 88%、交易量约 560 万美元","source":"Polymarket","summary":"Polymarket 上“年底谁家拥有最强 AI 模型”的市场截至 12 月 3 日给谷歌开出 88% 的隐含概率，Anthropic 为 10%、OpenAI 仅 2%，该市场交易量约 560 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。同一时期，另一市场给“AI 泡沫在 2026 年破裂”开出的概率为 17%，一周前为 15%。值得注意：赔率衡量的不是模型本身的强弱，而是交易者对榜单排名的预期，它更像一面反映市场情绪的镜子，而不是一份技术鉴定。","url":"https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026"}],"overview":"开源侧仍在加速：阿里放出可在单卡上跑的 Qwen4，腾讯把开源模型写成数学研究助手，Agent 记忆的讨论也回到了最简单的原始日志。与此同时，前沿实验室在踩刹车，Anthropic 推迟预训练，OpenAI 募资遇冷，TIME 的年度榜单与预测市场的赔率则一道指向谷歌。","title":"开源加速、前沿踩刹车"},"tech":{"items":[{"headline":"英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道","heat":"12 月 1 日发布；FCC 已批准最多 100 万颗星载算力卫星","source":"Morningstar","summary":"英伟达 12 月 1 日在华盛顿 GTC 上发布 NVIDIA Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy，把 Vera Rubin NVL72 系统（72 颗 Rubin GPU 与 36 颗 Vera CPU）做成可上天的版本，由太阳能供电、向太空辐射散热，用于在轨推理与就地处理地球观测数据。SpaceX 的星载算力星座 Starmind 已于 11 月 25 日获 FCC 批准，最多可部署 100 万颗卫星，首飞时间据报道为 2027 年，但英伟达官方未确认日期。值得注意：数据中心第一次认真考虑离开地面，动因不只是算力短缺，更是电力与散热在地面上越来越贵。","url":"https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"},{"headline":"英伟达 20 年来首次错过财报截止日，内控被曝重大缺陷","heat":"20 年来首次错过财报截止日；普华永道称此前内控报告不可依赖","source":"The Growth Lab","summary":"英伟达推迟了季度财报的提交，披露内部控制存在重大缺陷，其中包括高管未披露利益冲突，审计机构普华永道此前出具的内控报告已被认定不可依赖，这是公司 20 年来首次错过财报截止日。同一周，黄仁勋于 12 月 3 日赴参议院作证，称装有英伟达芯片的计算机正在被走私。值得注意：财报延期与芯片走私质询撞在同一周，意味着英伟达的麻烦已从技术与市场层面延伸到财务合规与出口管制，投资者要同时消化两条线。","url":"https://medium.com/@TheGrowthLab/ai-in-one-day-the-labs-admit-their-own-locks-are-weak-nvidia-misses-its-filing-and-a-new-open-2d5350d7d442"},{"headline":"英特尔承认多代酷睿超线程缺陷，标注“无修复计划”","heat":"12 月 4 日披露；涉及 12 至 14 代酷睿，标注“无修复计划”","source":"Notebookcheck","summary":"英特尔在 11 月的处理器规范更新中记录了一项超线程缺陷：同一物理核心上的一个逻辑线程执行长延迟指令时，可能拖慢另一个逻辑线程的指令执行，受影响的是 12 至 14 代酷睿、Meteor Lake 与部分 Core Ultra 200U 芯片。英特尔把该缺陷标注为“无修复计划”，称主板厂商或可通过 BIOS 缓解，但未说明触发条件、发生频率与实际影响，也未建议用户关闭超线程。值得注意：“无修复”是针对未来芯片的表态，不是说用户毫无办法，但它确实意味着这批已售出的芯片要带着这条备注走完生命周期。","url":"https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"},{"headline":"OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行","heat":"HN 当日头条，390 分、137 条评论","source":"The Context","summary":"OpenSSH 合并了首个后量子复合签名支持：ML-DSA-87 与 ECDSA P-384 的组合签名，该提交登上 12 月 6 日 Hacker News 首页头条，390 分、137 条评论。这是上周 NSA 发出后量子迁移警告、OpenSSH 把默认密钥改成 ECDSA P-384 之后的下一步。值得注意：复合签名的思路是新旧并行、互为兜底，它说明迁移的策略不是一夜换掉旧算法，而是让两种算法同时为同一把密钥背书。","url":"https://thecontext.dev/en/briefing/2026-12-07/"},{"headline":"WireGuard 作者谈后量子 WireGuard 与 v2：简洁路线的下一次重写","heat":"HN 386 分、90 条评论","source":"The Context","summary":"WireGuard 作者杰森·多南菲尔德发表长文，梳理后量子 WireGuard 的进展与 WireGuard v2 的方向，该帖在 Hacker News 获得 386 分、90 条评论。文章把后量子迁移、AI 新发现等话题放在一起谈，延续了上周 NSA 警告之后社区对密码学的密集讨论。值得注意：连以简洁著称的 WireGuard 都要为后量子时代重写路线图，说明这轮迁移不是某个项目的选择，而是整个基础设施层的共同作业。","url":"https://thecontext.dev/en/briefing/2026-12-07/"},{"headline":"Mt. Gox 破产 12 年，债权人赔付仍未完成","heat":"HN 197 分、116 条评论；破产已 12 年，赔付仍未完成","source":"Hacker News","summary":"曾经的比特币交易所 Mt. Gox 破产至今已有 12 年，债权人赔付仍未完成，一篇梳理现状的文章在 Hacker News 获得 197 分、116 条评论。Mt. Gox 曾是全球最大的比特币交易所，2014 年倒闭后进入漫长的破产清算程序。值得注意：十二年仍未走完的赔付说明，加密世界最早的大案在现实世界的法律程序里走得比任何人都慢，技术叙事再快也快不过清算。","url":"https://news.ycombinator.com/"},{"headline":"盖亚发布二十亿颗恒星的新版银河系星图","heat":"HN 320 分、113 条评论","source":"Hacker News","summary":"欧洲空间局发布盖亚（Gaia）任务的新版银河系地图，覆盖二十亿颗恒星及更远的天体，该消息在 Hacker News 获得 320 分、113 条评论。盖亚是欧洲空间局的巡天卫星，任务是以前所未有的精度测绘银河系中恒星的位置与运动。值得注意：二十亿颗恒星听起来只是数字，它真正的意义在于给天文学留下一张可以反复查阅的底图，未来许多发现都要从这张图上出发。","url":"https://news.ycombinator.com/"},{"headline":"南非 Transnet 遭网络攻击宣布不可抗力，五个集装箱码头受扰","heat":"12 月 6 日宣布不可抗力；五个集装箱码头受扰","source":"Standard Topic","summary":"南非国有物流公司 Transnet 12 月 6 日宣布不可抗力，此前网络攻击扰乱了五个集装箱码头的运营。公司未公布攻击细节与恢复时间，港口物流的中断仍在持续。值得注意：港口一旦停摆，影响的不是一家公司，而是整条进出口链，关键基础设施的网络安全正在变成贸易问题。","url":"https://www.standardtopic.com/archive/technology"}],"overview":"英伟达一边与 SpaceX 把算力送上轨道，一边因内控问题错过财报截止日。芯片与密码学也在同震：英特尔承认多代酷睿存在无修复计划的超线程缺陷，OpenSSH 与 WireGuard 则继续向后量子迁移。其余的旧账与新事同样醒目：Mt. Gox 赔付十二年未完，盖亚画出二十亿颗恒星的星图，南非港口因网络攻击宣布不可抗力。","title":"算力上天，芯片缺陷与旧账齐现"}}
+{
+ "ai": {
+  "items": [
+   {
+    "headline": "阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源",
+    "heat": "r/LocalLLaMA 落地帖 724 条评论；单张 RTX 6000 上每秒逾 100 token",
+    "source": "AI0 News",
+    "summary": "阿里巴巴 12 月 4 日发布 Qwen4-35B-A3B，这是 Qwen4 系列的首个开源权重模型：混合专家架构，总参数 350 亿、每次只激活约 30 亿，上下文 100 万 token，支持文本、图像与视频输入，采用 Apache 2.0 协议。发布当天即获得 llama.cpp、vLLM、SGLang 与 Ollama 的支持，r/LocalLLaMA 的落地帖已有 724 条评论，有用户报告在单张 RTX 6000 上跑出每秒 100 token 以上。值得注意：一个 30 亿激活参数的模型就能跑进前沿榜单附近，意味着开源与闭源的差距正在从参数规模转向实际部署成本。",
+    "url": "https://ai0.news/posts/2026-12-04-daily-digest/"
+   },
+   {
+    "headline": "OpenAI 称其 AI 证否光滑四维庞加莱猜想，六篇预印本尚未经验证",
+    "heat": "Nature 12 月 5 日报道；主论文 177 页、尚未经同行评审",
+    "source": "Nature",
+    "summary": "OpenAI 12 月 4 日在公开的 openai/math 代码库中加入六篇预印本，称其未发布模型构造出无穷多个“奇异四维球面”，从而证否光滑四维庞加莱猜想，这是广义庞加莱猜想家族中最后一个未解情形，主论文 177 页。Nature 12 月 5 日报道了这一宣称，同时指出六篇论文均未经过同行评审，也未获外部独立验证，附带的 Lean 形式化证明只覆盖结论的否定式，且提交时并未实际运行验证。值得注意：在专家审阅完成之前，这仍是一项待验证的主张，但它把 AI 数学的边界从解题推向了提出并论证百年猜想的反例。",
+    "url": "https://www.nature.com/articles/d41586-026-03994-0"
+   },
+   {
+    "headline": "Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护",
+    "heat": "预训练从 11 月推迟至明年 1 月；《金融时报》称两家在 RAND 五级量表上处于或略低于 3 级",
+    "source": "RTHK",
+    "summary": "Anthropic 首席执行官达里奥·阿莫迪在 11 月底发表的长文《我们必须为前沿设速（之二）》中宣布，公司把下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，理由是争取时间加固模型权重防护并改进对齐质量，若到 1 月仍不满意还会延长，并把一百多名技术人员调往安全与对齐岗位。阿莫迪同时呼吁立法强制独立测试，并提议在实验室用显著更强的模型开发其后继者之前设置 60 至 90 天的等待期，Anthropic 自己先试 14 天。值得注意：《金融时报》报道称，OpenAI 与 Anthropic 在兰德公司五级权重防护量表上处于或略低于 3 级，安全投入的短板第一次被摆上了台面，而 Anthropic 选择用推迟训练来补。",
+    "url": "https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm"
+   },
+   {
+    "headline": "OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标",
+    "heat": "募资目标从 300 亿砍至 200 亿美元；上季度亏损 135 亿美元",
+    "source": "DEV Community",
+    "summary": "据《金融时报》报道，OpenAI 把正在进行的募资目标从 300 亿美元下调至 200 亿美元，仍未完成，原因是投资者对公司上季度 135 亿美元的运营亏损感到不安；《华尔街日报》另称，公司 11 月底的年化收入约 500 亿美元，基本与两个月前持平，比内部季度目标低约 20%。值得注意：收入曲线走平的同时亏损与募资难度都在放大，意味着这家最受关注的实验室正进入靠财务纪律而非增长故事说话的阶段。",
+    "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3"
+   },
+   {
+    "headline": "腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条",
+    "heat": "HN 当日头条，645 分、249 条评论",
+    "source": "The Context",
+    "summary": "腾讯 Hy 团队发表长文，介绍如何让开源模型成为可靠的数学研究助手，该帖登上 12 月 6 日 Hacker News 首页头条，645 分、249 条评论。值得注意：继 DeepMind 与 OpenAI 的数学成果之后，讨论的焦点正从“模型能不能做数学”转向“普通研究者手里的开源模型够不够可靠”，这才是大多数人真正能用上的问题。",
+    "url": "https://thecontext.dev/en/briefing/2026-12-07/"
+   },
+   {
+    "headline": "TIME 2026 AI 100 榜单转向基建与科学，黄仁勋与苏姿丰首次缺席",
+    "heat": "黄仁勋与苏姿丰首次缺席；AWS CEO 加曼入选",
+    "source": "AI NewsCycle",
+    "summary": "TIME 发布 2026 年度 AI 100 榜单，今年的取向从硬件与模型研究转向基础设施与科学应用，亚马逊云计算 CEO 马特·加曼入选，加州理工教授阿尼玛·阿南德库马尔等科研人物受到表彰。引人注意的是，英伟达 CEO 黄仁勋与 AMD CEO 苏姿丰双双缺席，是榜单历史上首次；入选的英伟达人物改为负责数据中心可持续性的高管，OpenAI 的奥尔特曼、布罗克曼与陈马克则继续在列。值得注意：一份影响力榜单的取舍本身就是风向标，它说明今年 AI 的叙事重心已从“谁造出最强的芯片”转向“谁把算力铺成基础设施并用在科学上”。",
+    "url": "https://www.ainewscycle.com/story/time-s-2026-ai-100-list-prioritizes-infrastructure-and-science-over-hardware-gia-da2a12d4"
+   },
+   {
+    "headline": "Agent 记忆的“苦涩教训”：存原始日志比 Mem0 好用，成本二十分之一",
+    "heat": "HN 513 分、159 条评论；成本仅为 Mem0 的二十分之一",
+    "source": "The Context",
+    "summary": "一篇题为《Agent 记忆的苦涩教训》的文章在 Hacker News 获得 513 分、159 条评论，作者对比后发现，直接保存原始事件日志，比 Mem0 这类记忆系统效果更好，成本只有二十分之一。值得注意：如果最简单的办法就是最好的，意味着 Agent 基础设施的不少精巧设计可能要被重新估价，省下的不只是成本，还有一整层容易出错的抽象。",
+    "url": "https://thecontext.dev/en/briefing/2026-12-07/"
+   },
+   {
+    "headline": "Polymarket 给谷歌开出 88% 概率，年底最强模型花落谷歌",
+    "heat": "截至 12 月 3 日谷歌 88%、交易量约 560 万美元",
+    "source": "Polymarket",
+    "summary": "Polymarket 上“年底谁家拥有最强 AI 模型”的市场截至 12 月 3 日给谷歌开出 88% 的隐含概率，Anthropic 为 10%、OpenAI 仅 2%，该市场交易量约 560 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。同一时期，另一市场给“AI 泡沫在 2026 年破裂”开出的概率为 17%，一周前为 15%。值得注意：赔率衡量的不是模型本身的强弱，而是交易者对榜单排名的预期，它更像一面反映市场情绪的镜子，而不是一份技术鉴定。",
+    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026"
+   }
+  ],
+  "overview": "开源侧仍在加速：阿里放出可在单卡上跑的 Qwen4，腾讯把开源模型写成数学研究助手，Agent 记忆的讨论也回到了最简单的原始日志。与此同时，前沿实验室在踩刹车，Anthropic 推迟预训练，OpenAI 募资遇冷，TIME 的年度榜单与预测市场的赔率则一道指向谷歌。",
+  "title": "开源加速、前沿踩刹车"
+ },
+ "tech": {
+  "items": [
+   {
+    "headline": "英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道",
+    "heat": "12 月 1 日发布；FCC 已批准最多 100 万颗星载算力卫星",
+    "source": "Morningstar",
+    "summary": "英伟达 12 月 1 日在华盛顿 GTC 上发布 NVIDIA Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy，把 Vera Rubin NVL72 系统（72 颗 Rubin GPU 与 36 颗 Vera CPU）做成可上天的版本，由太阳能供电、向太空辐射散热，用于在轨推理与就地处理地球观测数据。SpaceX 的星载算力星座 Starmind 已于 11 月 25 日获 FCC 批准，最多可部署 100 万颗卫星，首飞时间据报道为 2027 年，但英伟达官方未确认日期。值得注意：数据中心第一次认真考虑离开地面，动因不只是算力短缺，更是电力与散热在地面上越来越贵。",
+    "url": "https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+   },
+   {
+    "headline": "英伟达 20 年来首次错过财报截止日，内控被曝重大缺陷",
+    "heat": "20 年来首次错过财报截止日；普华永道称此前内控报告不可依赖",
+    "source": "The Growth Lab",
+    "summary": "英伟达推迟了季度财报的提交，披露内部控制存在重大缺陷，其中包括高管未披露利益冲突，审计机构普华永道此前出具的内控报告已被认定不可依赖，这是公司 20 年来首次错过财报截止日。同一周，黄仁勋于 12 月 3 日赴参议院作证，称装有英伟达芯片的计算机正在被走私。值得注意：财报延期与芯片走私质询撞在同一周，意味着英伟达的麻烦已从技术与市场层面延伸到财务合规与出口管制，投资者要同时消化两条线。",
+    "url": "https://medium.com/@TheGrowthLab/ai-in-one-day-the-labs-admit-their-own-locks-are-weak-nvidia-misses-its-filing-and-a-new-open-2d5350d7d442"
+   },
+   {
+    "headline": "英特尔承认多代酷睿超线程缺陷，标注“无修复计划”",
+    "heat": "12 月 4 日披露；涉及 12 至 14 代酷睿，标注“无修复计划”",
+    "source": "Notebookcheck",
+    "summary": "英特尔在 11 月的处理器规范更新中记录了一项超线程缺陷：同一物理核心上的一个逻辑线程执行长延迟指令时，可能拖慢另一个逻辑线程的指令执行，受影响的是 12 至 14 代酷睿、Meteor Lake 与部分 Core Ultra 200U 芯片。英特尔把该缺陷标注为“无修复计划”，称主板厂商或可通过 BIOS 缓解，但未说明触发条件、发生频率与实际影响，也未建议用户关闭超线程。值得注意：“无修复”是针对未来芯片的表态，不是说用户毫无办法，但它确实意味着这批已售出的芯片要带着这条备注走完生命周期。",
+    "url": "https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html"
+   },
+   {
+    "headline": "OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行",
+    "heat": "HN 当日头条，390 分、137 条评论",
+    "source": "The Context",
+    "summary": "OpenSSH 合并了首个后量子复合签名支持：ML-DSA-87 与 ECDSA P-384 的组合签名，该提交登上 12 月 6 日 Hacker News 首页头条，390 分、137 条评论。这是上周 NSA 发出后量子迁移警告、OpenSSH 把默认密钥改成 ECDSA P-384 之后的下一步。值得注意：复合签名的思路是新旧并行、互为兜底，它说明迁移的策略不是一夜换掉旧算法，而是让两种算法同时为同一把密钥背书。",
+    "url": "https://thecontext.dev/en/briefing/2026-12-07/"
+   },
+   {
+    "headline": "WireGuard 作者谈后量子 WireGuard 与 v2：简洁路线的下一次重写",
+    "heat": "HN 386 分、90 条评论",
+    "source": "The Context",
+    "summary": "WireGuard 作者杰森·多南菲尔德发表长文，梳理后量子 WireGuard 的进展与 WireGuard v2 的方向，该帖在 Hacker News 获得 386 分、90 条评论。文章把后量子迁移、AI 新发现等话题放在一起谈，延续了上周 NSA 警告之后社区对密码学的密集讨论。值得注意：连以简洁著称的 WireGuard 都要为后量子时代重写路线图，说明这轮迁移不是某个项目的选择，而是整个基础设施层的共同作业。",
+    "url": "https://thecontext.dev/en/briefing/2026-12-07/"
+   },
+   {
+    "headline": "Mt. Gox 破产 12 年，债权人赔付仍未完成",
+    "heat": "HN 197 分、116 条评论；破产已 12 年，赔付仍未完成",
+    "source": "Hacker News",
+    "summary": "曾经的比特币交易所 Mt. Gox 破产至今已有 12 年，债权人赔付仍未完成，一篇梳理现状的文章在 Hacker News 获得 197 分、116 条评论。Mt. Gox 曾是全球最大的比特币交易所，2014 年倒闭后进入漫长的破产清算程序。值得注意：十二年仍未走完的赔付说明，加密世界最早的大案在现实世界的法律程序里走得比任何人都慢，技术叙事再快也快不过清算。",
+    "url": "https://news.ycombinator.com/"
+   },
+   {
+    "headline": "盖亚发布二十亿颗恒星的新版银河系星图",
+    "heat": "HN 320 分、113 条评论",
+    "source": "Hacker News",
+    "summary": "欧洲空间局发布盖亚（Gaia）任务的新版银河系地图，覆盖二十亿颗恒星及更远的天体，该消息在 Hacker News 获得 320 分、113 条评论。盖亚是欧洲空间局的巡天卫星，任务是以前所未有的精度测绘银河系中恒星的位置与运动。值得注意：二十亿颗恒星听起来只是数字，它真正的意义在于给天文学留下一张可以反复查阅的底图，未来许多发现都要从这张图上出发。",
+    "url": "https://news.ycombinator.com/"
+   },
+   {
+    "headline": "南非 Transnet 遭网络攻击宣布不可抗力，五个集装箱码头受扰",
+    "heat": "12 月 6 日宣布不可抗力；五个集装箱码头受扰",
+    "source": "Standard Topic",
+    "summary": "南非国有物流公司 Transnet 12 月 6 日宣布不可抗力，此前网络攻击扰乱了五个集装箱码头的运营。公司未公布攻击细节与恢复时间，港口物流的中断仍在持续。值得注意：港口一旦停摆，影响的不是一家公司，而是整条进出口链，关键基础设施的网络安全正在变成贸易问题。",
+    "url": "https://www.standardtopic.com/archive/technology"
+   }
+  ],
+  "overview": "英伟达一边与 SpaceX 把算力送上轨道，一边因内控问题错过财报截止日。芯片与密码学也在同震：英特尔承认多代酷睿存在无修复计划的超线程缺陷，OpenSSH 与 WireGuard 则继续向后量子迁移。其余的旧账与新事同样醒目：Mt. Gox 赔付十二年未完，盖亚画出二十亿颗恒星的星图，南非港口因网络攻击宣布不可抗力。",
+  "title": "算力上天，芯片缺陷与旧账齐现"
+ },
+ "threads": [
+  {
+   "title": "后量子迁移，落到协议层",
+   "why": "昨天还是实验室层面的警告，今天 OpenSSH 合并首个后量子复合签名，WireGuard 作者也开始谈后量子重写；美国安局则在考虑给 AI 相关的加密工作划线。",
+   "evidence": [
+    {
+     "id": "itm-tech-4",
+     "src": "全网科技",
+     "t": "OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "WireGuard 作者谈后量子 WireGuard 与 v2：简洁路线的下一次重写"
+    },
+    {
+     "id": "itm-press-reuters-11",
+     "src": "Reuters",
+     "t": "独家：美国安局考虑限制人工智能加密相关工作"
+    }
+   ]
+  },
+  {
+   "title": "前沿踩刹车，开源踩油门",
+   "why": "Anthropic 为加固权重防护推迟下一代模型预训练，OpenAI 下调募资目标；同一天，阿里放出百万上下文的开源模型，腾讯的开源模型登上 Hacker News 头条。",
+   "evidence": [
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护"
+    },
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条"
+    },
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标"
+    }
+   ]
+  },
+  {
+   "title": "英伟达：算力上天，旧账缠身",
+   "why": "一边与 SpaceX 把 Vera Rubin 算力送上轨道，一边 20 年来首次错过财报截止日、内控被曝重大缺陷；司法部官员同日澄清，无证据显示黄仁勋或英伟达违法。",
+   "evidence": [
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "英伟达 20 年来首次错过财报截止日，内控被曝重大缺陷"
+    },
+    {
+     "id": "itm-press-cnn-7",
+     "src": "CNN",
+     "t": "司法部官员称无证据显示黄仁勋或英伟达违法"
+    }
+   ]
+  }
+ ]
+}
