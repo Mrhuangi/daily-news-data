@@ -4,8 +4,10 @@
 
 - `briefings-data/<日期>.json`：AI 与科技两栏简报（headline / summary / 值得注意 / 出处）
 - `time-data/<日期>.json`：时代周刊 TIME 编译精选
-- `press-data/<日期>.json`：八家国际名媒（BBC、CNN、路透社、美联社、法新社、纽约时报、卫报、半岛电视台）编译头条
-- `feed.xml`：最近两周全部条目的 RSS
-- `briefings-archive.db`：全部历史简报的 SQLite 存档
+- `press-data/<日期>.json`：七家国际名媒（BBC、CNN、路透社、美联社、纽约时报、卫报、半岛电视台）编译头条
+- `normalized/<日期>.json`：当日全部条目归一成统一形状（字段见 `schema.json`），给其他 AI 读优先用这份
+- `index.json`：全部日期与各栏条数索引
+- `archive.jsonl`：简报全量存档，每天一行
+- `feed.xml`：最近 3 期全部条目的 RSS
 
 站点：https://readaily.pages.dev/
