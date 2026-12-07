@@ -44,35 +44,35 @@
   "items": [
    {
     "headline": "LSU 与 SEC 历经数月争吵避免分手",
-    "image": "",
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
     "pub": "Thu, 03 Dec 2026 21:24:59 GMT",
     "summary": "路易斯安那州立大学与东南联盟在数月争执后避免了分道扬镳。",
     "url": "https://www.cnn.com"
    },
    {
     "headline": "前 NASA 承包商承认偷窃月球车车轮",
-    "image": "",
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
     "pub": "Thu, 03 Dec 2026 20:08:44 GMT",
     "summary": "一名前 NASA 承包商承认偷窃月球探测车的车轮。",
     "url": "https://www.cnn.com"
    },
    {
     "headline": "库什纳起诉西蒙与舒斯特及记者，指控新书涉外国贿赂",
-    "image": "",
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
     "pub": "Thu, 03 Dec 2026 19:34:21 GMT",
     "summary": "库什纳起诉出版商西蒙与舒斯特及一名记者，称其新书指控他收受外国贿赂。",
     "url": "https://www.cnn.com"
    },
    {
     "headline": "跨年夜特别会议或助特朗普推进华盛顿改造愿景",
-    "image": "",
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
     "pub": "Thu, 03 Dec 2026 17:07:19 GMT",
     "summary": "一场特别会议可能在新年前夜举行，助力特朗普推进其备受争议的华盛顿改造计划。",
     "url": "https://www.cnn.com"
    },
    {
     "headline": "比特币大跌，AI 突破加剧加密安全担忧",
-    "image": "",
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg",
     "pub": "Thu, 03 Dec 2026 16:32:49 GMT",
     "summary": "比特币下跌，人工智能领域的突破加剧了人们对加密货币安全性的担忧。",
     "url": "https://www.cnn.com"
@@ -95,13 +95,6 @@
     "image": "",
     "pub": "Thu, 03 Dec 2026 23:03:07 GMT",
     "summary": "特朗普签署能源与基础设施审批法案，使其正式成为法律。",
-    "url": "https://www.reuters.com"
-   },
-   {
-    "headline": "AI 初创公司 Cognition 完成 30 亿美元融资，估值 780 亿美元",
-    "image": "",
-    "pub": "Thu, 03 Dec 2026 20:13:43 GMT",
-    "summary": "AI 初创公司 Cognition 在新一轮 30 亿美元融资中估值达到 780 亿美元。",
     "url": "https://www.reuters.com"
    },
    {
@@ -290,35 +283,35 @@
   "items": [
    {
     "headline": "美国穆斯林团体报告北卡罗来纳州清真寺遭炸弹威胁",
-    "image": "",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25294752657065-1796338139.jpg?resize=1920%2C1440",
     "pub": "Thu, 03 Dec 2026 23:10:25 +0000",
     "summary": "美国穆斯林团体报告北卡罗来纳州多座清真寺收到炸弹威胁，当局尚未核实威胁的真实性，相关设施已关闭。",
     "url": "https://www.aljazeera.com/news/2026/12/3/us-muslim-groups-report-bomb-threat-against-mosques-in-north-carolina?traffic_source=rss"
    },
    {
     "headline": "教科文组织批准阿尔及利亚泽利杰马赛克艺术，摩洛哥争议再起",
-    "image": "",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9EN4H3__v1__HighRes__MoroccoAlgeriaCultureUnDiplomacy-1796333945.jpg?resize=1920%2C1440",
     "pub": "Thu, 03 Dec 2026 23:06:42 +0000",
     "summary": "教科文组织批准阿尔及利亚泽利杰马赛克艺术的决定，是阿尔及利亚与摩洛哥长期文化争夺中的一次象征性胜利。",
     "url": "https://www.aljazeera.com/news/2026/12/3/unesco-approval-of-algerias-zellige-mosaic-art-reignites-morocco-row?traffic_source=rss"
    },
    {
     "headline": "博尔顿量刑：特朗普前顾问会入狱吗？",
-    "image": "",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-17T130335Z_1364818847_RC2NDHAIEDQT_RTRMADP_3_USA-TRUMP-BOLTON-1796333027_bf5b63-1796334062.jpg?resize=1200%2C630&quality=80",
     "pub": "Thu, 03 Dec 2026 22:19:21 +0000",
     "summary": "特朗普前国家安全顾问博尔顿根据认罪协议面临最高五年监禁。",
     "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss"
    },
    {
     "headline": "意大利北部 50 辆车连环相撞，多人受伤",
-    "image": "",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796332931.jpg?resize=1920%2C1080&quality=80",
     "pub": "Thu, 03 Dec 2026 21:22:22 +0000",
     "summary": "意大利北部同一条高速公路上发生一系列车祸，至少 50 辆车连环相撞，多人受伤。",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_50-vehicle-pile-up-in-northern-italy-injures-twelve-031226?traffic_source=rss"
    },
    {
     "headline": "加沙医院面临燃料危机，患者生命危在旦夕",
-    "image": "",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_3945-1796327994.jpeg?resize=1920%2C1440",
     "pub": "Thu, 03 Dec 2026 21:12:27 +0000",
     "summary": "燃料短缺威胁加沙地带的医疗服务，患者面临风险。",
     "url": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss"

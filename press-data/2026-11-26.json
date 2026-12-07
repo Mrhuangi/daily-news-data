@@ -4,13 +4,6 @@
   "outlet_zh": "英国广播公司",
   "items": [
    {
-    "headline": "美国宣布对包括中国在内的多国加征新关税",
-    "url": "https://www.bbc.co.uk/news/articles/c893r9ke5p97o?at_medium=RSS&at_campaign=rss",
-    "summary": "新关税将波及美国众多主要贸易伙伴，包括中国和欧盟。",
-    "pub": "Wed, 25 Nov 2026 16:21:34 GMT",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91fc/live/6d9c5c50-e908-11f1-99b6-a35a62fa4264.jpg"
-   },
-   {
     "headline": "地球防御试验目标小行星新影像：撞出体育场大小的陨坑",
     "url": "https://www.bbc.co.uk/news/articles/cw8dv112r5gmo?at_medium=RSS&at_campaign=rss",
     "summary": "四年前一艘航天器被故意撞向这颗小行星，如今其表面已被彻底改变。",
@@ -49,35 +42,35 @@
     "url": "https://www.cnn.com",
     "summary": "杜兰杜兰乐队的创始吉他手安迪·泰勒去世，享年 65 岁。",
     "pub": "Wed, 25 Nov 2026 22:14:14 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "第 100 届梅西感恩节大游行因预计风暴改至周六",
     "url": "https://www.cnn.com",
     "summary": "纽约第 100 届梅西感恩节大游行因预计有风暴来袭，改期至周六举行。",
     "pub": "Wed, 25 Nov 2026 21:13:29 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "钢人队裁掉罗杰斯，此前他公开炮轰主帅麦卡锡",
     "url": "https://www.cnn.com",
     "summary": "匹兹堡钢人队裁掉四分卫阿隆·罗杰斯，此前他公开猛烈批评主教练迈克·麦卡锡。",
     "pub": "Wed, 25 Nov 2026 19:26:55 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "万斯称获悉黄仁勋未受调查",
     "url": "https://www.cnn.com",
     "summary": "万斯表示，他被告知黄仁勋并未受到调查。",
     "pub": "Wed, 25 Nov 2026 19:17:42 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "俄石油巨头卢克石油海外资产售予美国富豪博利牵头的投资者",
     "url": "https://www.cnn.com",
     "summary": "俄罗斯石油公司卢克石油的海外资产已出售给由美国亿万富翁托德·博利牵头的投资者。",
     "pub": "Wed, 25 Nov 2026 18:05:49 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -274,35 +267,35 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/25/king-tides-and-big-waves-batter-coastal-california?traffic_source=rss",
     "summary": "厄尔尼诺驱动的风暴带来大浪潮，袭击美国西海岸。",
     "pub": "Wed, 25 Nov 2026 23:20:03 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/WIDE-THUMB-CAL-2511-1795648755.png?resize=1920%2C1080&quality=80"
    },
    {
     "headline": "马伦建功，罗马逼平伤兵满营的巴黎圣日耳曼",
     "url": "https://www.aljazeera.com/sports/2026/11/25/malen-and-roma-deny-injury-hit-psg-in-champions-league-draw?traffic_source=rss",
     "summary": "欧冠卫冕冠军巴黎圣日耳曼被罗马 2:2 逼平，伤病困扰的阵容举步维艰。",
     "pub": "Wed, 25 Nov 2026 22:41:46 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2306883216-1795645334.jpg?resize=1200%2C675"
    },
    {
     "headline": "冬季降雨威胁加沙 1000 处避难所，市政部门警告",
     "url": "https://www.aljazeera.com/news/2026/11/25/winter-rains-threaten-1000-gaza-shelter-sites-councils-warn?traffic_source=rss",
     "summary": "加沙各市政部门称约 20 万顶帐篷需要更换，欧盟敦促以色列重新开放所有过境点。",
     "pub": "Wed, 25 Nov 2026 21:03:51 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6af49632-1794414130.jpg?resize=1920%2C1440"
    },
    {
     "headline": "性侵丑闻后，美国教育部调查弗吉尼亚州学校",
     "url": "https://www.aljazeera.com/news/2026/11/25/us-education-department-probes-virginia-schools-after-sexual-abuse-scandal?traffic_source=rss",
     "summary": "弗吉尼亚州学校因虐待事件曝光及工作人员背景审查普遍失职而面临审查。",
     "pub": "Wed, 25 Nov 2026 20:52:32 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2025/03/AP25018750109439-1741282844.jpg?resize=1200%2C675"
    },
    {
     "headline": "欧洲抗议潮背后是什么？",
     "url": "https://www.aljazeera.com/video/inside-story/2026/11/25/whats-behind-europes-protests?traffic_source=rss",
     "summary": "欧洲与英国的抗议与劳工纠纷正在增加。",
     "pub": "Wed, 25 Nov 2026 20:30:22 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795638389.jpg?resize=1920%2C1080&quality=80"
    }
   ]
  }

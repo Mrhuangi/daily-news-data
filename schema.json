@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "item": {
+  "id": "栏内序号，如 ai-1 / press-3",
+  "section": "ai | tech | time | press",
+  "title": "标题（中文）",
+  "summary": "摘要（中文）",
+  "insight": "值得注意（可为空）",
+  "source": "来源名（名媒为媒体名）",
+  "url": "原文链接",
+  "image": "配图链接（可为空）",
+  "published_at": "ISO 8601 发布时间"
+ },
+ "files": {
+  "index.json": "全部日期与各栏条数",
+  "normalized/<日期>.json": "当日全部条目，统一 item 形状",
+  "archive.jsonl": "简报原始存档，每天一行",
+  "briefings-data/ time-data/ press-data/": "三套原始数据",
+  "feed.xml": "最近 3 期 RSS"
+ }
+}

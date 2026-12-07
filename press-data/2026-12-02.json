@@ -4,13 +4,6 @@
   "outlet_zh": "英国广播公司",
   "items": [
    {
-    "headline": "黄仁勋向美国国会作证：不认为曾向疑似中国间谍泄露敏感信息",
-    "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-    "summary": "英伟达CEO在国会两个委员会面前接受质询，否认向一名被指为间谍的女子提供敏感信息。",
-    "pub": "Tue, 01 Dec 2026 21:10:26 GMT",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
-   },
-   {
     "headline": "以色列极端分子纵火焚烧约旦河西岸教堂，美国特使谴责“令人作呕”",
     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
     "summary": "两座教堂受损，其中一座损毁严重，袭击者留下“圣战”字样涂鸦。",
@@ -49,35 +42,28 @@
     "url": "https://www.cnn.com",
     "summary": "巴菲特是传奇投资人，伯克希尔·哈撒韦创始人。",
     "pub": "Tue, 01 Dec 2026 23:13:25 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "众议院通过法案，迫使司法部公开更多爱泼斯坦文件",
     "url": "https://www.cnn.com",
     "summary": "众议院通过法案，要求司法部公布更多与爱泼斯坦案相关的文件。",
     "pub": "Tue, 01 Dec 2026 23:02:09 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "共和党内反弹，议长约翰逊被迫撤回股票交易法案",
     "url": "https://www.cnn.com",
     "summary": "共和党议员反对，众议院议长约翰逊被迫撤回限制议员股票交易的法案。",
     "pub": "Tue, 01 Dec 2026 22:12:51 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "英国空军基地可疑包裹事件已受控，美军称",
     "url": "https://www.cnn.com",
     "summary": "美国空军表示，英国一处空军基地的可疑包裹事件已经得到控制。",
     "pub": "Tue, 01 Dec 2026 19:18:38 GMT",
-    "image": ""
-   },
-   {
-    "headline": "奥斯卡影帝迈克尔·凯恩去世，享年93岁",
-    "url": "https://www.cnn.com",
-    "summary": "英国传奇影星迈克尔·凯恩去世，曾两次获得奥斯卡奖。",
-    "pub": "Tue, 01 Dec 2026 17:28:12 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -274,35 +260,35 @@
     "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
     "summary": "也门政府军在多个关键战场与胡塞武装的冲突加剧。",
     "pub": "Tue, 01 Dec 2026 22:58:14 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f37d7413cb-1796159447.jpg?resize=1920%2C1440"
    },
    {
     "headline": "纽卡斯尔对阵曼联：英超前瞻与首发预测",
     "url": "https://www.aljazeera.com/sports/2026/12/1/newcastle-vs-manchester-united-premier-league-teams?traffic_source=rss",
     "summary": "曼联带着岌岌可危的英超排名做客纽卡斯尔，保级威胁已成现实。",
     "pub": "Tue, 01 Dec 2026 22:11:33 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-30T154252Z_1349125243_RC24XOA8LDEV_RTRMADP_3_SOCCER-ENGLAND-NEW-MUN-PREVIEW-1796154179.jpg?resize=1920%2C1440"
    },
    {
     "headline": "巴勒斯坦人要在2027年9月前投票，需要什么条件？",
     "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
     "summary": "巴勒斯坦方面称已准备好提前选举，但以色列的限制与加沙的流离失所构成障碍。",
     "pub": "Tue, 01 Dec 2026 22:06:06 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-06-03T181824Z_91382017_RC26MLAW6OB0_RTRMADP_3_PALESTINIANS-POLITICS-1796157211.jpg?resize=1920%2C1440"
    },
    {
     "headline": "美国团体就加沙与制裁问题将特朗普和鲁比奥提交国际刑事法院",
     "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
     "summary": "华盛顿一团体向国际刑事法院提交证据，称美国协助战争罪并试图破坏司法。",
     "pub": "Tue, 01 Dec 2026 21:13:49 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0f25099b63-1796154633.jpg?resize=1920%2C1440"
    },
    {
     "headline": "出生于加沙的进步派能否击败亲以色列参议员费特曼？",
     "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
     "summary": "在2026年中期选举势头推动下，艾哈迈德·摩尔已提前启动2028年参议员竞选。",
     "pub": "Tue, 01 Dec 2026 21:06:24 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ahmed-Moor-for-Senate-02-1796149470.jpg?resize=1920%2C1440"
    }
   ]
  }

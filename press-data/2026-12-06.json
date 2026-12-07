@@ -18,13 +18,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
    },
    {
-    "headline": "从“信号门”到白宫新闻秘书：特朗普的新发言人迈克·沃尔兹是谁",
-    "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-    "summary": "沃尔兹将于明年 1 月上任，此前该职位自 10 月凯蒂·扎卡里亚短暂任职五天后一直空缺。",
-    "pub": "Sat, 05 Dec 2026 10:04:08 GMT",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
-   },
-   {
     "headline": "曼吉奥尼律师请求最高判处 25 年监禁",
     "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
     "summary": "28 岁的曼吉奥尼已于 8 月承认联邦指控，罪名是 2024 年谋杀联合健康保险首席执行官布莱恩·汤普森。",
@@ -49,35 +42,35 @@
     "url": "https://www.cnn.com",
     "summary": "针对有关泰勒·斯威夫特怀孕的猜测，文章认为这是她的私事，外界不必追问。",
     "pub": "Sat, 05 Dec 2026 17:30:15 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "特朗普这项建设工程或成下一个“倒影池”式败笔",
     "url": "https://www.cnn.com",
     "summary": "文章认为，特朗普主导的这项建设工程存在重蹈“倒影池”覆辙的风险。",
     "pub": "Sat, 05 Dec 2026 17:00:15 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "黄仁勋对自己的安全许可一无所知为何是个危险信号",
     "url": "https://www.cnn.com",
     "summary": "文章认为，黄仁勋不清楚自身安全许可状况，暴露出值得警惕的问题。",
     "pub": "Sat, 05 Dec 2026 17:00:16 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "马斯克之父埃罗尔疑似轻微中风，在罗马住院",
     "url": "https://www.cnn.com",
     "summary": "埃隆·马斯克的父亲埃罗尔在罗马因疑似轻微中风住院。",
     "pub": "Sat, 05 Dec 2026 15:38:08 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "军情六处处长：俄军在乌克兰战争中阵亡逾 60 万",
     "url": "https://www.cnn.com",
     "summary": "军情六处处长在罕见公开讲话中称，自俄乌战争爆发以来，已有超过 60 万俄军士兵阵亡。",
     "pub": "Sat, 05 Dec 2026 13:06:38 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -85,13 +78,6 @@
   "outlet": "Reuters",
   "outlet_zh": "路透社",
   "items": [
-   {
-    "headline": "OpenAI 与 Anthropic 加快防范密码学攻击",
-    "url": "https://www.reuters.com",
-    "summary": "两家公司正在加快采取措施，防止密码学攻击。",
-    "pub": "Sat, 05 Dec 2026 19:58:12 GMT",
-    "image": ""
-   },
    {
     "headline": "中国称在南海对菲律宾船只使用水炮",
     "url": "https://www.reuters.com",
@@ -274,35 +260,35 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
     "summary": "半岛电视台记者解释，谷歌的地图系统如何助长了以色列占领的常态化。",
     "pub": "Sat, 05 Dec 2026 22:38:26 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796510270.jpg?resize=1920%2C1080&quality=80"
    },
    {
     "headline": "F-16 在霍尔木兹附近坠毁，美伊战争以来美军损失了多少飞机",
     "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
     "summary": "自今年 2 月美以对伊朗开战以来，已有至少 82 架美军飞机损失或受损，其中大多是无人机。",
     "pub": "Sat, 05 Dec 2026 22:16:18 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b147dbae6-1796505018.jpg?resize=1920%2C1440"
    },
    {
     "headline": "亲巴勒斯坦游行者在罗马集会，担忧新的反犹主义法",
     "url": "https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss",
     "summary": "1000 多名示威者在罗马游行，挥舞巴勒斯坦旗帜，反对意大利新的反犹主义法。",
     "pub": "Sat, 05 Dec 2026 21:44:31 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2011/11/201111610561515734_20.jpeg?resize=1200%2C675"
    },
    {
     "headline": "迈亚丁电视台记者直播时被橡皮子弹击中",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
     "summary": "迈亚丁电视台记者阿巴斯·萨巴格在报道黎巴嫩真主党支持者抗议时，直播中被橡皮子弹击中。",
     "pub": "Sat, 05 Dec 2026 21:37:14 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-8.50.49-pm-1796506655.png?resize=1200%2C675"
    },
    {
     "headline": "面对美以战争，伊朗的国家认同",
     "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
     "summary": "马克·拉蒙特·希尔与哈米德·达巴希教授探讨美以战争期间伊朗的国家团结问题。",
     "pub": "Sat, 05 Dec 2026 21:11:39 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796505091.jpg?resize=1920%2C1080&quality=80"
    }
   ]
  }

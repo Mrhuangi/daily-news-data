@@ -49,35 +49,35 @@
     "url": "https://www.cnn.com",
     "summary": "库什纳表示，普京没有使用核武器，展现了“克制”。",
     "pub": "Thu, 26 Nov 2026 11:36:53 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "欧洲央行将迎来首位西班牙籍行长",
     "url": "https://www.cnn.com",
     "summary": "欧洲央行即将任命其首位西班牙籍领导人。",
     "pub": "Thu, 26 Nov 2026 16:44:35 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "尼罗河淤泥下的古埃及建筑从太空被探测到",
     "url": "https://www.cnn.com",
     "summary": "一座隐藏在尼罗河淤泥下的古埃及建筑通过卫星探测被发现。",
     "pub": "Thu, 26 Nov 2026 15:00:15 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "智库警告：疑似俄罗斯指使的欧洲破坏活动或酿大规模伤亡",
     "url": "https://www.cnn.com",
     "summary": "一家智库警告，疑似由俄罗斯指使的欧洲破坏活动可能引发大规模伤亡事件。",
     "pub": "Thu, 26 Nov 2026 14:00:23 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "胡塞武装称袭击沙特最大炼油厂，太空可见滚滚黑烟",
     "url": "https://www.cnn.com",
     "summary": "胡塞武装声称袭击了沙特最大的炼油厂，卫星图像显示现场升起大片黑烟。",
     "pub": "Thu, 26 Nov 2026 12:24:13 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -126,13 +126,6 @@
   "outlet": "AP",
   "outlet_zh": "美联社",
   "items": [
-   {
-    "headline": "杜兰杜兰吉他手安迪·泰勒去世，享年65岁",
-    "url": "https://apnews.com",
-    "summary": "新浪潮传奇乐队杜兰杜兰的吉他手安迪·泰勒去世，享年65岁。",
-    "pub": "Thu, 26 Nov 2026 09:47:00 GMT",
-    "image": ""
-   },
    {
     "headline": "钢人队裁掉罗杰斯，此前他在电视上抨击主帅麦卡锡",
     "url": "https://apnews.com",
@@ -295,35 +288,35 @@
     "url": "https://www.aljazeera.com/news/2026/11/26/israeli-settlers-damage-palestinian-familys-homes-in-west-bank-attack?traffic_source=rss",
     "summary": "图巴斯一家数月前被迫迁出，尽管有以色列法院命令，定居者仍拒绝其返回。",
     "pub": "Thu, 26 Nov 2026 23:07:36 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b08ac77-1795730551.jpg?resize=1920%2C1440"
    },
    {
     "headline": "加拿大魁北克宗教标志禁令面临最高法院检验",
     "url": "https://www.aljazeera.com/features/2026/11/26/in-canada-quebecs-religious-symbols-ban-faces-a-supreme-court-test?traffic_source=rss",
     "summary": "加拿大最高法院审理魁北克21号法案，该法影响穆斯林女性就业及归属感。",
     "pub": "Thu, 26 Nov 2026 22:51:55 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2021-04-20T214248Z_831728707_RC2XZM9OZX5I_RTRMADP_3_CANADA-QUEBEC-RELIGION-1795727454.jpg?resize=1920%2C1440"
    },
    {
     "headline": "报告：中情局用水刑折磨的人数多于其承认的数量",
     "url": "https://www.aljazeera.com/news/2026/11/26/report-cia-tortured-more-people-with-waterboarding-than-us-agency-admitted?traffic_source=rss",
     "summary": "《纽约时报》的一篇报道证实，长期以来人们相信水刑的使用范围比官方承认的更广。",
     "pub": "Thu, 26 Nov 2026 22:06:54 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0897add7d31-1795725229.jpg?resize=1920%2C1440"
    },
    {
     "headline": "孟加拉国服装工人因工资过低与警方冲突",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/bangladesh-garment-workers-clash-with-police-over-low-wages?traffic_source=rss",
     "summary": "孟加拉国服装工人因36%的最低工资涨幅未达要求，与警方发生冲突。",
     "pub": "Thu, 26 Nov 2026 21:04:39 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795726792.jpg?resize=1635%2C1080&quality=80"
    },
    {
     "headline": "面临谋杀指控的印度政客为女儿办40万人婚礼",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/26/aje-onl-nf_indian-politician-facing-murder-charges-wedding-261126?traffic_source=rss",
     "summary": "面临谋杀指控的印度政客阿南特·辛格为女儿举办奢华婚礼，估计有40万人参加。",
     "pub": "Thu, 26 Nov 2026 20:32:43 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795725156.jpg?resize=1920%2C1080&quality=80"
    }
   ]
  }

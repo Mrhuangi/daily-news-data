@@ -49,35 +49,35 @@
     "url": "https://www.cnn.com",
     "summary": "保守派赢得西班牙大选，但要组建政府仍需极右翼政党的支持。",
     "pub": "Sun, 29 Nov 2026 19:06:28 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "洛杉矶本周面临罕见的致命洪水威胁",
     "url": "https://www.cnn.com",
     "summary": "洛杉矶本周面临罕见的、可能危及生命的洪水威胁。",
     "pub": "Sun, 29 Nov 2026 18:36:19 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "众议院情报委员会候任主席：英伟达丑闻调查应聚焦 Alice Huang",
     "url": "https://www.cnn.com",
     "summary": "候任主席表示，针对英伟达丑闻的调查应把焦点放在 Alice Huang 身上。",
     "pub": "Sun, 29 Nov 2026 16:52:20 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "黑色星期五消费增长近 6%，科技产品成焦点",
     "url": "https://www.cnn.com",
     "summary": "黑色星期五消费支出增长近 6%，科技产品是消费的重点。",
     "pub": "Sun, 29 Nov 2026 17:39:47 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "感恩节旅客在一年中最繁忙的出行日之一乘飞机和驾车返程",
     "url": "https://www.cnn.com",
     "summary": "感恩节旅客在一年中最繁忙的出行日之一乘飞机和驾车返程。",
     "pub": "Sun, 29 Nov 2026 17:15:04 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -281,28 +281,21 @@
     "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
     "summary": "萨尔瓦多总统警告帮派放下武器、交出失踪的技术人员，否则“接下来的事不会好看”。",
     "pub": "Sun, 29 Nov 2026 22:18:21 +0000",
-    "image": ""
-   },
-   {
-    "headline": "SpaceX 否认伊朗曾用星链攻击美军，称报道“明显失实”",
-    "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-    "summary": "SpaceX 要求《华盛顿邮报》撤回报道，称其刊登的故事不实。",
-    "pub": "Sun, 29 Nov 2026 21:14:23 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440"
    },
    {
     "headline": "新科冠军安东内利能否超越 F1 传奇汉密尔顿？",
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
     "summary": "F1 最年轻的世界冠军安东内利赢得了周日的卡塔尔大奖赛。",
     "pub": "Sun, 29 Nov 2026 20:55:32 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795985711.jpg?resize=1200%2C675"
    },
    {
     "headline": "枪手在巴基斯坦西南部杀害 11 名煤矿工人",
     "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
     "summary": "俾路支省的袭击发生之际，针对资源丰富地区工人的暴力事件激增。",
     "pub": "Sun, 29 Nov 2026 20:17:47 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440"
    }
   ]
  }

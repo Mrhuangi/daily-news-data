@@ -1,1 +1,50 @@
-[{"headline":"参议员呼吁停止为特朗普的伊朗战争拨款","heat":"时代周刊 · 12 月 4 日","image":"https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production","source":"时代周刊 TIME","summary":"参议员达克沃斯撰文，呼吁国会停止为这场「不正当、违宪、适得其反且极不受欢迎」的冲突继续提供资金。","url":"https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/"},{"headline":"AI 加密威胁逼近：美机构敦促加速转向后量子密码","heat":"时代周刊 · 12 月 4 日","image":"https://static.time.com/v3/assets/bltea6093859af6183b/blt699fcf4c1b42ec5c/6b11a18a8bad4fccee0f2387/GettyImages-525591674.jpg?branch=production","source":"时代周刊 TIME","summary":"美国网络安全机构与科技巨头敦促各组织加速转向后量子加密，以应对 AI 带来的新型解密威胁。","url":"https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/"},{"headline":"黄仁勋国会听证要点：议员不信其对芯片流向中国「不知情」","heat":"时代周刊 · 12 月 4 日","image":"","source":"时代周刊 TIME","summary":"黄仁勋在国会听证中就英伟达芯片流入中国接受质询，议员们似乎并不相信他对此毫不知情的说法。","url":"https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/"},{"headline":"美伊冲突似在升级，与美方「局势平静」说法相左","heat":"时代周刊 · 12 月 3 日","image":"https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production","source":"时代周刊 TIME","summary":"霍尔木兹海峡附近的交火可能给美军造成的损失比公开披露的更大，伊朗则称正准备突破美国的封锁。","url":"https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"},{"headline":"特朗普否认正物色人选替换防长赫格塞斯","heat":"时代周刊 · 12 月 4 日","image":"https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production","source":"时代周刊 TIME","summary":"特朗普公开称赞赫格塞斯，否认有关他已向身边人打听防长接替人选的报道。","url":"https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"},{"headline":"国会通过爱泼斯坦文件法案，更多档案或将公开","heat":"时代周刊 · 12 月 3 日","image":"https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-2307349227.jpg?branch=production","source":"时代周刊 TIME","summary":"国会通过一项法案，可能为进一步公开已故性犯罪者爱泼斯坦的相关文件铺路。","url":"https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"}]
+[
+ {
+  "headline": "参议员呼吁停止为特朗普的伊朗战争拨款",
+  "heat": "时代周刊 · 12 月 4 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production",
+  "source": "时代周刊 TIME",
+  "summary": "参议员达克沃斯撰文，呼吁国会停止为这场「不正当、违宪、适得其反且极不受欢迎」的冲突继续提供资金。",
+  "url": "https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/"
+ },
+ {
+  "headline": "AI 加密威胁逼近：美机构敦促加速转向后量子密码",
+  "heat": "时代周刊 · 12 月 4 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt699fcf4c1b42ec5c/6b11a18a8bad4fccee0f2387/GettyImages-525591674.jpg?branch=production",
+  "source": "时代周刊 TIME",
+  "summary": "美国网络安全机构与科技巨头敦促各组织加速转向后量子加密，以应对 AI 带来的新型解密威胁。",
+  "url": "https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/"
+ },
+ {
+  "headline": "黄仁勋国会听证要点：议员不信其对芯片流向中国「不知情」",
+  "heat": "时代周刊 · 12 月 4 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt12269fb6eb606663/6b118af90378a6357227994b/GettyImages-2308082820.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+  "source": "时代周刊 TIME",
+  "summary": "黄仁勋在国会听证中就英伟达芯片流入中国接受质询，议员们似乎并不相信他对此毫不知情的说法。",
+  "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/"
+ },
+ {
+  "headline": "美伊冲突似在升级，与美方「局势平静」说法相左",
+  "heat": "时代周刊 · 12 月 3 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production",
+  "source": "时代周刊 TIME",
+  "summary": "霍尔木兹海峡附近的交火可能给美军造成的损失比公开披露的更大，伊朗则称正准备突破美国的封锁。",
+  "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+ },
+ {
+  "headline": "特朗普否认正物色人选替换防长赫格塞斯",
+  "heat": "时代周刊 · 12 月 4 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production",
+  "source": "时代周刊 TIME",
+  "summary": "特朗普公开称赞赫格塞斯，否认有关他已向身边人打听防长接替人选的报道。",
+  "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
+ },
+ {
+  "headline": "国会通过爱泼斯坦文件法案，更多档案或将公开",
+  "heat": "时代周刊 · 12 月 3 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-2307349227.jpg?branch=production",
+  "source": "时代周刊 TIME",
+  "summary": "国会通过一项法案，可能为进一步公开已故性犯罪者爱泼斯坦的相关文件铺路。",
+  "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/"
+ }
+]

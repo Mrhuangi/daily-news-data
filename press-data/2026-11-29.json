@@ -25,13 +25,6 @@
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
    },
    {
-    "headline": "OpenAI 反诉苹果，称其窃取商业机密",
-    "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-    "summary": "ChatGPT 的开发商指控苹果通过一名前员工窃取商业机密。",
-    "pub": "Sat, 28 Nov 2026 11:35:34 GMT",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
-   },
-   {
     "headline": "阿富汗爆炸致 10 名学生死亡、逾百人受伤",
     "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
     "summary": "阿富汗内政部发言人称，爆炸由附近一处炸药库的疏忽引发。",
@@ -49,35 +42,35 @@
     "url": "https://www.cnn.com",
     "summary": "CNN 记者萨拉·西德纳描述了洛杉矶机场在地震发生时的情景。",
     "pub": "Sat, 28 Nov 2026 20:29:47 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "特朗普借洪水为高尔夫球场翻修计划造势",
     "url": "https://www.cnn.com",
     "summary": "特朗普以洪水为例，为其高尔夫球场翻修计划进行辩护。",
     "pub": "Sat, 28 Nov 2026 18:48:24 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "内塔尼亚胡走投无路，向主要对手艾森科特提出权力分享",
     "url": "https://www.cnn.com",
     "summary": "在失去权力的风险下，内塔尼亚胡向主要对手提出权力分享方案。",
     "pub": "Sat, 28 Nov 2026 17:55:23 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "湖人球星东契奇遭球迷推搡，安保介入",
     "url": "https://www.cnn.com",
     "summary": "东契奇在被球迷扔腕带后遭推搡，安保人员随即介入。",
     "pub": "Sat, 28 Nov 2026 16:51:59 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    },
    {
     "headline": "万斯在 2028 年大选前面临新的尴尬现实",
     "url": "https://www.cnn.com",
     "summary": "万斯在 2028 年大选临近之际，面临新的不利现实。",
     "pub": "Sat, 28 Nov 2026 17:00:15 GMT",
-    "image": ""
+    "image": "https://media.cnn.com/api/v1/images/cnn/cnn-placeholder-image.jpeg"
    }
   ]
  },
@@ -281,21 +274,21 @@
     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
     "summary": "一则讽刺短剧以《侠盗猎车手：约旦河西岸版》调侃国家安全部长本-格维尔。",
     "pub": "Sat, 28 Nov 2026 22:01:23 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80"
    },
    {
     "headline": "西班牙会 50 年来首次选出右翼政府吗？",
     "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
     "summary": "在一场欧洲左翼政治最后堡垒之一举行的提前选举中，西班牙选民将做出选择。",
     "pub": "Sat, 28 Nov 2026 20:47:34 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795896388.jpg?resize=1920%2C1080&quality=80"
    },
    {
     "headline": "巴拉圭乌埃诺银行倒闭余波：前部长被捕",
     "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
     "summary": "一名前经济部长因涉嫌与倒闭的乌埃诺银行有关的金融犯罪被拘留。",
     "pub": "Sat, 28 Nov 2026 19:17:10 +0000",
-    "image": ""
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1f8f13bac-1795891087.jpg?resize=1920%2C1440"
    }
   ]
  }

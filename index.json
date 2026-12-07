@@ -1,0 +1,153 @@
+{
+ "generated_at": "2026-12-07T13:20:11+08:00",
+ "site": "https://readaily.pages.dev/",
+ "days": [
+  {
+   "date": "2026-11-23",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "total": 16
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "total": 22
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 40,
+    "total": 62
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 4,
+    "press": 36,
+    "total": 56
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 39,
+    "total": 61
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 40,
+    "total": 62
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 5,
+    "press": 35,
+    "total": 56
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 36,
+    "total": 58
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 5,
+    "press": 36,
+    "total": 57
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 35,
+    "total": 57
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 40,
+    "total": 62
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 39,
+    "total": 61
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 40,
+    "total": 62
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 35,
+    "total": 57
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "counts": {
+    "ai": 8,
+    "tech": 8,
+    "time": 6,
+    "press": 30,
+    "total": 52
+   }
+  }
+ ]
+}
