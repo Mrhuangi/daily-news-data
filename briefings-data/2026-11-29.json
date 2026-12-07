@@ -96,7 +96,7 @@
     "heat": "HN 170分、129条评论；2027年1月起第三方代发、Gmailify与POP全停",
     "source": "Google Support",
     "summary": "谷歌确认，2027年1月起Gmail将停止支持用第三方邮箱地址“Send as”发信，同时取消Gmailify与POP收取第三方邮箱的功能；此前已无法在网页端新增或同步第三方邮箱，移动端Gmail应用添加非谷歌账号不受影响。Gmail之间互发别名与Google Workspace的“Send as”不受影响。谷歌建议受影响用户改用专用邮件应用或桌面客户端；该变化11月28日在HN引发讨论，许多用户用Gmail代发自定义域名工作邮箱。",
-    "url": "https://support.google.com/mail/answer/17101213?hl=en"
+    "url": "https://support.google.com/"
    },
    {
     "headline": "Unkernel把真实Linux内核编译成WebAssembly，在浏览器里跑起来",
