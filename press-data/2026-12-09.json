@@ -1,0 +1,234 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "微软警告：AI 安全已不容等待",
+    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+    "summary": "微软总裁布拉德·史密斯警告，世界不应等到真正灾难性的事件发生才着手应对 AI 安全。各国需要在风险失控之前采取行动。",
+    "pub": "Tue, 08 Dec 2026 17:47:05 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg"
+   },
+   {
+    "headline": "极右翼首次执掌德国一州，二战以来头一遭",
+    "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+    "summary": "德国选择党成员乌尔里希·齐格蒙德出任萨克森-安哈尔特州州长，极右翼政党二战后首次执掌德国一州。德国总理警告，这是一个深刻的转折点。",
+    "pub": "Tue, 08 Dec 2026 16:56:50 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
+   },
+   {
+    "headline": "涉案高管被控向中国转运数十亿美元英伟达芯片",
+    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+    "summary": "与新加坡公司 Megaspeed 有关的一名高管被控将价值数十亿美元的英伟达芯片转运至中国。Megaspeed 正处于围绕英伟达的风波中心。",
+    "pub": "Tue, 08 Dec 2026 18:58:15 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png"
+   },
+   {
+    "headline": "《蝙蝠侠》《夜魔侠》漫画大师弗兰克·米勒去世，享年 69 岁",
+    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
+    "summary": "以《罪恶之城》《300勇士》等作品闻名的漫画大师弗兰克·米勒去世，享年 69 岁。家属表示，他死于与心血管有关的疾病。",
+    "pub": "Tue, 08 Dec 2026 19:15:56 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "特朗普的强硬派通讯主任计划离职",
+    "url": "https://www.cnn.com/2026/12/08/politics/steven-cheung-white-house-departure",
+    "summary": "白宫通讯主任斯蒂芬·张计划离职，他以在社交媒体上激烈回击对特朗普的负面报道而闻名。张表示，他将在新年伊始离开白宫，转投私营部门。",
+    "pub": "Tue, 08 Dec 2026 19:30:35 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2293211664.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "政府停摆临近，共和党两院领袖路线相左",
+    "url": "https://www.cnn.com/2026/12/08/politics/government-shutdown-talks-congress",
+    "summary": "联邦拨款将于周五午夜到期，众议院议长约翰逊推动短期拨款法案，参议院共和党领袖则希望通过一揽子法案。两院路线相左，政府停摆风险随之上升。",
+    "pub": "Tue, 08 Dec 2026 18:32:27 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/johnsonthune.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "英伟达拖累股市，美联储或再添压力",
+    "url": "https://www.cnn.com/2026/12/08/investing/stocks-fed-pressure",
+    "summary": "英伟达股价承压令美股走势不稳，标普 500 指数与纳斯达克指数本月均已下跌。美联储本周将公布利率决定，交易员预计将再加息 25 个基点。",
+    "pub": "Tue, 08 Dec 2026 19:05:00 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2302419462.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "特朗普最新选举口误，算不上最严重的失言",
+    "url": "https://www.cnn.com/2026/12/08/politics/trump-2026-election-verbal-gaffe",
+    "summary": "特朗普在里根国防论坛演讲中称大选在 11 月 3 日举行，而 2024 年大选实际在 11 月 5 日。分析认为，他混淆的是 2024 年大选的日期，程度没有批评者所说的那么严重。",
+    "pub": "Tue, 08 Dec 2026 17:26:39 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2307669441-20261208145740760.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "美法院裁定特朗普政府非法终止委内瑞拉人驱逐保护",
+    "url": "https://www.reuters.com/legal/government/trump-administration-unlawfully-ended-venezuelans-deportation-protections-us-2026-12-08/",
+    "summary": "美国上诉法院裁定，特朗普政府终止 60 万委内瑞拉人临时保护身份的做法违法。国土安全部前部长诺姆无权撤销此前已延期的保护决定，政府可能向最高法院上诉。",
+    "pub": "Tue, 08 Dec 2026 20:49:57 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美士兵马杜罗押注案开审，辩方称依据的是公开信息",
+    "url": "https://www.reuters.com/legal/government/us-soldier-bet-maduros-ouster-while-ship-bound-venezuela-prosecutor-says-2026-12-08/",
+    "summary": "一名美军特种部队士兵因涉嫌利用内幕信息押注马杜罗下台受审，检方称其在预测市场赢利超过 40 万美元。辩方律师表示，他的押注依据的是公开信息。",
+    "pub": "Tue, 08 Dec 2026 22:41:30 GMT",
+    "image": ""
+   },
+   {
+    "headline": "阿富汗称空袭巴基斯坦俾路支省目标，以报复空袭",
+    "url": "https://www.reuters.com/world/asia-pacific/afghanistan-says-it-struck-targets-pakistans-balochistan-retaliation-airstrikes-2026-12-08/",
+    "summary": "阿富汗国防部称，其部队空袭了巴基斯坦俾路支省的目标，以报复巴方周一晚间的空袭。阿方称行动造成 24 名巴基斯坦情报与军事人员伤亡，路透社无法独立核实。",
+    "pub": "Tue, 08 Dec 2026 21:43:23 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国允许私人资产进入 401(k) 退休计划",
+    "url": "https://www.reuters.com/legal/government/us-allows-private-assets-be-included-401k-retirement-plans-2026-12-08/",
+    "summary": "特朗普政府敲定新规，允许私募股权与加密货币等另类资产进入 401(k) 退休计划。劳工部的新规为计划受托人提供了法律安全港，长期以来的障碍就此放宽。",
+    "pub": "Tue, 08 Dec 2026 22:11:41 GMT",
+    "image": ""
+   },
+   {
+    "headline": "Lululemon 将停售鞋类，新 CEO 着手重整产品线",
+    "url": "https://www.reuters.com/business/retail-consumer/lululemon-phase-out-footwear-new-ceos-first-major-move-bloomberg-news-reports-2026-12-08/",
+    "summary": "据彭博社报道，Lululemon 将退出鞋类业务并裁撤相关员工，这是新任 CEO 海蒂·奥尼尔上任以来的首个重大调整。公司希望通过重整产品线提振美国市场销售。",
+    "pub": "Tue, 08 Dec 2026 19:51:25 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "肯尼亚高等法院裁定与美国的卫生协议无效",
+    "url": "https://www.nytimes.com/2026/12/08/world/africa/kenya-court-health-deal-us.html",
+    "summary": "肯尼亚高等法院裁定，肯尼亚与美国签署的卫生协议无效。法院同时裁定，肯尼亚与美国共享公民健康数据的协议违宪。",
+    "pub": "Tue, 08 Dec 2026 22:09:15 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-kenya-health-1-qcth/08int-kenya-health-1-qcth-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "波兰总理访华：俄罗斯对全欧洲构成威胁",
+    "url": "https://www.nytimes.com/2026/12/08/world/europe/tusk-poland-china-russia-ukraine.html",
+    "summary": "波兰总理图斯克在访华期间表示，俄罗斯对全欧洲构成威胁。他此行希望改变中方在乌克兰战争与贸易问题上的立场。",
+    "pub": "Tue, 08 Dec 2026 17:23:03 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08china-poland-01-wqbm/08china-poland-01-wqbm-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "以色列前防长艾森科特据称与极端正统派政党达成组阁协议",
+    "url": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "summary": "以色列前国防部长加迪·艾森科特据称已与关键极端正统派政党达成组阁协议。组建新政府的投票可能于周四举行，他把取代内塔尼亚胡列为优先事项。",
+    "pub": "Tue, 08 Dec 2026 19:04:59 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "NewJeans 内讧后将以双人组合回归",
+    "url": "https://www.nytimes.com/2026/12/08/world/asia/kpop-newjeans-comeback-duo-ador.html",
+    "summary": "韩国女团 NewJeans 在与经纪公司纠纷后将以双人组合回归。五名原始成员曾试图解约，但法院裁定她们须返回公司旗下。",
+    "pub": "Tue, 08 Dec 2026 20:23:37 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-skorea-newjeans-01-gztp/08int-skorea-newjeans-01-gztp-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "在印尼，批评政府正变得越来越危险",
+    "url": "https://www.nytimes.com/2026/12/08/world/asia/indonesia-dissent-protests.html",
+    "summary": "在这个世界第三大民主国家，批评普拉博沃·苏比安托政府的后果正变得越来越严重。异见人士面临的压力持续上升。",
+    "pub": "Tue, 08 Dec 2026 10:02:32 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-indonesia-freedom-tpzb/08int-indonesia-freedom-tpzb-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "埃塞俄比亚运动员去世，丈夫被列为嫌疑人",
+    "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+    "summary": "20 岁的埃塞俄比亚运动员费尔希沃特·格塞塞被发现死于亚的斯亚贝巴家中，她的丈夫已被列为嫌疑人。这是东非女性长跑运动员接连遇害案中的最新一起。",
+    "pub": "Tue, 08 Dec 2026 12:40:52 GMT",
+    "image": "https://i.guim.co.uk/img/media/c2d860f4490114127113c02d02b699530fe52ab8/0_163_3377_2699/master/3377.jpg?width=140&quality=85&auto=format&fit=max&s=e2d41b18e002ff7c8253217c5b897528"
+   },
+   {
+    "headline": "「我的目标是去沙特」：被困也门的东非人",
+    "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+    "summary": "战火重燃危及也门的脆弱难民，并改变了移民与偷渡路线。丹尼尔与三名亲属于 8 月中旬离开埃塞俄比亚，辗转前往索马里，试图乘船偷渡。",
+    "pub": "Tue, 08 Dec 2026 05:00:51 GMT",
+    "image": "https://i.guim.co.uk/img/media/4b82f76d83b8591dcfe3a03dc3e821758f37d868/300_0_3556_2845/master/3556.jpg?width=140&quality=85&auto=format&fit=max&s=ee30f13ee47863f0dcf5c5cac5cdff3a"
+   },
+   {
+    "headline": "肯尼亚野生动物保护区负责人被捕，引发保育争议",
+    "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "summary": "肯尼亚知名野生动物保护区奥佩杰塔负责人贾斯汀·希斯被捕，正值该保护区今年 17 头黑犀牛死亡引发审计。保护区已证实其首席执行官被捕的消息。",
+    "pub": "Fri, 04 Dec 2026 07:00:39 GMT",
+    "image": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
+   },
+   {
+    "headline": "卡尼补选中扩大优势，自由党却丢掉蒙特利尔一席",
+    "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections",
+    "summary": "加拿大总理卡尼领导的自由党在系列补选中赢得两个联邦选区，议会多数优势进一步扩大。自由党同时意外丢掉了蒙特利尔的一个选区。",
+    "pub": "Tue, 08 Dec 2026 16:52:36 GMT",
+    "image": "https://i.guim.co.uk/img/media/d071f1d83a867ff032473b6ae6c7813af4574a27/800_0_6115_4891/master/6115.jpg?width=140&quality=85&auto=format&fit=max&s=d5640a94636886a07481cb9741ec8764"
+   },
+   {
+    "headline": "曾向古巴空投传单的飞行员据报在佛州坠机后失踪",
+    "url": "https://www.theguardian.com/us-news/2026/dec/07/pilot-leaflets-cuba-missing-florida",
+    "summary": "加拿大飞行员史蒂文·米尔雷近日驾驶小飞机向古巴首都空投传单，据报在佛罗里达大沼泽地坠机后失踪。事发后他的社交媒体账号仍有活动迹象。",
+    "pub": "Mon, 07 Dec 2026 17:22:04 GMT",
+    "image": "https://i.guim.co.uk/img/media/60c431471fa429ecd6716ff9312bc7f9076459a7/31_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=7b923c5a56170f3391e1920ad62e26e5"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "拉菲尼亚绝杀，巴萨欧冠 2-1 力克曼城",
+    "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+    "summary": "巴塞罗那在欧冠联赛阶段 2-1 击败曼城。拉菲尼亚打入制胜一球，帮助巴萨拿下这场胜利。",
+    "pub": "Tue, 08 Dec 2026 22:58:28 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T215427Z_1776072701_UP1EMC81O6MO0_RTRMADP_3_SOCCER-CHAMPIONS-BAR-MCI-1796767213.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "亲巴勒斯坦活动人士砸毁向以色列供武工厂窗户",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
+    "summary": "一名「反种族灭绝人民」组织活动人士用绳索吊着锤子，砸碎了伦敦一家工厂的窗户。该活动人士的目标是一家向以色列供应武器的工厂。",
+    "pub": "Tue, 08 Dec 2026 22:23:32 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796768593.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "法国为何在欧洲能源危机中豪赌核电",
+    "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
+    "summary": "法国正投入数十亿欧元发展核电，以减少对化石燃料的依赖。马克龙希望降低对化石燃料的依赖，但首座新反应堆投运仍需十余年。",
+    "pub": "Tue, 08 Dec 2026 21:09:23 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18532a1a93-1796756266.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "法国政府面临预算条款不信任投票",
+    "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+    "summary": "法国政府面临针对预算条款的不信任投票，这是总理勒科尔尼为在年底前强行通过预算而采取的一系列举措中的第一步。勒科尔尼预计还将采取类似举措，以在年底前强行通过各项预算。",
+    "pub": "Tue, 08 Dec 2026 21:03:36 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1859d118fa-1796757969.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "卡尼对出席莫迪多伦多集会保持沉默，锡克裔加拿大人表担忧",
+    "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+    "summary": "加拿大锡克社区谴责莫迪到访，称卡尼的外交姿态背叛了基本权利。卡尼对是否出席莫迪在多伦多的集会保持沉默。",
+    "pub": "Tue, 08 Dec 2026 20:33:18 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]
