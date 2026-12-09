@@ -1,0 +1,241 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美联储加息，并暗示 2027 年可能进一步加息",
+    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "summary": "美联储上调美国利率，并暗示 2027 年可能进一步加息。此前特朗普称高利率“非常不公平”，并表示低利率有助于政府偿还债务。",
+    "pub": "Wed, 09 Dec 2026 21:02:37 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg"
+   },
+   {
+    "headline": "卢比奥称泽连斯基“忘恩负义”，因其质疑特朗普的支持",
+    "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+    "summary": "美国国务卿卢比奥称乌克兰总统泽连斯基“忘恩负义”。此前泽连斯基在采访中指责特朗普政府不想让乌克兰赢得对俄罗斯的战争。",
+    "pub": "Wed, 09 Dec 2026 19:25:51 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+   },
+   {
+    "headline": "以色列反对派领袖艾森科特与极端正统派达成协议，扩大执政联盟",
+    "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "summary": "以色列反对派领袖艾森科特与极端正统派政党达成协议，扩大执政联盟。他需要在定于周四举行的信任投票中获得简单多数，才能接替总理内塔尼亚胡。",
+    "pub": "Wed, 09 Dec 2026 21:41:34 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+   },
+   {
+    "headline": "德国总理默茨遭严厉批评，极右翼选择党掌控东部一州",
+    "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+    "summary": "德国极右翼选择党赢得投票，接管萨克森-安哈尔特州。反对者指责总理默茨领导失败，这场胜利在德国政坛引发震动。",
+    "pub": "Wed, 09 Dec 2026 15:45:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
+   },
+   {
+    "headline": "伊朗因流感暴发与天然气短缺实施公共停摆",
+    "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "summary": "伊朗因流感暴发与天然气短缺实施公共停摆。伊朗领导人警告民众，由于美国袭击了该国的天然气基础设施，这个冬天的情况会更糟。",
+    "pub": "Wed, 09 Dec 2026 12:49:43 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "共和党内讧：停摆策略起分歧",
+    "url": "https://www.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown",
+    "summary": "共和党人在如何避免政府停摆的问题上出现内讧，党内对策略分歧明显。众议院希望通过简单的延期拨款方案，而参议院共和党人则谋求达成一项更大规模的妥协。",
+    "pub": "Wed, 09 Dec 2026 20:52:10 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309053739.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "联邦调查局局长帕特尔被曝突访俄罗斯",
+    "url": "https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit",
+    "summary": "联邦调查局局长卡什·帕特尔周日突访俄罗斯，在莫斯科会见了俄执法官员。司法部长称，此行目的是讨论网络安全与反恐等议题的协调合作。",
+    "pub": "Wed, 09 Dec 2026 19:27:30 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2306689199.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "特种部队指挥官蒙面出庭，披露马杜罗抓捕行动细节",
+    "url": "https://www.cnn.com/2026/12/09/us/van-dyke-trial-maduro-mission",
+    "summary": "一名特种部队指挥官蒙面出庭，披露了抓捕马杜罗行动的细节。他是检方在范戴克案中的首名证人，后者被控利用行动内幕在预测市场获利超过 40 万美元。",
+    "pub": "Wed, 09 Dec 2026 19:23:16 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-07t143845z-1981367576-rc213paeki8v-rtrmadp-3-usa-venezuela-gambling.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "麦康奈尔住院后首次在参议院发言",
+    "url": "https://www.cnn.com/2026/12/09/politics/mitch-mcconnell-senate-remarks",
+    "summary": "前共和党领袖米奇·麦康奈尔住院后首次在参议院发言，坐在轮椅上发表了约三分钟的讲话。他感谢参议员巴拉索的致辞，并回顾了两人过去在支持乌克兰问题上的合作。",
+    "pub": "Wed, 09 Dec 2026 18:16:07 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2295637649.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "哥伦比亚总统称无人机袭击针对自己，一人死亡",
+    "url": "https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/",
+    "summary": "哥伦比亚总统德拉埃斯普列拉表示，纳里尼奥省的一起无人机袭击针对自己，造成一名女子死亡、另一人重伤。他说，无人机原本要袭击他的直升机，却在几个街区外坠落。",
+    "pub": "Wed, 09 Dec 2026 21:01:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国教育部取消律师协会认证法学院资格",
+    "url": "https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/",
+    "summary": "美国教育部取消了美国律师协会认证法学院的资格，认定该组织不当推动进步派政治议程。这一决定由《华尔街日报》率先报道，涉及全美法学院的认证体系。",
+    "pub": "Wed, 09 Dec 2026 22:53:57 GMT",
+    "image": ""
+   },
+   {
+    "headline": "博通一季度营收指引超预期，受 AI 需求推动",
+    "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+    "summary": "博通预计第一季度营收约 387 亿美元，高于华尔街预期的 372 亿美元。公司表示，来自谷歌等云厂商的定制芯片需求保持强劲，第四季度营收也超出预期。",
+    "pub": "Wed, 09 Dec 2026 21:57:42 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国众议院通过禁售中国汽车法案，参议院前途未卜",
+    "url": "https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/",
+    "summary": "美国众议院一致通过法案，将禁止中国汽车在美销售至至少 2042 年。这是数十年来最重要的汽车立法之一，但法案在参议院的前途仍不明朗。",
+    "pub": "Wed, 09 Dec 2026 22:52:18 GMT",
+    "image": ""
+   },
+   {
+    "headline": "英伟达称黑客组织公布的数据多来自第三方供应商",
+    "url": "https://www.reuters.com/legal/government/nvidia-says-most-data-posted-by-hacking-group-came-third-party-supplier-2026-12-09/",
+    "summary": "英伟达表示，网络勒索组织近期公布的大部分信息来自一家第三方供应商的网络。公司称，没有迹象表明黑客掌握了客户或员工数据，该组织自称窃取了约 32 万份文件。",
+    "pub": "Wed, 09 Dec 2026 22:18:37 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "哈马斯重整旗鼓，在加沙以强硬手段重申统治",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+    "summary": "哈马斯虽然在与以色列的战争中遭到重创，但正在重申对加沙的统治。居民与官员表示，哈马斯正以强硬手段筹集资金，巩固控制。",
+    "pub": "Wed, 09 Dec 2026 19:28:17 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg"
+   },
+   {
+    "headline": "特朗普坚称普京想要和平，欧洲并不买账",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "summary": "特朗普坚称普京想要和平，但欧洲领导人并不买账。欧洲各国急于结束俄乌战争，却不愿接受莫斯科的条件，正为战事延续做准备。",
+    "pub": "Wed, 09 Dec 2026 12:17:18 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "俄罗斯法院以毒品罪判处一名美国人十年半监禁",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+    "summary": "俄罗斯一家法院以毒品罪判处一名美国人十年半监禁。法院确认此人名叫亨利·约瑟夫·拉莫斯，今年三月在莫斯科一座机场被拘留。",
+    "pub": "Wed, 09 Dec 2026 17:46:33 +0000",
+    "image": ""
+   },
+   {
+    "headline": "巴基斯坦与阿富汗在矿业项目遇袭后互袭",
+    "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+    "summary": "武装分子袭击巴基斯坦最雄心勃勃的矿业项目后，两国互袭，紧张局势升级。这场袭击把两国之间的“公开战争”扩大到了新的地区。",
+    "pub": "Wed, 09 Dec 2026 21:14:56 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pakistan-mine-retaliation-fzcl/09pakistan-mine-retaliation-fzcl-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "黎巴嫩抗议者封路，真主党支持者与政府对峙加剧",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+    "summary": "黎巴嫩抗议者封锁道路，真主党支持者与政府的对峙进入第二周。对峙持续升级，引发外界对全国局势进一步动荡的担忧。",
+    "pub": "Wed, 09 Dec 2026 19:20:32 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "专家对哈佛管理人员为卢旺达支持的叛军做宣传感到震惊",
+    "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+    "summary": "哈佛大学一名管理人员多年来为卢旺达支持的 M23 叛军运动做宣传，引发专家担忧。该组织被指在刚果（金）犯下战争罪，哈佛表示此人已经离职。",
+    "pub": "Wed, 09 Dec 2026 11:00:38 GMT",
+    "image": "https://i.guim.co.uk/img/media/8d573bc79161d0e805faf329e30f9af74216b7b5/0_0_3000_2400/master/3000.png?width=140&quality=85&auto=format&fit=max&s=fe45a5a65612449fa036fc124963cf95"
+   },
+   {
+    "headline": "苏丹前总理呼吁世界防止苏丹沦为比索马里更糟的失败国家",
+    "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+    "summary": "苏丹前总理哈姆杜克呼吁世界防止苏丹沦为“比索马里更糟”的失败国家。他警告国家崩溃的风险，称恐怖主义带来的后果将远超以往。",
+    "pub": "Wed, 09 Dec 2026 11:00:37 GMT",
+    "image": "https://i.guim.co.uk/img/media/372ce4fea12c47d555c2b69b9a1ddc8ea340d8f7/68_0_3264_2613/master/3264.jpg?width=140&quality=85&auto=format&fit=max&s=8a220b308efd23484d25b2890e103d74"
+   },
+   {
+    "headline": "波兰“极端”团体被指在非洲对堕胎与 LGBTQ 权利组织搞“猎巫”",
+    "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+    "summary": "波兰保守法律组织 Ordo Iuris 在坦桑尼亚开设办事处，并发布一份“黑名单”调查，索取 32 个非洲国家权利组织的名称。该组织被指针对非洲的堕胎与 LGBTQ 权利团体搞“猎巫”。",
+    "pub": "Wed, 09 Dec 2026 06:00:03 GMT",
+    "image": "https://i.guim.co.uk/img/media/3e1d0ae0f692651df1bf71bc05db4fddfd4c5a24/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=0e0e17983a6dcce9b6990aa47b0d6ca7"
+   },
+   {
+    "headline": "埃塞俄比亚运动员之死，丈夫被列为嫌疑人",
+    "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
+    "summary": "20 岁的埃塞俄比亚运动员菲雷希沃特·格塞塞被发现死于亚的斯亚贝巴的家中，她的丈夫被列为嫌疑人。这是东非女运动员接连遇害事件中的最新一起。",
+    "pub": "Tue, 08 Dec 2026 12:40:52 GMT",
+    "image": "https://i.guim.co.uk/img/media/c2d860f4490114127113c02d02b699530fe52ab8/0_163_3377_2699/master/3377.jpg?width=140&quality=85&auto=format&fit=max&s=e2d41b18e002ff7c8253217c5b897528"
+   },
+   {
+    "headline": "加拿大推出新“北极星”外交政策，减少对美依赖",
+    "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+    "summary": "加拿大推出二十年来首次重大外交政策更新，提出新的“北极星”计划以减少对美国的依赖。这份计划强调与欧洲的基石关系，并突出中国与印度的重要性。",
+    "pub": "Wed, 09 Dec 2026 19:04:07 GMT",
+    "image": "https://i.guim.co.uk/img/media/00ec2c231c1ff9196462a7ad6c4f931209db2815/458_0_4583_3668/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=560518b8d871cc27e53ea56ea133e5fc"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "澳大利亚未成年人社交媒体禁令实施一年，效果如何？",
+    "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss",
+    "summary": "澳大利亚针对 16 岁以下人群的社交媒体禁令实施已满一年，全球多国正效仿这一全球首创的做法。禁令的实际效果如何，成为各方关注的焦点。",
+    "pub": "Wed, 09 Dec 2026 22:59:20 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c4f464b6-1796850932.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "法国驱逐亲巴勒斯坦瑞典学者",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss",
+    "summary": "瑞典学者、亲巴勒斯坦活动人士安德烈亚斯·马尔姆被法国驱逐出境。驱逐发生在一场原定举行的研讨会之前。",
+    "pub": "Wed, 09 Dec 2026 22:24:55 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796855080.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "姆巴佩打破梅西欧冠纪录，皇马击败阿森纳",
+    "url": "https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss",
+    "summary": "皇家马德里 4 比 2 击败阿森纳，晋级欧冠十六强，姆巴佩梅开二度。凭借这场比赛的进球，姆巴佩打破了梅西保持的欧冠纪录。",
+    "pub": "Wed, 09 Dec 2026 22:10:15 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T202756Z_1176943527_UP1EMC91KN5AV_RTRMADP_3_SOCCER-CHAMPIONS-ARS-RMA-1796851775.jpg?resize=1913%2C1080"
+   },
+   {
+    "headline": "法国最后两头圈养虎鲸困在废弃海洋公园",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss",
+    "summary": "法国最后两头圈养虎鲸维基与凯乔仍被困在一座废弃的海洋公园里。园内的水池日益老化，两头虎鲸的处境引发关注。",
+    "pub": "Wed, 09 Dec 2026 21:51:24 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796853051.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "特朗普网络主管人选被曝宣布 70 亿美元交易前买入甲骨文股票",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+    "summary": "特朗普提名的网络主管人选克尔斯滕·戴维斯被曝在宣布一笔近 70 亿美元的交易前数月买入了甲骨文股票。这一时间点受到外界关注。",
+    "pub": "Wed, 09 Dec 2026 21:00:51 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796849957.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]

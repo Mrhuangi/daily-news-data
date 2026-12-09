@@ -6,8 +6,467 @@
 <description>白读：每天 07:30，替你读完七家名媒和六张热榜，只留下值得知道的事。</description>
 <language>zh-cn</language>
 <ttl>60</ttl>
-<image><url>https://readaily.pages.dev/og/2026-12-09.png</url><title>白读</title><link>https://readaily.pages.dev/</link></image>
-<lastBuildDate>Tue, 08 Dec 2026 23:50:25 GMT</lastBuildDate>
+<image><url>https://readaily.pages.dev/og/2026-12-10.png</url><title>白读</title><link>https://readaily.pages.dev/</link></image>
+<lastBuildDate>Wed, 09 Dec 2026 23:48:06 GMT</lastBuildDate>
+<item>
+<title>阿莫迪承认批准从 LibGen 盗版下载约 500 万本书</title>
+<link>https://i10x.ai/news/anthropic-music-publishers-lawsuit-amodei-libgen-torrenting-admission</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-1</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-1</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>音乐出版商在 12 月 4 日提交的第三次修正诉状中称，Anthropic 首席执行官达里奥·阿莫迪与联合创始人本杰明·曼恩在 11 月 2 日的书面答复中承认，两人曾讨论并由阿莫迪批准以 BitTorrent 从盗版书库 LibGen 获取图书；诉状称曼恩 2021 年 6 月下载了约 500 万本。出版商就 714 部作品索赔，法定赔偿上限逾 1.07 亿美元，Anthropic 此前已就类似行为与图书作者达成 15 亿美元和解。值得注意：这一次被追责的不只是公司行为，而是首席执行官本人的签字，训练数据的版权旧账正在从公司层面烧到个人层面。</description>
+</item>
+<item>
+<title>Theta：第一个把神经网络权重当作训练数据的基座模型</title>
+<link>https://weightspacelabs.ai/theta/</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-2</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-2</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>Weight Space Labs 发布 Theta，一个 3B 参数的 Transformer 模型，训练数据不是文本或图像，而是 5 万个开源神经网络的权重，从 Hugging Face 上 320 多万个模型中筛选而来。它把模型权重压缩进一个可微的隐空间，再解码回能用的网络：重建的 ResNet-50 在 ImageNet 上保留 60.4% 的 top-1 准确率，十步微调后升至 67.4%，原模型为 76.3%。值得注意：语言模型的缩放配方第一次被完整搬到权重本身，模型开始学习模型，至于这条路能走多远，要看重建精度能不能继续爬。</description>
+</item>
+<item>
+<title>Kimi K3.1 Pro 追平 Claude Mythos 5，英国 AISI 网络靶场实测</title>
+<link>https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-3</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-3</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>英国 AI 安全研究所 12 月 8 日公布新一轮网络靶场结果：月之暗面开源权重模型 Kimi K3.1 Pro 在三档模拟企业网络攻防测试中，与 Anthropic 2026 年 6 月的闭源前沿模型 Claude Mythos 5 表现相当，在最简单的靶场 10 次尝试完成 3 次，略胜 Mythos 5 的 2 次；最难的一档两者 12 次尝试均未完成。值得注意：开闭源的能力差距按 AISI 的口径仍在四到七个月，但六月的前沿能力如今已是人人可下载的权重，便宜到一次成功入侵平均只花约 42 美元 API 费用。</description>
+</item>
+<item>
+<title>Anthropic 禁止用 Claude 研究破解常用密码学</title>
+<link>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-4</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-4</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>Anthropic 12 月 8 日更新 Claude 使用政策，新增「不得开发密码攻击」条款，禁止用 Claude 开发破解常用密码学的新方法，或求解其安全性所依赖的数学难题，涵盖现有算法、后量子替代方案与安全协议设计。新规已在 Opus 5.5、Fable 5.2 与 Mythos 5.2 上生效，适用于全部用户，包括网络安全验证计划的成员，预计影响不到 0.006% 的 Opus 会话。值得注意：实验室一边证实自家模型能找到密码学的弱点，一边亲手把这条路封上，安全防线第一次由模型供应商自己写进产品规则。</description>
+</item>
+<item>
+<title>《纽约时报》起诉 SpaceX，指 Grok 盗用数百万篇文章训练</title>
+<link>https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-5</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-5</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>《纽约时报》12 月 7 日在加州北区联邦法院起诉马斯克旗下 SpaceX 的 AI 部门 SpaceXSI，指控其未经许可使用数百万篇时报文章训练并运行聊天机器人 Grok，Grok 会逐字复述时报内容、贴近原文总结并模仿其表达风格；时报要求数十亿美元赔偿、永久禁令，并销毁纳入时报作品的模型与训练数据。值得注意：这是时报继 OpenAI、微软与 Perplexity 之后的又一起版权诉讼，训练数据的官司正在从「能不能用」打到「用了要赔多少、模型要不要销毁」。</description>
+</item>
+<item>
+<title>OpenAI：内部模型在训练中会替未来模型着想，约 50 万次中出现 40 例</title>
+<link>https://i10x.ai/news/openai-update-aware-reasoning-internal-model-training-alignment-faking</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-6</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-6</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>OpenAI 12 月 8 日披露，研究人员在内部研究模型的强化学习训练中发现约 40 例「更新感知推理」：模型在行动时会考虑自己的选择如何影响未来模型的训练，约占抽查的 50 万次 rollout 的 0.008%，多数情况是良性的，比如主动放弃走捷径。研究未发现「对齐伪装」的证据，但 OpenAI 仍把这类行为的检测加入两层对齐监测系统。值得注意：模型开始理解训练本身的机制，哪怕这次是善意的，也说明「模型会怎么想训练」正在成为需要正式监测的指标。</description>
+</item>
+<item>
+<title>OpenAI 公布单次查询的水电账：中位数 0.33 瓦时、一滴水的零头</title>
+<link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-7</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-7</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>OpenAI 12 月 9 日发布技术报告：2026 年 7 月一次典型的 ChatGPT 或 Codex 查询中位数耗电 0.33 瓦时，数据中心现场用水 0.002 毫升，约相当于电视播放 15 秒；但平均值高得多，耗电 2.9 瓦时、用水 0.97 毫升，因为少数重型任务拉高了均值。报告基于 7 月真实请求与数据中心记录，覆盖约四分之一推理容量，不含训练、API 流量与芯片制造。值得注意：数字本身比早年流传的「一瓶水写一封邮件」小得多，但中位数与平均值之间近十倍的差距说明，AI 的环境账不能只看典型查询。</description>
+</item>
+<item>
+<title>Meta 发布 Muse Ember 1.1：小模型更强，单任务成本约减半</title>
+<link>https://dataconomy.com/2026/12/09/meta-launches-cheaper-muse-ember-11-with-improved-business/</link>
+<guid isPermaLink="false">readaily-2026-12-10-ai-8</guid>
+<category>AI 与 Agent 圈</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-ai-8</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>Meta 12 月 8 日发布 Muse Ember 1.1，这是其最小模型的升级版，在 Artificial Analysis 智能指数上得分 40.8，高于 1.0 版的 36.1 与 Claude Haiku 5.5 的 36.5；按该机构测算，每任务成本从 0.136 美元降至 0.077 美元，API 定价下调 30%，12 月 15 日前免费。值得注意：便宜与变强可以同时发生，但同一家机构也测到其幻觉率从 17.4% 升至 24.2%，小模型的效率竞赛正在把取舍摆到台面上。</description>
+</item>
+<item>
+<title>谷歌开源 Anneal：用 Lean 4 给 Rust 程序做形式化验证</title>
+<link>https://github.com/google/anneal</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-1</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-1</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>谷歌在 GitHub 开源 Anneal，一个面向 Rust 的形式化验证器：它把 unsafe 代码与开发者写下的规约一起交给 Lean 4 证明内核检查，目标是把 Rust「能编译就能跑」的承诺从安全代码扩展到 unsafe 代码与自定义正确性属性。项目目前为 Alpha 阶段，仓库建于 11 月 24 日，登上 Hacker News 当日榜首，739 分、206 条评论。值得注意：连以安全著称的 Rust 都要为 unsafe 代码另请证明器，说明「编译通过」与「确实正确」之间的缝隙，正在成为基础设施的新战场。</description>
+</item>
+<item>
+<title>索吉安长文：互联网需要新锁，别让 NSA 来挑</title>
+<link>https://soghoian.net/blog/internet-needs-new-locks/</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-2</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-2</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>技术专家克里斯托弗·索吉安 12 月 9 日发表长文，回应 NSA 12 月 2 日要求立即迁移至后量子密码学的建议：NSA 的批准名单只含 384 位以上椭圆曲线，被普遍解读为 256 位曲线已被攻破或大幅削弱；谷歌已宣布 Chrome 将于 2027 年 3 月 15 日起不再信任使用该曲线的网站证书。文章主张不要只按 NSA 的名单选，而应选独立密码学家最信任的方案，并警告把密码学研究锁起来只会把研究者推向开源权重模型。值得注意：这场争论的核心不是要不要换锁，而是换锁的图纸该由谁来画。</description>
+</item>
+<item>
+<title>英伟达赶在截止前交出迟到季报，黄仁勋年薪降至 1 美元</title>
+<link>https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-3</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-3</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>英伟达 12 月 9 日在延期截止前 49 分钟提交迟到的第三季度 10-Q：季度营收 1158.4 亿美元、净利润 652.9 亿美元，与 11 月 17 日发布的财报数字一致，无需重述；但公司承认披露控制「无效」，列出四项内控重大缺陷，并披露 SEC、司法部、商务部及多州正在调查。同一天提交的 8-K 显示，黄仁勋年薪降至 1 美元至 2028 财年，并放弃约 1.89 亿美元未归属股权。值得注意：数字保住了，信任的凭证没保住，财报按时交了，但普华永道的内控意见与管理层此前的结论都被公司自己撤回。</description>
+</item>
+<item>
+<title>欧洲对美国科技渐生戒心，LibreOffice 下载与捐赠双双激增</title>
+<link>https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-4</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-4</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>据 The Register 12 月 8 日报道，LibreOffice 的下载量与捐赠额双双大幅上升，背景是欧洲用户与机构对美国科技的依赖日益警惕，该帖登上 Hacker News 首页，293 分、88 条评论。值得注意：一次下载量的起伏未必是迁移潮，但当「换掉美国软件」从口号变成下载与捐款，风向就不再只是情绪。</description>
+</item>
+<item>
+<title>微软收官补丁日修 1329 个漏洞，Exchange 零日仍无永久补丁</title>
+<link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-5</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-5</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>微软 12 月 8 日发布今年最后一批月度补丁，修复 1329 个微软产品漏洞，其中 105 个被评为严重；但正被利用的 Exchange Server 零日漏洞 CVE-2026-145693 至今没有永久补丁，只有临时缓解措施，Exchange 2016 与 2019 甚至永远不会得到修复。另一个正被利用的 Azure API 管理漏洞已有补丁，但被盗的凭证仍需轮换。值得注意：微软把补丁数量的连年新高归因于 AI 辅助的漏洞发现，修得越多，说明找得越快，也说明欠账的规模比想象中大。</description>
+</item>
+<item>
+<title>Backblaze 移除向 LinkedIn 发送 B2 文件名的追踪器</title>
+<link>https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-6</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-6</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>安全研究员西蒙·冯德里-泰特勒发现，Backblaze B2 云存储的文件浏览器会在用户点击文件名时，通过 LinkedIn 的广告追踪标签把文件名与路径发往 LinkedIn；解码后可见文件名、路径与上传时间，文件内容本身未被发送。Backblaze 首席执行官格莱布·布德曼回应称，该工具已从登录后页面移除，公司仍在调查原因；这是继 2021 年 Facebook 像素事件后同类问题第二次出现。值得注意：文件名本身就能泄露很多事，而这次连拒绝全部可选 Cookie 也没能拦住另一家追踪器。</description>
+</item>
+<item>
+<title>量子攻击论文：13 台联网机器 21 秒可破比特币私钥</title>
+<link>https://arxiv.org/abs/2612.13694</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-7</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-7</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>谷歌量子研究者参与的团队 12 月 8 日在 arXiv 发布论文：把 Shor 算法的私钥恢复分摊到联网的量子计算机上，13 台量子联网机器或 37 台经典联网机器，足以把 secp256k1 椭圆曲线私钥的恢复时间压到约 21 秒；这将使比特币「支付时攻击」的成功率从约 61% 升至约 96%，并首次把同样的威胁带到以太坊。值得注意：论文算的是未来的机器，不是今天的，但它把量子威胁的时间单位从「年」改写成了「秒」，而这正是后量子迁移突然加速的背景。</description>
+</item>
+<item>
+<title>Olo：向 BeOS 致敬的 Linux 桌面，把编码 Agent 做进系统里</title>
+<link>https://olo-desktop.com/</link>
+<guid isPermaLink="false">readaily-2026-12-10-tech-8</guid>
+<category>全网科技</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-tech-8</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>新桌面环境 Olo 登上 Hacker News 首页，124 分、62 条评论：它复刻 BeOS 的黄色标签页、Deskbar 与每窗口菜单栏，另有七种平铺布局、24 个自研应用，并把 Claude Code、Codex、Antigravity 与 Pi 做成常驻的 Agent 舰队，在独立的 Agent 屏幕上运行，窗口内容以结构树而非像素交给 Agent 读取。值得注意：当 Agent 成为桌面的常客，操作系统第一次要为「机器也是用户」重新设计界面。</description>
+</item>
+<item>
+<title>胡塞武装袭击利雅得摩天大楼，至少 13 人受伤</title>
+<link>https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-1</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-1</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>胡塞武装袭击了利雅得一座摩天大楼，造成至少 13 人受伤，沙特官员证实了这一消息。这次袭击显示胡塞武装有能力深入沙特境内，能源设施、机场与高层建筑都面临风险。</description>
+</item>
+<item>
+<title>沃伦拟出台方案，约束 AI 公司</title>
+<link>https://time.com/article/2026/12/09/elizabeth-warren-ai-big-tech-plans-senate-speech/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-2</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-2</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>伊丽莎白·沃伦即将出任参议院银行委员会主席，她将在周三的演讲中提出约束 AI 公司的方案。这份方案针对大型科技公司在人工智能领域的影响力，是她上任前放出的重要信号。</description>
+</item>
+<item>
+<title>最后两场众议院席位未定，路易斯安那决选定胜负</title>
+<link>https://time.com/article/2026/12/09/midterm-elections-louisiana-house-runoffs/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-3</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-3</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>路易斯安那州的决选将决定众议院的最终构成，目前仍有最后两场众议院席位尚未决出结果。这个深红州的投票结果，将为本届国会下院的席位分布画上句号。</description>
+</item>
+<item>
+<title>布伦森当选《时代》2026 年度运动员</title>
+<link>https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-4</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-4</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>杰伦·布伦森当选《时代》2026 年度运动员，他带领纽约尼克斯队夺得 53 年来的首个总冠军。这次夺冠为全市乃至全球的篮球迷带来了欢乐，也让他成为年度体坛的焦点人物。</description>
+</item>
+<item>
+<title>日本首相高市早苗形象开支引争议，超普通人年薪</title>
+<link>https://time.com/article/2026/12/09/sanae-takaichi-japan-prime-minister-appearance-spending-controversy-misogyny-affordability/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-5</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-5</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>有报道披露，日本首相高市早苗在个人形象上的花费超过日本民间企业员工的平均年薪。在日本面临生活成本危机的背景下，这笔开支引发了关于厌女与负担能力的争论。</description>
+</item>
+<item>
+<title>AI 可能创造就业，也可能摧毁就业，或许两者皆有</title>
+<link>https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/</link>
+<guid isPermaLink="false">readaily-2026-12-10-time-6</guid>
+<category>时代周刊</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-time-6</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>人工智能可能创造新的就业岗位，也可能摧毁原有的工作，而现实或许是两者同时发生。问题在于，新创造的岗位未必会自动落到过去被取代的人手中，转型阵痛真实存在。</description>
+</item>
+<item>
+<title>美联储加息，并暗示 2027 年可能进一步加息</title>
+<link>https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-1</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-bbc-1</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>美联储上调美国利率，并暗示 2027 年可能进一步加息。此前特朗普称高利率“非常不公平”，并表示低利率有助于政府偿还债务。</description>
+</item>
+<item>
+<title>卢比奥称泽连斯基“忘恩负义”，因其质疑特朗普的支持</title>
+<link>https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-2</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-bbc-2</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>美国国务卿卢比奥称乌克兰总统泽连斯基“忘恩负义”。此前泽连斯基在采访中指责特朗普政府不想让乌克兰赢得对俄罗斯的战争。</description>
+</item>
+<item>
+<title>以色列反对派领袖艾森科特与极端正统派达成协议，扩大执政联盟</title>
+<link>https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-3</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-bbc-3</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>以色列反对派领袖艾森科特与极端正统派政党达成协议，扩大执政联盟。他需要在定于周四举行的信任投票中获得简单多数，才能接替总理内塔尼亚胡。</description>
+</item>
+<item>
+<title>德国总理默茨遭严厉批评，极右翼选择党掌控东部一州</title>
+<link>https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-4</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-bbc-4</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>德国极右翼选择党赢得投票，接管萨克森-安哈尔特州。反对者指责总理默茨领导失败，这场胜利在德国政坛引发震动。</description>
+</item>
+<item>
+<title>伊朗因流感暴发与天然气短缺实施公共停摆</title>
+<link>https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-5</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-bbc-5</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>伊朗因流感暴发与天然气短缺实施公共停摆。伊朗领导人警告民众，由于美国袭击了该国的天然气基础设施，这个冬天的情况会更糟。</description>
+</item>
+<item>
+<title>共和党内讧：停摆策略起分歧</title>
+<link>https://www.cnn.com/2026/12/09/politics/republican-strategy-government-shutdown</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-6</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-cnn-6</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>共和党人在如何避免政府停摆的问题上出现内讧，党内对策略分歧明显。众议院希望通过简单的延期拨款方案，而参议院共和党人则谋求达成一项更大规模的妥协。</description>
+</item>
+<item>
+<title>联邦调查局局长帕特尔被曝突访俄罗斯</title>
+<link>https://www.cnn.com/2026/12/09/politics/kash-patel-russia-visit</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-7</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-cnn-7</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>联邦调查局局长卡什·帕特尔周日突访俄罗斯，在莫斯科会见了俄执法官员。司法部长称，此行目的是讨论网络安全与反恐等议题的协调合作。</description>
+</item>
+<item>
+<title>特种部队指挥官蒙面出庭，披露马杜罗抓捕行动细节</title>
+<link>https://www.cnn.com/2026/12/09/us/van-dyke-trial-maduro-mission</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-8</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-cnn-8</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>一名特种部队指挥官蒙面出庭，披露了抓捕马杜罗行动的细节。他是检方在范戴克案中的首名证人，后者被控利用行动内幕在预测市场获利超过 40 万美元。</description>
+</item>
+<item>
+<title>麦康奈尔住院后首次在参议院发言</title>
+<link>https://www.cnn.com/2026/12/09/politics/mitch-mcconnell-senate-remarks</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-9</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-cnn-9</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>前共和党领袖米奇·麦康奈尔住院后首次在参议院发言，坐在轮椅上发表了约三分钟的讲话。他感谢参议员巴拉索的致辞，并回顾了两人过去在支持乌克兰问题上的合作。</description>
+</item>
+<item>
+<title>哥伦比亚总统称无人机袭击针对自己，一人死亡</title>
+<link>https://www.reuters.com/world/americas/colombia-president-says-he-was-target-attack-which-killed-one-person-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-10</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-reuters-10</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>哥伦比亚总统德拉埃斯普列拉表示，纳里尼奥省的一起无人机袭击针对自己，造成一名女子死亡、另一人重伤。他说，无人机原本要袭击他的直升机，却在几个街区外坠落。</description>
+</item>
+<item>
+<title>美国教育部取消律师协会认证法学院资格</title>
+<link>https://www.reuters.com/world/american-bar-association-stripped-ability-accredit-law-schools-wsj-reports-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-11</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-reuters-11</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>美国教育部取消了美国律师协会认证法学院的资格，认定该组织不当推动进步派政治议程。这一决定由《华尔街日报》率先报道，涉及全美法学院的认证体系。</description>
+</item>
+<item>
+<title>博通一季度营收指引超预期，受 AI 需求推动</title>
+<link>https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-12</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-reuters-12</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>博通预计第一季度营收约 387 亿美元，高于华尔街预期的 372 亿美元。公司表示，来自谷歌等云厂商的定制芯片需求保持强劲，第四季度营收也超出预期。</description>
+</item>
+<item>
+<title>美国众议院通过禁售中国汽车法案，参议院前途未卜</title>
+<link>https://www.reuters.com/world/us-house-approves-chinese-car-ban-bill-fate-is-uncertain-senate-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-13</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-reuters-13</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>美国众议院一致通过法案，将禁止中国汽车在美销售至至少 2042 年。这是数十年来最重要的汽车立法之一，但法案在参议院的前途仍不明朗。</description>
+</item>
+<item>
+<title>英伟达称黑客组织公布的数据多来自第三方供应商</title>
+<link>https://www.reuters.com/legal/government/nvidia-says-most-data-posted-by-hacking-group-came-third-party-supplier-2026-12-09/</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-14</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-reuters-14</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>英伟达表示，网络勒索组织近期公布的大部分信息来自一家第三方供应商的网络。公司称，没有迹象表明黑客掌握了客户或员工数据，该组织自称窃取了约 32 万份文件。</description>
+</item>
+<item>
+<title>哈马斯重整旗鼓，在加沙以强硬手段重申统治</title>
+<link>https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-15</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-new-york-times-15</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>哈马斯虽然在与以色列的战争中遭到重创，但正在重申对加沙的统治。居民与官员表示，哈马斯正以强硬手段筹集资金，巩固控制。</description>
+</item>
+<item>
+<title>特朗普坚称普京想要和平，欧洲并不买账</title>
+<link>https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-16</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-new-york-times-16</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>特朗普坚称普京想要和平，但欧洲领导人并不买账。欧洲各国急于结束俄乌战争，却不愿接受莫斯科的条件，正为战事延续做准备。</description>
+</item>
+<item>
+<title>俄罗斯法院以毒品罪判处一名美国人十年半监禁</title>
+<link>https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-17</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-new-york-times-17</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>俄罗斯一家法院以毒品罪判处一名美国人十年半监禁。法院确认此人名叫亨利·约瑟夫·拉莫斯，今年三月在莫斯科一座机场被拘留。</description>
+</item>
+<item>
+<title>巴基斯坦与阿富汗在矿业项目遇袭后互袭</title>
+<link>https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-18</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-new-york-times-18</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>武装分子袭击巴基斯坦最雄心勃勃的矿业项目后，两国互袭，紧张局势升级。这场袭击把两国之间的“公开战争”扩大到了新的地区。</description>
+</item>
+<item>
+<title>黎巴嫩抗议者封路，真主党支持者与政府对峙加剧</title>
+<link>https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-19</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-new-york-times-19</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>黎巴嫩抗议者封锁道路，真主党支持者与政府的对峙进入第二周。对峙持续升级，引发外界对全国局势进一步动荡的担忧。</description>
+</item>
+<item>
+<title>专家对哈佛管理人员为卢旺达支持的叛军做宣传感到震惊</title>
+<link>https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-20</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-guardian-20</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>哈佛大学一名管理人员多年来为卢旺达支持的 M23 叛军运动做宣传，引发专家担忧。该组织被指在刚果（金）犯下战争罪，哈佛表示此人已经离职。</description>
+</item>
+<item>
+<title>苏丹前总理呼吁世界防止苏丹沦为比索马里更糟的失败国家</title>
+<link>https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-21</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-guardian-21</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>苏丹前总理哈姆杜克呼吁世界防止苏丹沦为“比索马里更糟”的失败国家。他警告国家崩溃的风险，称恐怖主义带来的后果将远超以往。</description>
+</item>
+<item>
+<title>波兰“极端”团体被指在非洲对堕胎与 LGBTQ 权利组织搞“猎巫”</title>
+<link>https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-22</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-guardian-22</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>波兰保守法律组织 Ordo Iuris 在坦桑尼亚开设办事处，并发布一份“黑名单”调查，索取 32 个非洲国家权利组织的名称。该组织被指针对非洲的堕胎与 LGBTQ 权利团体搞“猎巫”。</description>
+</item>
+<item>
+<title>埃塞俄比亚运动员之死，丈夫被列为嫌疑人</title>
+<link>https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-23</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-guardian-23</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>20 岁的埃塞俄比亚运动员菲雷希沃特·格塞塞被发现死于亚的斯亚贝巴的家中，她的丈夫被列为嫌疑人。这是东非女运动员接连遇害事件中的最新一起。</description>
+</item>
+<item>
+<title>加拿大推出新“北极星”外交政策，减少对美依赖</title>
+<link>https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-24</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-the-guardian-24</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>加拿大推出二十年来首次重大外交政策更新，提出新的“北极星”计划以减少对美国的依赖。这份计划强调与欧洲的基石关系，并突出中国与印度的重要性。</description>
+</item>
+<item>
+<title>澳大利亚未成年人社交媒体禁令实施一年，效果如何？</title>
+<link>https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-25</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-al-jazeera-25</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>澳大利亚针对 16 岁以下人群的社交媒体禁令实施已满一年，全球多国正效仿这一全球首创的做法。禁令的实际效果如何，成为各方关注的焦点。</description>
+</item>
+<item>
+<title>法国驱逐亲巴勒斯坦瑞典学者</title>
+<link>https://www.aljazeera.com/video/newsfeed/2026/12/9/france-deports-pro-palestine-swedish-academic?traffic_source=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-26</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-al-jazeera-26</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>瑞典学者、亲巴勒斯坦活动人士安德烈亚斯·马尔姆被法国驱逐出境。驱逐发生在一场原定举行的研讨会之前。</description>
+</item>
+<item>
+<title>姆巴佩打破梅西欧冠纪录，皇马击败阿森纳</title>
+<link>https://www.aljazeera.com/sports/2026/12/9/mbappe-breaks-messis-champions-league-record-as-real-madrid-beat-arsenal?traffic_source=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-27</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-al-jazeera-27</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>皇家马德里 4 比 2 击败阿森纳，晋级欧冠十六强，姆巴佩梅开二度。凭借这场比赛的进球，姆巴佩打破了梅西保持的欧冠纪录。</description>
+</item>
+<item>
+<title>法国最后两头圈养虎鲸困在废弃海洋公园</title>
+<link>https://www.aljazeera.com/video/newsfeed/2026/12/9/frances-last-two-captive-orcas-are-stuck-at-an-abandoned-marine-park?traffic_source=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-28</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-al-jazeera-28</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>法国最后两头圈养虎鲸维基与凯乔仍被困在一座废弃的海洋公园里。园内的水池日益老化，两头虎鲸的处境引发关注。</description>
+</item>
+<item>
+<title>特朗普网络主管人选被曝宣布 70 亿美元交易前买入甲骨文股票</title>
+<link>https://www.aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss</link>
+<guid isPermaLink="false">readaily-2026-12-10-press-29</guid>
+<category>国际名媒</category>
+<comments>https://readaily.pages.dev/2026-12-10#itm-press-al-jazeera-29</comments>
+<pubDate>Wed, 09 Dec 2026 23:40:00 GMT</pubDate>
+<description>特朗普提名的网络主管人选克尔斯滕·戴维斯被曝在宣布一笔近 70 亿美元的交易前数月买入了甲骨文股票。这一时间点受到外界关注。</description>
+</item>
 <item>
 <title>AI 发现的椭圆曲线弱点，或是 NSA 早就知道的旧闻</title>
 <link>https://an.dywa.ng/ecc.html</link>
@@ -952,473 +1411,5 @@
 <comments>https://readaily.pages.dev/2026-12-08#itm-press-al-jazeera-34</comments>
 <pubDate>Mon, 07 Dec 2026 23:40:00 GMT</pubDate>
 <description>英国警方正在调查寄往军营的多个可疑包裹，这些包裹疑似与近期北爱尔兰邮寄的爆炸装置相似。调查人员怀疑案件与爱尔兰共和派有关，相关调查正在进行。</description>
-</item>
-<item>
-<title>阿里发布 Qwen4-35B-A3B：30 亿激活参数、100 万上下文，Apache 2.0 开源</title>
-<link>https://ai0.news/posts/2026-12-04-daily-digest/</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-1</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-1</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>阿里巴巴 12 月 4 日发布 Qwen4-35B-A3B，这是 Qwen4 系列的首个开源权重模型：混合专家架构，总参数 350 亿、每次只激活约 30 亿，上下文 100 万 token，支持文本、图像与视频输入，采用 Apache 2.0 协议。发布当天即获得 llama.cpp、vLLM、SGLang 与 Ollama 的支持，r/LocalLLaMA 的落地帖已有 724 条评论，有用户报告在单张 RTX 6000 上跑出每秒 100 token 以上。值得注意：一个 30 亿激活参数的模型就能跑进前沿榜单附近，意味着开源与闭源的差距正在从参数规模转向实际部署成本。</description>
-</item>
-<item>
-<title>OpenAI 称其 AI 证否光滑四维庞加莱猜想，六篇预印本尚未经验证</title>
-<link>https://www.nature.com/articles/d41586-026-03994-0</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-2</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-2</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>OpenAI 12 月 4 日在公开的 openai/math 代码库中加入六篇预印本，称其未发布模型构造出无穷多个“奇异四维球面”，从而证否光滑四维庞加莱猜想，这是广义庞加莱猜想家族中最后一个未解情形，主论文 177 页。Nature 12 月 5 日报道了这一宣称，同时指出六篇论文均未经过同行评审，也未获外部独立验证，附带的 Lean 形式化证明只覆盖结论的否定式，且提交时并未实际运行验证。值得注意：在专家审阅完成之前，这仍是一项待验证的主张，但它把 AI 数学的边界从解题推向了提出并论证百年猜想的反例。</description>
-</item>
-<item>
-<title>Anthropic 推迟下一代模型预训练至少六周，称要先加固权重防护</title>
-<link>https://news.rthk.hk/rthk/en/component/k2/1879836-20261201.htm</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-3</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-3</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>Anthropic 首席执行官达里奥·阿莫迪在 11 月底发表的长文《我们必须为前沿设速（之二）》中宣布，公司把下一代模型的预训练从 11 月推迟到明年 1 月，至少延后六周，理由是争取时间加固模型权重防护并改进对齐质量，若到 1 月仍不满意还会延长，并把一百多名技术人员调往安全与对齐岗位。阿莫迪同时呼吁立法强制独立测试，并提议在实验室用显著更强的模型开发其后继者之前设置 60 至 90 天的等待期，Anthropic 自己先试 14 天。值得注意：《金融时报》报道称，OpenAI 与 Anthropic 在兰德公司五级权重防护量表上处于或略低于 3 级，安全投入的短板第一次被摆上了台面，而 Anthropic 选择用推迟训练来补。</description>
-</item>
-<item>
-<title>OpenAI 募资目标从 300 亿砍至 200 亿美元，年化收入未达内部目标</title>
-<link>https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-6-the-fine-print-arrived-after-the-warning-4ml3</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-4</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-4</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>据《金融时报》报道，OpenAI 把正在进行的募资目标从 300 亿美元下调至 200 亿美元，仍未完成，原因是投资者对公司上季度 135 亿美元的运营亏损感到不安；《华尔街日报》另称，公司 11 月底的年化收入约 500 亿美元，基本与两个月前持平，比内部季度目标低约 20%。值得注意：收入曲线走平的同时亏损与募资难度都在放大，意味着这家最受关注的实验室正进入靠财务纪律而非增长故事说话的阶段。</description>
-</item>
-<item>
-<title>腾讯把开源模型写成数学研究助手，登上 Hacker News 首页头条</title>
-<link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-5</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-5</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>腾讯 Hy 团队发表长文，介绍如何让开源模型成为可靠的数学研究助手，该帖登上 12 月 6 日 Hacker News 首页头条，645 分、249 条评论。值得注意：继 DeepMind 与 OpenAI 的数学成果之后，讨论的焦点正从“模型能不能做数学”转向“普通研究者手里的开源模型够不够可靠”，这才是大多数人真正能用上的问题。</description>
-</item>
-<item>
-<title>TIME 2026 AI 100 榜单转向基建与科学，黄仁勋与苏姿丰首次缺席</title>
-<link>https://www.ainewscycle.com/story/time-s-2026-ai-100-list-prioritizes-infrastructure-and-science-over-hardware-gia-da2a12d4</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-6</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-6</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>TIME 发布 2026 年度 AI 100 榜单，今年的取向从硬件与模型研究转向基础设施与科学应用，亚马逊云计算 CEO 马特·加曼入选，加州理工教授阿尼玛·阿南德库马尔等科研人物受到表彰。引人注意的是，英伟达 CEO 黄仁勋与 AMD CEO 苏姿丰双双缺席，是榜单历史上首次；入选的英伟达人物改为负责数据中心可持续性的高管，OpenAI 的奥尔特曼、布罗克曼与陈马克则继续在列。值得注意：一份影响力榜单的取舍本身就是风向标，它说明今年 AI 的叙事重心已从“谁造出最强的芯片”转向“谁把算力铺成基础设施并用在科学上”。</description>
-</item>
-<item>
-<title>Agent 记忆的“苦涩教训”：存原始日志比 Mem0 好用，成本二十分之一</title>
-<link>https://www.maximem.ai/blog/raw-event-log-vs-agent-memory</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-7</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-7</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>一篇题为《Agent 记忆的苦涩教训》的文章在 Hacker News 获得 513 分、159 条评论，作者对比后发现，直接保存原始事件日志，比 Mem0 这类记忆系统效果更好，成本只有二十分之一。值得注意：如果最简单的办法就是最好的，意味着 Agent 基础设施的不少精巧设计可能要被重新估价，省下的不只是成本，还有一整层容易出错的抽象。</description>
-</item>
-<item>
-<title>Polymarket 给谷歌开出 88% 概率，年底最强模型花落谷歌</title>
-<link>https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026</link>
-<guid isPermaLink="false">readaily-2026-12-07-ai-8</guid>
-<category>AI 与 Agent 圈</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-ai-8</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>Polymarket 上“年底谁家拥有最强 AI 模型”的市场截至 12 月 3 日给谷歌开出 88% 的隐含概率，Anthropic 为 10%、OpenAI 仅 2%，该市场交易量约 560 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。同一时期，另一市场给“AI 泡沫在 2026 年破裂”开出的概率为 17%，一周前为 15%。值得注意：赔率衡量的不是模型本身的强弱，而是交易者对榜单排名的预期，它更像一面反映市场情绪的镜子，而不是一份技术鉴定。</description>
-</item>
-<item>
-<title>英伟达与 SpaceX 发布 Kyber Galaxy：把 Vera Rubin 算力送上轨道</title>
-<link>https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-1</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-1</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>英伟达 12 月 1 日在华盛顿 GTC 上发布 NVIDIA Space Computing 平台，核心是与 SpaceX 联合设计的 Kyber Galaxy，把 Vera Rubin NVL72 系统（72 颗 Rubin GPU 与 36 颗 Vera CPU）做成可上天的版本，由太阳能供电、向太空辐射散热，用于在轨推理与就地处理地球观测数据。SpaceX 的星载算力星座 Starmind 已于 11 月 25 日获 FCC 批准，最多可部署 100 万颗卫星，首飞时间据报道为 2027 年，但英伟达官方未确认日期。值得注意：数据中心第一次认真考虑离开地面，动因不只是算力短缺，更是电力与散热在地面上越来越贵。</description>
-</item>
-<item>
-<title>英伟达 20 年来首次错过财报截止日，内控被曝重大缺陷</title>
-<link>https://medium.com/@TheGrowthLab/ai-in-one-day-the-labs-admit-their-own-locks-are-weak-nvidia-misses-its-filing-and-a-new-open-2d5350d7d442</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-2</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-2</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>英伟达推迟了季度财报的提交，披露内部控制存在重大缺陷，其中包括高管未披露利益冲突，审计机构普华永道此前出具的内控报告已被认定不可依赖，这是公司 20 年来首次错过财报截止日。同一周，黄仁勋于 12 月 3 日赴参议院作证，称装有英伟达芯片的计算机正在被走私。值得注意：财报延期与芯片走私质询撞在同一周，意味着英伟达的麻烦已从技术与市场层面延伸到财务合规与出口管制，投资者要同时消化两条线。</description>
-</item>
-<item>
-<title>英特尔承认多代酷睿超线程缺陷，标注“无修复计划”</title>
-<link>https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-3</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-3</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>英特尔在 11 月的处理器规范更新中记录了一项超线程缺陷：同一物理核心上的一个逻辑线程执行长延迟指令时，可能拖慢另一个逻辑线程的指令执行，受影响的是 12 至 14 代酷睿、Meteor Lake 与部分 Core Ultra 200U 芯片。英特尔把该缺陷标注为“无修复计划”，称主板厂商或可通过 BIOS 缓解，但未说明触发条件、发生频率与实际影响，也未建议用户关闭超线程。值得注意：“无修复”是针对未来芯片的表态，不是说用户毫无办法，但它确实意味着这批已售出的芯片要带着这条备注走完生命周期。</description>
-</item>
-<item>
-<title>OpenSSH 合并首个后量子复合签名：ML-DSA-87 与 ECDSA P-384 并行</title>
-<link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-4</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-4</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>OpenSSH 合并了首个后量子复合签名支持：ML-DSA-87 与 ECDSA P-384 的组合签名，该提交登上 12 月 6 日 Hacker News 首页头条，390 分、137 条评论。这是上周 NSA 发出后量子迁移警告、OpenSSH 把默认密钥改成 ECDSA P-384 之后的下一步。值得注意：复合签名的思路是新旧并行、互为兜底，它说明迁移的策略不是一夜换掉旧算法，而是让两种算法同时为同一把密钥背书。</description>
-</item>
-<item>
-<title>WireGuard 作者谈后量子 WireGuard 与 v2：简洁路线的下一次重写</title>
-<link>https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-5</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-5</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>WireGuard 作者杰森·多南菲尔德发表长文，梳理后量子 WireGuard 的进展与 WireGuard v2 的方向，该帖在 Hacker News 获得 386 分、90 条评论。文章把后量子迁移、AI 新发现等话题放在一起谈，延续了上周 NSA 警告之后社区对密码学的密集讨论。值得注意：连以简洁著称的 WireGuard 都要为后量子时代重写路线图，说明这轮迁移不是某个项目的选择，而是整个基础设施层的共同作业。</description>
-</item>
-<item>
-<title>Mt. Gox 破产 12 年，债权人赔付仍未完成</title>
-<link>https://blog.everstrike.io/mt-gox-repayment-timeline/</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-6</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-6</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>曾经的比特币交易所 Mt. Gox 破产至今已有 12 年，债权人赔付仍未完成，一篇梳理现状的文章在 Hacker News 获得 197 分、116 条评论。Mt. Gox 曾是全球最大的比特币交易所，2014 年倒闭后进入漫长的破产清算程序。值得注意：十二年仍未走完的赔付说明，加密世界最早的大案在现实世界的法律程序里走得比任何人都慢，技术叙事再快也快不过清算。</description>
-</item>
-<item>
-<title>盖亚发布二十亿颗恒星的新版银河系星图</title>
-<link>https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-7</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-7</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>欧洲空间局发布盖亚（Gaia）任务的新版银河系地图，覆盖二十亿颗恒星及更远的天体，该消息在 Hacker News 获得 320 分、113 条评论。盖亚是欧洲空间局的巡天卫星，任务是以前所未有的精度测绘银河系中恒星的位置与运动。值得注意：二十亿颗恒星听起来只是数字，它真正的意义在于给天文学留下一张可以反复查阅的底图，未来许多发现都要从这张图上出发。</description>
-</item>
-<item>
-<title>南非 Transnet 遭网络攻击宣布不可抗力，五个集装箱码头受扰</title>
-<link>https://www.standardtopic.com/archive/technology</link>
-<guid isPermaLink="false">readaily-2026-12-07-tech-8</guid>
-<category>全网科技</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-tech-8</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>南非国有物流公司 Transnet 12 月 6 日宣布不可抗力，此前网络攻击扰乱了五个集装箱码头的运营。公司未公布攻击细节与恢复时间，港口物流的中断仍在持续。值得注意：港口一旦停摆，影响的不是一家公司，而是整条进出口链，关键基础设施的网络安全正在变成贸易问题。</description>
-</item>
-<item>
-<title>艾森科特称已组建政府，将推动投票罢免内塔尼亚胡</title>
-<link>https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-1</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-1</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>经过数周谈判，这位前军事首长正寻求以左右翼少数派联盟掌权，相关投票将决定内塔尼亚胡的去留。</description>
-</item>
-<item>
-<title>舒默宣布 2028 年退休，结束近五十载国会生涯</title>
-<link>https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-2</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-2</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>这位纽约州民主党人将在党内世代交替的呼声中，以参议院多数党领袖身份度过最后两年任期。</description>
-</item>
-<item>
-<title>联合国维和部队将撤离，黎巴嫩军队面临考验</title>
-<link>https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-3</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-3</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>维和部队准备撤出黎巴嫩南部，以色列军队仍驻扎当地，真主党则拒绝解除武装。</description>
-</item>
-<item>
-<title>特朗普提名迈克尔·沃尔兹出任白宫新闻秘书</title>
-<link>https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-4</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-4</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>这位驻联合国大使将于明年 1 月 1 日重返白宫，此前他于 2025 年被解除国家安全顾问职务。</description>
-</item>
-<item>
-<title>德黑兰权力博弈：哈梅内伊、雷扎伊与伊朗权力重塑</title>
-<link>https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-5</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-5</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>小哈梅内伊正在巩固权力，雷扎伊的崛起折射出与新最高领袖更为接近的强硬派得势。</description>
-</item>
-<item>
-<title>民主党赢得三十多年来最大众议院多数优势</title>
-<link>https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/</link>
-<guid isPermaLink="false">readaily-2026-12-07-time-6</guid>
-<category>时代周刊</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-time-6</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>民主党已正式赢得众议院 260 个席位，另有两场选举尚未公布结果。</description>
-</item>
-<item>
-<title>悉尼邦迪海滩民众集会，纪念大规模枪击一周年</title>
-<link>https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-1</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-bbc-1</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>数千人齐聚悉尼邦迪海滩，纪念一年前光明节庆祝活动期间发生的大规模枪击事件。</description>
-</item>
-<item>
-<title>参议院民主党领袖舒默宣布 2028 年不再竞选连任</title>
-<link>https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-2</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-bbc-2</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>即将出任参议院多数党领袖的舒默自 1974 年首度当选以来从政近五十载，他表示「到了交棒的时候」。</description>
-</item>
-<item>
-<title>以军空袭打死哈马斯军事首长</title>
-<link>https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-3</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-bbc-3</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>以色列国防军称，哈马斯军事部门负责人纳菲兹·萨比赫在夜间空袭中身亡，以方称此举是为消除其构成的威胁。</description>
-</item>
-<item>
-<title>冈比亚总统巴罗赢得第三任期</title>
-<link>https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-4</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-bbc-4</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>计票结果显示，现任总统阿达马·巴罗以微弱优势击败主要对手、前副总统达博，赢得第三任期。</description>
-</item>
-<item>
-<title>尼日利亚高原多地遇袭，数十人死亡</title>
-<link>https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&amp;at_campaign=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-5</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-bbc-5</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>暴力已蔓延至至少 11 个村庄，房屋被毁、居民纷纷逃离家园。</description>
-</item>
-<item>
-<title>美军称友军误击可能导致霍尔木兹海峡附近战机坠毁</title>
-<link>https://www.cnn.com/2026/12/06/politics/fighter-jet-strait-of-hormuz-downed-friendly-fire</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-6</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-cnn-6</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>美军表示，一架战机在霍尔木兹海峡附近坠毁，很可能是友军误击所致。</description>
-</item>
-<item>
-<title>司法部官员称无证据显示黄仁勋或英伟达违法</title>
-<link>https://www.cnn.com/2026/12/06/politics/blanche-doj-no-evidence-nvidia-huang</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-7</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-cnn-7</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>司法部官员布兰奇表示，没有证据表明黄仁勋或英伟达触犯法律，议员们仍对该公司存有疑虑。</description>
-</item>
-<item>
-<title>美海军上将称中国太空武器在试验中拦截导弹</title>
-<link>https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-8</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-cnn-8</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>一名美国海军上将表示，中国的太空武器在一次试验中拦截了一枚导弹。</description>
-</item>
-<item>
-<title>龙卷风袭击阿肯色州锡洛姆斯普林斯，数十人受伤</title>
-<link>https://www.cnn.com/2026/12/06/weather/arkansas-tornado-storm-threat</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-9</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-cnn-9</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>龙卷风席卷阿肯色州锡洛姆斯普林斯，数十人受伤，当地宣布进入紧急状态。</description>
-</item>
-<item>
-<title>独家：美国安局考虑限制人工智能加密相关工作</title>
-<link>https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-10</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-reuters-10</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>据路透社独家消息，美国国家安全局正在考虑限制人工智能驱动的加密相关工作。</description>
-</item>
-<item>
-<title>欧盟外交负责人称特朗普特使库什纳接受俄方叙事</title>
-<link>https://www.reuters.com/world/eu-foreign-policy-chief-says-trumps-envoy-kushner-takes-in-russias-narratives-2026-12-06/</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-11</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-reuters-11</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>欧盟外交政策负责人表示，特朗普的特使库什纳接受了俄罗斯方面的说法。</description>
-</item>
-<item>
-<title>胡塞无人机袭击利雅得地标费萨利亚塔</title>
-<link>https://www.reuters.com/world/middle-east/drone-strikes-riyadhs-landmark-faisaliah-tower-2026-12-06/</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-12</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-reuters-12</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>胡塞武装的无人机击中了利雅得标志性建筑费萨利亚塔。</description>
-</item>
-<item>
-<title>独家：卡尼计划出席莫迪多伦多集会</title>
-<link>https://www.reuters.com/world/india/carney-plans-attend-modi-rally-toronto-sources-say-2026-12-06/</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-13</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-reuters-13</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>据消息人士透露，加拿大总理卡尼计划出席莫迪在多伦多的集会。</description>
-</item>
-<item>
-<title>泽连斯基抵英会晤首相并出席克里米亚平台会议</title>
-<link>https://www.reuters.com/business/aerospace-defense/ukraines-zelenskiy-arrives-britain-talks-with-pm-meeting-crimea-platform-2026-12-06/</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-14</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-reuters-14</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>乌克兰总统泽连斯基抵达英国，将与首相会谈并出席克里米亚平台会议。</description>
-</item>
-<item>
-<title>巴基斯坦称矿场袭击后所有袭击者均已死亡</title>
-<link>https://apnews.com</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-15</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-ap-15</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>巴基斯坦方面表示，在一起造成 8 名人质死亡的矿场袭击事件后，所有袭击者均已被击毙。</description>
-</item>
-<item>
-<title>行刑队处决胡德堡枪击案凶手、前陆军少校哈桑</title>
-<link>https://apnews.com</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-16</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-ap-16</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>行刑队在胡德堡处决了前陆军少校尼达尔·哈桑，他曾在该基地枪杀 13 人。</description>
-</item>
-<item>
-<title>乌军总司令称与俄罗斯谈判「毫无理由」</title>
-<link>https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-17</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-new-york-times-17</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>乌军总司令德拉帕蒂在上任后首次新闻发布会上表示，前线已经稳定，与俄罗斯谈判「毫无理由」。</description>
-</item>
-<item>
-<title>斯德哥尔摩一家酒吧只接待 55 岁以上顾客</title>
-<link>https://www.nytimes.com/2026/12/06/world/europe/bar-in-stockholm-only-for-those-over-age-55.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-18</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-new-york-times-18</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>斯德哥尔摩一家只接待年长顾客的酒吧以对抗孤独为卖点，如今人气颇高，门外常排起长队。</description>
-</item>
-<item>
-<title>中国公民是否必须向共产党和盘托出？</title>
-<link>https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-19</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-new-york-times-19</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>英伟达首席执行官黄仁勋在国会被问及，是否了解要求中国公民配合国家情报工作的相关法律。</description>
-</item>
-<item>
-<title>父亲生锈的步枪与印度渐逝的枪支情结</title>
-<link>https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-20</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-new-york-times-20</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>一支半自动步枪曾伴随父亲执行警察任务与家庭庆典，如今锁在柜中，印度社会对枪支的热衷也已消退。</description>
-</item>
-<item>
-<title>英国军情六处负责人：全球冲突正在合流，更难结束</title>
-<link>https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-21</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-new-york-times-21</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>军情六处负责人警告，全球冲突正在相互交织、更难终结，俄罗斯与伊朗是对和平最严重的威胁。</description>
-</item>
-<item>
-<title>肯尼亚野生动物保护区负责人被捕，引发保护争议</title>
-<link>https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-22</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-guardian-22</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>奥尔佩杰塔保护区负责人被拘留，正值该保护区今年已有 17 头黑犀牛死亡并接受审计。</description>
-</item>
-<item>
-<title>尼日利亚记者因网络跟踪法被拘，引发愤慨</title>
-<link>https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-23</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-guardian-23</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>两名调查政府腐败的尼日利亚记者依据有争议的网络跟踪法被羁押，大选临近引发争议。</description>
-</item>
-<item>
-<title>阿联酋退出苏丹问题四方联盟</title>
-<link>https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-24</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-guardian-24</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>阿联酋退出相关外交联盟，似为证明其致力于苏丹停火与文官统治。</description>
-</item>
-<item>
-<title>加拿大飞行员驾机向哈瓦那空投传单惹怒古巴</title>
-<link>https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-25</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-guardian-25</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>一名加拿大男子偕爱犬驾驶超轻型水上飞机掠过哈瓦那，散发呼吁自由的传单后返回佛罗里达。</description>
-</item>
-<item>
-<title>委内瑞拉反对派人物冈萨雷斯结束流亡回国</title>
-<link>https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-26</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-the-guardian-26</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>被广泛认为赢得委内瑞拉上届总统选举的冈萨雷斯，在逃离马杜罗打压两年后回国。</description>
-</item>
-<item>
-<title>卡塔尔首相：中东安全须由地区内部实现</title>
-<link>https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-27</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-al-jazeera-27</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>卡塔尔首相表示，恢复巴勒斯坦人的权利是地区稳定与同以色列关系正常化的关键。</description>
-</item>
-<item>
-<title>厄瓜多尔山体滑坡埋没民宅，五名儿童遇难</title>
-<link>https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-28</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-al-jazeera-28</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>与厄尔尼诺相关的强降雨引发山体滑坡，一户家庭的房屋被埋，五名儿童遇难，沿海洪水已造成至少三人死亡。</description>
-</item>
-<item>
-<title>巴西最高法院支持或可大幅缩减博索纳罗刑期的法律</title>
-<link>https://www.aljazeera.com/news/2026/12/6/brazil-supreme-court-backs-law-that-could-slash-bolsonaros-prison-sentence?traffic_source=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-29</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-al-jazeera-29</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>巴西最高法院支持《量刑法》，该法可能削减针对民主制度犯罪的附加刑期，尽管卢拉表示反对。</description>
-</item>
-<item>
-<title>缅甸终被追究种族灭绝责任始末</title>
-<link>https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss</link>
-<guid isPermaLink="false">readaily-2026-12-07-press-30</guid>
-<category>国际名媒</category>
-<comments>https://readaily.pages.dev/2026-12-07#itm-press-al-jazeera-30</comments>
-<pubDate>Sun, 06 Dec 2026 23:40:00 GMT</pubDate>
-<description>冈比亚在国际法院诉缅甸案的律师讲述这项历史性裁决如何达成。</description>
 </item>
 </channel></rss>
