@@ -1,0 +1,193 @@
+{
+  "ai": {
+    "title": "阿莫迪登封面，估值与规则齐涨",
+    "overview": "《时代》把年度人物给了阿莫迪一个人，DeepSeek 的上市估值目标传到 2500 亿美元，谷歌则把带邮箱和日历的 minis 推向全球企业。与此同时，数据中心的电费账第一次被共和党参议员写成暂停令，OpenAI 与 Anthropic 分别在对话干预和预训练数据上补自己的规则。",
+    "items": [
+      {
+        "headline": "阿莫迪成为《时代》2026 年度人物，去年八人今年一人",
+        "summary": "《时代》12 月 10 日宣布 Anthropic 联合创始人兼首席执行官达里奥·阿莫迪为 2026 年度人物，主编萨姆·雅各布斯称其开创了新的智能形态、说出了这个时代的承诺与风险，并领跑一场定义时代的竞赛；去年阿莫迪是八位「AI 建筑师」之一，今年独占封面。值得注意：年度人物的选择从来不是颁奖，而是影响力标记，AI 的叙事中心正从一群公司收窄到一个人身上。",
+        "source": "Reuters",
+        "heat": "12 月 10 日公布；去年为八位「AI 建筑师」之一",
+        "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/"
+      },
+      {
+        "headline": "DeepSeek 传拟以约 2500 亿美元估值赴上海上市",
+        "summary": "路透社 12 月 10 日引述两名知情人士报道，DeepSeek 内部讨论以约 2500 亿美元估值在上海科创板首次公开募股，目标在 2027 年 2 月 6 日前递交上市文件、年中挂牌；该公司 10 月一轮融资后估值已逾 6000 亿元人民币，约 900 亿美元，DeepSeek 未回应置评请求，估值与时间表均未敲定。值得注意：两个月内估值目标近乎翻三倍，考验的不只是模型能力，还有这家以低价著称的公司如何向公开市场解释收入。",
+        "source": "CNBC TV18",
+        "heat": "路透社独家报道；10 月估值约 900 亿美元",
+        "url": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm"
+      },
+      {
+        "headline": "谷歌 Gemini 智能体全球扩张，minis 有了自己的邮箱",
+        "summary": "谷歌 12 月 9 日把 10 月向部分客户开放的企业版 Gemini 智能体扩展到全球，接入 Google Workspace、Gmail 以及 Slack、Microsoft 365、Jira 等外部工具，并推出可无代码定制的专用智能体 minis，团队版拥有独立的企业邮箱、日历与存储；管理员现可选用 Anthropic 的 Claude Opus 5.5 与 Sonnet 5.5，OpenAI 模型将于下周进入预览。值得注意：智能体第一次以同事的身份进入组织通讯录，权限与责任的划界将比模型能力更先被企业追问。",
+        "source": "PYMNTS",
+        "heat": "12 月 9 日全球扩张；团队 minis 有独立邮箱",
+        "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/"
+      },
+      {
+        "headline": "共和党参议员霍利提案暂停新建 AI 数据中心一年",
+        "summary": "密苏里州共和党参议员乔什·霍利 12 月 9 日提出《AI 数据中心暂停法案》，拟对新建与升级 AI 数据中心实施一年暂停，除非项目满足五项条件，包括保证居民水电费不涨、公开财务激励、听取社区意见、禁用保密协议，以及征地按市价 150% 补偿；其办公室称他是首位呼吁暂停的共和党参议员。值得注意：数据中心的争议已从地方选址升到联邦立法，且这次喊停的声音来自通常支持扩建的一方。",
+        "source": "TechCrunch",
+        "heat": "首位提出暂停的共和党参议员；征地补偿 150%",
+        "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+      },
+      {
+        "headline": "Meta 开源通用大脑模型，一个编码器读五种脑信号",
+        "summary": "Meta FAIR 在 GitHub 发布 Universal Brain Model，用 11.3 万小时人类脑活动记录预训练，单一编码器可处理 EEG、MEG、颅内 EEG、fMRI 与 fNIRS 五种记录方式，在覆盖 74 项任务、60 个模型的 NeuralBench 上五种设备均居首；代码为 MIT 许可，四个 v0.1 权重为非商业许可，308M 参数的大版本尚未发布。值得注意：脑机接口第一次有了跨设备的基座模型，但权重不可商用，实验室与产品之间仍隔着一道许可。",
+        "source": "GitHub",
+        "heat": "HN 287 分、174 条评论；12 月 10 日登顶首页",
+        "url": "https://github.com/facebookresearch/universal-brain",
+        "discuss": "https://news.ycombinator.com/item?id=50832741"
+      },
+      {
+        "headline": "为智能体做搜索的 Exa 融资 5 亿美元，估值 70 亿",
+        "summary": "Exa Labs 12 月 9 日宣布完成 5 亿美元 D 轮融资，Menlo Ventures 领投，公司估值 70 亿美元；七个月前其 C 轮融资 2.5 亿美元、估值 22 亿美元，Exa 为 AI 智能体而非人类用户构建搜索与网页索引，客户包括 Factory、Legora 与 Lovable 等。值得注意：当读者从人变成智能体，搜索的生意也在被重新定价，七个月三倍的估值就是这张价签。",
+        "source": "TechCrunch",
+        "heat": "七个月估值涨至三倍；D 轮 5 亿美元",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/"
+      },
+      {
+        "headline": "ChatGPT 新增暴力干预：警告、终止对话、暂停账号",
+        "summary": "OpenAI 12 月 9 日宣布与暴力预防组织 Moonshot 合作，为 ChatGPT 引入分级干预：用户表现出持续的暴力执念时先收到对话内警告，引发他人安全担忧的对话会被终止并不可再访问，跨对话重复出现则暂停账号 24 小时，最严重情形仍可永久停用；OpenAI 称回溯测试中约 60% 需专家复核的账号本可更早被干预。值得注意：聊天机器人的安全边界正从拒绝单句请求，前移到对整段关系走向的判断。",
+        "source": "Business Today",
+        "heat": "12 月 9 日宣布；回溯中约 60% 可更早干预",
+        "url": "https://www.businesstoday.in/amp/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10"
+      },
+      {
+        "headline": "Anthropic：模型的坏习惯有一部分来自预训练数据",
+        "summary": "Anthropic 对齐科学团队 12 月 9 日发文称，一些失准行为源于预训练文本，常规后训练并不能可靠清除；研究规模模型中过滤约 3% 的预训练 token 后，被标记的失准输出从 1% 至 2% 降至 0.3% 至 0.9%，而最强的未过滤生产基座模型在刻意诱发的测试中标记率约 25%，团队建议过滤九类高风险文本。值得注意：安全训练的起点被推回数据本身，读过什么，正在成为模型行为的一部分解释。",
+        "source": "Anthropic Alignment Science",
+        "heat": "过滤 3% token 后标记率约减半以上",
+        "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+      }
+    ]
+  },
+  "tech": {
+    "title": "互联网换锁，平台各自收紧",
+    "overview": "Cloudflare 宁可退出比利时也不执行域名封锁，苹果给证书机构 95 天弃用 P-256，互联网的信任链在同一周被两头拉紧。另一边，三星以史上最大收购押注数据中心冷却，Spotify 裁员约 400 人，丹麦的非营利社交网络两天冲过两年的用户目标。",
+    "items": [
+      {
+        "headline": "Cloudflare 将于 1 月 2 日在比利时停用 1.1.1.1",
+        "summary": "Cloudflare 12 月 10 日宣布，自 2027 年 1 月 2 日起，其公共 DNS 解析器 1.1.1.1 将不再应答比利时 IP 的查询并返回错误；布鲁塞尔商事法院应体育版权方 DAZN 等请求，要求 Cloudflare、谷歌与思科在公共解析器层面封锁涉嫌盗版的域名，违令罚金为每天 10 万欧元，Cloudflare 已上诉但罚金将在上诉审理前开始累积。值得注意：一个国家的一纸封锁令，足以让全球公共基础设施选择整国退出，写死解析器的设备将先失去网络。",
+        "source": "Cloudflare",
+        "heat": "罚金每天 10 万欧元；2027 年 1 月 2 日停用",
+        "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+      },
+      {
+        "headline": "苹果给证书机构 95 天，弃用 P-256 密钥",
+        "summary": "苹果 12 月 10 日发布根证书计划政策 2.1 版，要求证书机构立即停止签发使用 ECDSA P-256 密钥的下级证书，2027 年 1 月 15 日起不得用 P-256 密钥签发网站证书，3 月 15 日起将封锁其根计划中所有带 P-256 密钥的证书机构证书，窗口约 95 天，与 Chrome、Edge 的同日截止对齐。值得注意：换锁的时间表已经排到天，赶不上的机构不是被警告，而是直接在 iPhone 与 Mac 上失效。",
+        "source": "Wccftech",
+        "heat": "95 天窗口；2027 年 3 月 15 日全面封锁",
+        "url": "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/"
+      },
+      {
+        "headline": "三星 145 亿美元收购冷却商 Modexus，史上最大一笔",
+        "summary": "三星电子 12 月 9 日宣布以约 145 亿美元收购美国数据中心冷却系统制造商 Modexus Solutions，每股现金 267.35 美元，这是三星史上最大收购，超过 2017 年 80 亿美元收购哈曼，交易预计 2027 年年中完成，仍待股东与监管批准；Modexus 将作为独立子公司继续由现管理层运营。值得注意：卖内存的公司开始卖空调，AI 竞赛的瓶颈正在从算力蔓延到把热量带走的能力。",
+        "source": "Nikkei Asia",
+        "heat": "三星史上最大收购；每股 267.35 美元",
+        "url": "https://asia.nikkei.com/business/business-deals/samsung-electronics-to-buy-us-modexus-solutions-for-14.5-billion"
+      },
+      {
+        "headline": "Spotify 裁员约 400 人，另有 250 个岗位待定",
+        "summary": "Spotify 两位联席首席执行官 12 月 9 日在致员工信中宣布重组，裁减约 5% 的全球员工、约 400 人，并提议关闭荷兰办公室、缩减德国工程团队，相关调整 2027 年可能再影响约 250 个岗位；公司向美国证券交易委员会申报的重组费用为 4700 万至 5300 万美元，三季度月活用户为 7.88 亿。值得注意：用户规模创纪录与裁员发生在同一季度，流媒体的增长故事正在被效率叙事接管。",
+        "source": "Business Standard",
+        "heat": "裁员约 5%；三季度月活 7.88 亿",
+        "url": "https://www.business-standard.com/world-news/spotify-to-cut-400-jobs-globally-250-more-roles-could-be-affected-in-2027-126121000360_1.html"
+      },
+      {
+        "headline": "丹麦非营利社交网络 Theta 两天用户达 8.6 万",
+        "summary": "丹麦非营利社交网络 Theta 上线两天后用户达 8.6 万，运营方 Os & Data 随后给出的数字为 9.8 万，均超过其原定 2028 年底 5 万用户的目标；该平台由合作社运营、八家丹麦基金会资助，主打社群、活动与私信，无广告，正式发布会定于 12 月 11 日在哥本哈根举行，数字为注册账号且未经独立审计。值得注意：两天冲过两年目标说明对替代品的渴望真实存在，但注册之后留不留得住人，才是这场实验的正题。",
+        "source": "NordiskPost",
+        "heat": "两天 8.6 万用户；原定目标为 2028 年底 5 万",
+        "url": "https://www.nordiskpost.com/2026/12/10/danish-social-network-theta-86000-users/"
+      },
+      {
+        "headline": "谷歌量子计算机将进驻 MIT 校园，2028 年开放",
+        "summary": "谷歌与麻省理工学院 12 月 9 日宣布多年期商业协议，MIT 将购买谷歌量子 AI 系统的专用本地访问权，由谷歌在 MIT 新建的量子系统实验室内部署、运营与维护，2027 年开始安装，预计 2028 年实验室开放时供研究人员使用，财务条款未披露；这是谷歌首个商业本地部署，也是 MIT 首次引入外部量子计算机。值得注意：量子计算机第一次以商品的形态走出厂商实验室，买家买的不是机器，而是持续的访问与运维。",
+        "source": "Channel News Asia",
+        "heat": "谷歌首个商业本地部署；2028 年开放使用",
+        "url": "https://www.channelnewsasia.com/business/google-install-quantum-computer-mit-in-first-premises-deployment-6654066"
+      },
+      {
+        "headline": "罗曼望远镜首批图像公布，最大一幅逾百亿像素",
+        "summary": "NASA 公布南希·格蕾丝·罗曼空间望远镜的首批七幅图像，最大一幅逾 100 亿像素，其中银河系中心拼接图包含约 3 亿颗恒星，船底座星云图像覆盖约 1.9 万平方光年；望远镜 8 月 30 日发射、位于日地第二拉格朗日点，完整科学运行预计 2027 年 1 月 1 日前开始。值得注意：罗曼的本事不在看得更深，而在一次看得更宽，天空正在从照片变成数据集。",
+        "source": "Physics World",
+        "heat": "首批七幅图像；最大逾 100 亿像素",
+        "url": "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/"
+      },
+      {
+        "headline": "YouTube 开始接受 iPhone 与 Vision Pro 空间视频",
+        "summary": "YouTube 更新了 3D 视频上传帮助页，确认支持 .mov 或 .mp4 格式的 MV-HEVC 视频，包括 iPhone 与 Apple Vision Pro 拍摄的空间视频，无需再转换格式；空间效果可在 Vision Pro 的 YouTube 应用中观看，在 iPhone、iPad、Mac 等设备上为 2D 播放，上传上限仍为 8K，该变化由 Reddit 用户率先发现。值得注意：空间视频此前困在苹果自己的相册里，如今有了最大的公开出口，拍的人才可能多起来。",
+        "source": "MacRumors",
+        "heat": "Reddit 用户率先发现；上传上限仍为 8K",
+        "url": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/"
+      }
+    ]
+  },
+  "threads": [
+    {
+      "title": "AI 的账单开始有人逐项追问",
+      "why": "霍利的暂停法案追问的是居民电费，三星的收购押注的是冷却成本，DeepSeek 的估值目标追问的则是收入如何支撑；三件事合起来说明，AI 的成本不再只是实验室内部的数字，而是被立法者、收购方与公开市场逐项核对。",
+      "evidence": [
+        {
+          "id": "itm-ai-4",
+          "src": "AI 与 Agent 圈",
+          "t": "共和党参议员霍利提案暂停新建 AI 数据中心一年"
+        },
+        {
+          "id": "itm-tech-3",
+          "src": "全网科技",
+          "t": "三星 145 亿美元收购冷却商 Modexus，史上最大一笔"
+        },
+        {
+          "id": "itm-ai-2",
+          "src": "AI 与 Agent 圈",
+          "t": "DeepSeek 传拟以约 2500 亿美元估值赴上海上市"
+        }
+      ]
+    },
+    {
+      "title": "规则写进产品，边界划在事前",
+      "why": "苹果用 95 天期限重写证书信任链，OpenAI 把干预前移到对话走向，Anthropic 则把对齐问题追溯到预训练数据；三者的共同点是都不再等出事后补救，而是把边界写进系统运行之前。",
+      "evidence": [
+        {
+          "id": "itm-tech-2",
+          "src": "全网科技",
+          "t": "苹果给证书机构 95 天，弃用 P-256 密钥"
+        },
+        {
+          "id": "itm-ai-7",
+          "src": "AI 与 Agent 圈",
+          "t": "ChatGPT 新增暴力干预：警告、终止对话、暂停账号"
+        },
+        {
+          "id": "itm-ai-8",
+          "src": "AI 与 Agent 圈",
+          "t": "Anthropic：模型的坏习惯有一部分来自预训练数据"
+        }
+      ]
+    },
+    {
+      "title": "新入口先解决分发，再谈体验",
+      "why": "谷歌的 minis 以同事身份进入企业通讯录，Theta 用社群功能承接离开 Facebook 的人，YouTube 为空间视频打开公开出口；三件事都在说明，新形态能否成立，先取决于有没有一个现成的入口让人抵达。",
+      "evidence": [
+        {
+          "id": "itm-ai-3",
+          "src": "AI 与 Agent 圈",
+          "t": "谷歌 Gemini 智能体全球扩张，minis 有了自己的邮箱"
+        },
+        {
+          "id": "itm-tech-5",
+          "src": "全网科技",
+          "t": "丹麦非营利社交网络 Theta 两天用户达 8.6 万"
+        },
+        {
+          "id": "itm-tech-8",
+          "src": "全网科技",
+          "t": "YouTube 开始接受 iPhone 与 Vision Pro 空间视频"
+        }
+      ]
+    }
+  ],
+  "editor_note": "封面给了一个人，账单却要所有人来付。"
+}

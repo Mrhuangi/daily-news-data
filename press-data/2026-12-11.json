@@ -1,0 +1,241 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "乌克兰袭击俄罗斯塔甘罗格市，致 14 人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+    "summary": "乌克兰对俄罗斯城市塔甘罗格的袭击造成 14 人死亡，当地官员如是说。周三的袭击之后，仍有 9 人下落不明，搜救仍在进行。",
+    "pub": "Thu, 10 Dec 2026 19:23:11 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg"
+   },
+   {
+    "headline": "AI 公司要求澳大利亚修改版权法，艺术家表示反对",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "summary": "AI 公司希望澳大利亚修改版权法律，艺术家担心这会削弱版权保护。反对者警告，相关变化可能让该国在创作者眼中成为异类。",
+    "pub": "Thu, 10 Dec 2026 19:28:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg"
+   },
+   {
+    "headline": "加拿大悄然组建首个外国情报机构，卡尼证实",
+    "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+    "summary": "加拿大总理卡尼表示，该国一直在悄然组建首个外国情报机构。加拿大是七国集团中唯一没有类似中情局或军情六处机构的国家，此前依赖盟友情报。",
+    "pub": "Thu, 10 Dec 2026 18:01:01 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg"
+   },
+   {
+    "headline": "FBI 局长帕特尔未宣布访问俄罗斯，美方证实",
+    "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+    "summary": "美国司法部长布兰奇证实，联邦调查局局长卡什·帕特尔未宣布地访问了俄罗斯。此前一架美国飞机出现在莫斯科，引发外界猜测。",
+    "pub": "Thu, 10 Dec 2026 11:20:41 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d538/live/f47af690-f47b-11f1-a84a-317f12e8f123.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "《美国派》歌手唐·麦克莱恩去世，享年 81 岁",
+    "url": "https://www.cnn.com/2026/12/10/entertainment/don-mclean-death?cid=external-feeds_iluminar_meta",
+    "summary": "歌手唐·麦克莱恩去世，享年 81 岁，他的代表作《美国派》广为人知。这首歌以音乐消亡之日为意象，成为几代人的怀旧象征。",
+    "pub": "Thu, 10 Dec 2026 21:37:35 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1396965896.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "联邦大麻 THC 禁令冲击小企业，店主称一夜成罪犯",
+    "url": "https://www.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses?cid=external-feeds_iluminar_meta",
+    "summary": "联邦对大麻中 THC 的禁令正在冲击小企业，经营者称自己仿佛一夜之间成了罪犯。新规收紧了大麻的定义，相关产品面临联邦层面的违法风险。",
+    "pub": "Thu, 10 Dec 2026 23:10:03 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1244656768.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "司法部起诉 UFC 选手，涉嫌收受贿赂打假赛",
+    "url": "https://www.cnn.com/2026/12/10/politics/justice-department-ufc-fighters-bribes-charges?cid=external-feeds_iluminar_meta",
+    "summary": "美国司法部起诉多名 UFC 选手，指控他们同意收受贿赂操纵比赛结果。案件涉及以非公开信息下注，涉案金额达数十万美元。",
+    "pub": "Thu, 10 Dec 2026 19:19:45 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2281307211.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "特朗普为何盯上美国律师协会",
+    "url": "https://www.cnn.com/2026/12/10/politics/trump-american-bar-association?cid=external-feeds_iluminar_meta",
+    "summary": "特朗普政府剥夺了美国律师协会长期以来认证法学院的权力，称其多次违反联邦规定。此举被视为特朗普与法律界长期对峙的最新一步。",
+    "pub": "Thu, 10 Dec 2026 19:26:36 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308579859.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "黄仁勋闭门听证改口，称犯下严重个人错误",
+    "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress?cid=external-feeds_iluminar_meta",
+    "summary": "英伟达首席执行官黄仁勋在闭门听证中语气转变，称自己犯下严重个人错误。他还提出改革海外业务，以遏制芯片走私问题。",
+    "pub": "Thu, 10 Dec 2026 18:45:02 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26344804182105.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "微软发布紧急修复，堵住正被利用的严重漏洞",
+    "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/",
+    "summary": "微软发布紧急安全更新，修复其网络服务器软件中一个正被攻击者积极利用的严重漏洞。该漏洞可能让攻击者绕过访问限制、窃取敏感数据或远程控制服务器。",
+    "pub": "Thu, 10 Dec 2026 20:55:51 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国 2027 财年前两个月赤字达 5870 亿美元",
+    "url": "https://www.reuters.com/markets/us/us-racks-up-587-billion-deficit-first-two-months-fiscal-2027-2026-12-10/",
+    "summary": "美国政府 11 月预算赤字为 1830 亿美元，2027 财年前两个月累计赤字达 5870 亿美元。财政部称，关税收入大幅下降而支出增长，赤字同比扩大 28%。",
+    "pub": "Thu, 10 Dec 2026 20:51:39 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美空军软件平台发现中国代码后被限制使用",
+    "url": "https://www.reuters.com/technology/air-force-locks-down-software-delivery-platform-after-discovery-of-chinese-code-2026-12-10/",
+    "summary": "美国空军在其旗舰软件交付平台中发现中国制造的代码后，限制了该平台的使用。据知情人士透露，这些代码潜藏在部分已审核程序之中。",
+    "pub": "Thu, 10 Dec 2026 19:00:09 GMT",
+    "image": ""
+   },
+   {
+    "headline": "外国对手入侵美国网络司令部两个网络",
+    "url": "https://www.reuters.com/world/foreign-adversary-hacked-two-us-cyber-command-networks-nbc-reports-2026-12-10/",
+    "summary": "据 NBC 报道，一个外国对手近日入侵了美国网络司令部的网络。受影响的是该司令部用于内部用途的两个网络，消息引述知情人士。",
+    "pub": "Thu, 10 Dec 2026 17:49:33 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普签署行政令，推动按成人标准起诉暴力犯罪未成年人",
+    "url": "https://www.reuters.com/legal/government/trump-seeks-adult-prosecution-minors-violent-crimes-new-executive-order-2026-12-10/",
+    "summary": "特朗普签署行政令，寻求与各州合作打击暴力犯罪，包括推动立法改革。改革内容包括，对犯下严重暴力罪行的未成年人按成人标准起诉。",
+    "pub": "Thu, 10 Dec 2026 17:43:27 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "普京炫耀核力量，警告欧洲面临更大战争风险",
+    "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
+    "summary": "俄罗斯总统普京在年度新闻发布会上炫耀核力量，向乌克兰的欧洲盟友发出警告。他提醒欧洲，更大范围战争的风险正在上升。",
+    "pub": "Thu, 10 Dec 2026 20:40:48 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "哥伦比亚两起无人机袭击，城市成新目标",
+    "url": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html",
+    "summary": "哥伦比亚发生两起无人机袭击，显示城市正日益成为袭击目标。廉价的爆炸无人机过去多用于农村战场，如今对城镇平民的威胁上升。",
+    "pub": "Thu, 10 Dec 2026 23:40:01 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-colombia-drones-01-flpq/10int-colombia-drones-01-flpq-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "英国因遣返争议禁止向厄立特里亚人发放旅行签证",
+    "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+    "summary": "英国禁止向厄立特里亚人发放旅行签证，这是其首次对整个国家实施此类禁令。一名内阁大臣称，厄立特里亚拒绝接收被拒的寻求庇护者。",
+    "pub": "Thu, 10 Dec 2026 19:29:13 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-uk-eritrea-qbjc/10int-uk-eritrea-qbjc-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "妻子称中国在特习会前秘密审判美国地震学家",
+    "url": "https://www.nytimes.com/2026/12/10/world/asia/china-trump-north-korea-seismologist-trial.html",
+    "summary": "一名美国地震学家的妻子称，中国在特朗普与习近平会面前秘密审判了他。支持者敦促特朗普在下周会面时，向习近平提出释放他的要求。",
+    "pub": "Thu, 10 Dec 2026 12:35:38 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-china-us-seismologist-mhtl/10int-china-us-seismologist-mhtl-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "法国大屠杀幸存者吉内特·科林卡去世，享年 101 岁",
+    "url": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+    "summary": "法国著名大屠杀幸存者吉内特·科林卡去世，享年 101 岁。她曾多年不愿谈起纳粹集中营的经历，晚年开始讲述自己的故事。",
+    "pub": "Thu, 10 Dec 2026 17:19:15 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "苏丹战争中饥饿被武器化，英国大臣称是人道耻辱",
+    "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+    "summary": "英国非洲事务大臣表示，苏丹战争中饥饿已成为蓄意对付无辜平民的手段。调查报告指出，将饥饿武器化是对共同人性的冒犯。",
+    "pub": "Thu, 10 Dec 2026 12:00:27 GMT",
+    "image": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb"
+   },
+   {
+    "headline": "调查发现多家零售商将真鸵鸟羽毛标为仿制品出售",
+    "url": "https://www.theguardian.com/environment/2026/dec/10/top-retailers-sold-real-ostrich-feathers-labelled-as-fake-investigation-finds",
+    "summary": "调查发现，七家主要时尚零售商将真鸵鸟羽毛标为仿制品出售。活动人士称，羽毛拔取过程可能让鸵鸟承受痛苦，消费者却被蒙在鼓里。",
+    "pub": "Thu, 10 Dec 2026 06:00:20 GMT",
+    "image": "https://i.guim.co.uk/img/media/34de1a5bcb6cb6ffc5df5bb9a18e6650cbab8747/0_0_1385_1108/master/1385.jpg?width=140&quality=85&auto=format&fit=max&s=db58875b5621fc9d47d2d5c2b999f6bf"
+   },
+   {
+    "headline": "阿联酋被指试图欺压联合国调查员，涉苏丹武器走私",
+    "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan",
+    "summary": "卫报看到的文件显示，阿联酋曾试图欺压一名联合国调查员。该调查员曾揭露阿联酋与走私进入苏丹的武器之间的关联。",
+    "pub": "Thu, 10 Dec 2026 06:00:20 GMT",
+    "image": "https://i.guim.co.uk/img/media/08382ac6f774e305448d48c502b301256b2f0826/512_0_2562_2049/master/2562.jpg?width=140&quality=85&auto=format&fit=max&s=7c76fbd2049139d52298ac801a53fb16"
+   },
+   {
+    "headline": "靠雾取水的甲虫，教研究人员如何收集水源",
+    "url": "https://www.theguardian.com/news/2026/dec/10/meet-the-toktokkie-the-fog-basking-beetle-teaching-researchers-to-harvest-water",
+    "summary": "一种被称为托克托基的甲虫夜间靠雾水解渴，引起研究人员兴趣。科学家希望从它身上学习，在干旱环境中收集水源的方法。",
+    "pub": "Thu, 10 Dec 2026 06:00:19 GMT",
+    "image": "https://i.guim.co.uk/img/media/cbc0174f0c10125c307eef272d635cd6f20b07f2/1564_699_1647_1318/master/1647.jpg?width=140&quality=85&auto=format&fit=max&s=89c246f90a263f077e7709303021d53e"
+   },
+   {
+    "headline": "智利民众转向反对曾以压倒性优势当选的极右翼总统",
+    "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+    "summary": "智利总统卡斯特的支持率大幅下滑，民众对燃油价格上涨和公共支出削减感到愤怒。他曾在选举中以压倒性优势获胜，如今面临民意反转。",
+    "pub": "Thu, 10 Dec 2026 11:00:26 GMT",
+    "image": "https://i.guim.co.uk/img/media/06eee304ae03144b7510eb5531900f9c3e7edb56/52_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=ea6782209601f9ec3538f11241cab461"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "巴西在华发行熊猫债券，能否削弱美元地位",
+    "url": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
+    "summary": "巴西成为首个发行熊猫债券的拉美国家，加强了与中国的经济合作。这一举措引发讨论，人民币计价债券能否挑战美元的主导地位。",
+    "pub": "Thu, 10 Dec 2026 23:07:06 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b1b191993-1796938009.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "纳维·皮莱领取诺贝尔和平奖，捍卫加沙种族灭绝报告",
+    "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+    "summary": "纳维·皮莱在奥斯陆领取诺贝尔和平奖时，捍卫了联合国的加沙报告。该报告受到美国和以色列批评，她在颁奖仪式上予以回击。",
+    "pub": "Thu, 10 Dec 2026 22:04:32 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b198a23-1796835875.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "美国穆斯林团体要求联邦调查清真寺威胁邮件",
+    "url": "https://www.aljazeera.com/news/2026/12/10/us-muslim-group-demands-federal-probe-after-emailed-threats-sent-to-mosques?traffic_source=rss",
+    "summary": "美国一个穆斯林团体要求联邦政府调查针对清真寺的威胁邮件。十多座伊斯兰中心在多州收到同步威胁后，已进入高度戒备。",
+    "pub": "Thu, 10 Dec 2026 21:36:58 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1aeffa-1796927482.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "尽管以色列持续入侵，美国仍终止黎巴嫩临时合法身份",
+    "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+    "summary": "美国终止了黎巴嫩公民的临时保护身份，尽管以色列的入侵仍在持续。特朗普政府此举，结束了允许黎巴嫩人在美居留的安排。",
+    "pub": "Thu, 10 Dec 2026 21:23:28 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1b047604cb-1796932726.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "辛达罗夫击败古凯什，成为世界国际象棋冠军",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+    "summary": "乌兹别克斯坦特级大师贾沃希尔·辛达罗夫击败印度的古凯什·多马拉朱。凭借这场胜利，他成为新的世界国际象棋冠军。",
+    "pub": "Thu, 10 Dec 2026 20:42:20 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796935264.jpg?resize=1620%2C1080&quality=80"
+   }
+  ]
+ }
+]
