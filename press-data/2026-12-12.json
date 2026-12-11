@@ -1,0 +1,295 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "泽连斯基谴责俄军袭击巴士，乌克兰多地袭击致 29 人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "summary": "乌克兰一座城市的巴士遭袭，至少 25 人死亡；此前三名乌克兰高级军方人物在基辅的汽车爆炸中丧生。泽连斯基谴责俄军对巴士的袭击，称其疯狂。",
+    "pub": "Fri, 11 Dec 2026 22:21:56 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg"
+   },
+   {
+    "headline": "乌克兰与俄罗斯均表态支持特朗普推动的圣诞新年停火",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+    "summary": "普京与泽连斯基分别与特朗普通话，讨论计划中的换俘与停火提议。乌俄双方均对圣诞与新年期间的停火安排表示支持。",
+    "pub": "Fri, 11 Dec 2026 22:08:16 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg"
+   },
+   {
+    "headline": "哈里、梅根与多名前首相护照疑在数据泄露中曝光",
+    "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "summary": "处于泄露事件中心的安全研究者称，他发现六国移民系统存在漏洞，可访问数以百万计的护照与签证。哈里、梅根及多名前首相的护照据报也在曝光之列。",
+    "pub": "Fri, 11 Dec 2026 20:56:01 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
+   },
+   {
+    "headline": "特朗普祝贺以色列新总理艾森科特，内塔尼亚胡誓言继续战斗",
+    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "summary": "以色列新政府就职、内塔尼亚胡被取代后，美国总统邀请加迪·艾森科特访问白宫。内塔尼亚胡则表示将继续战斗，不接受就此退场。",
+    "pub": "Fri, 11 Dec 2026 11:40:39 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg"
+   },
+   {
+    "headline": "气旋袭击马尔代夫，此前已在斯里兰卡引发洪水",
+    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "summary": "气旋卡尼逼近之际，马尔代夫已宣布全国灾难状态。此前这场气旋已在斯里兰卡触发洪水，马尔代夫正为强风与暴雨做准备。",
+    "pub": "Fri, 11 Dec 2026 17:03:26 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86db/live/00417380-f50f-11f1-bf2b-fbca60bc3727.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "研究称中文黑客用 AI 数小时攻破 80 个美国政府网站",
+    "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites?cid=external-feeds_iluminar_meta",
+    "summary": "研究人员称，讲中文的黑客利用 AI 工具，在数小时内攻破 80 多个美国政府网站。受影响对象包括联邦机构、法院以及州与市级政府部门，政府防御面临压力。",
+    "pub": "Fri, 11 Dec 2026 22:31:20 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1249029712.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "最高法院将裁定特朗普的首席检察官能否未经参议院确认任职",
+    "url": "https://www.cnn.com/2026/12/11/politics/supreme-court-prosecutors-trump-senate-confirmation-us-attorneys?cid=external-feeds_iluminar_meta",
+    "summary": "最高法院同意审查特朗普政府绕过参议院确认、安插代理联邦检察官的做法。此案可能对今后政府高级职位的填补方式产生广泛影响。",
+    "pub": "Fri, 11 Dec 2026 21:06:49 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26335007677300.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "密尔沃基伊斯兰中心发生枪击，至少 1 人死亡",
+    "url": "https://www.cnn.com/2026/12/11/us/milwaukee-police-islamic-center-shooting-report?cid=external-feeds_iluminar_meta",
+    "summary": "警方周五赶赴密尔沃基一处伊斯兰中心的枪击现场，市长办公室称可能有多名受害者。美联社报道至少 1 名受害者死亡，枪手已被拘留。",
+    "pub": "Fri, 11 Dec 2026 20:05:51 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/screenshot-2026-12-11-at-3-18-17-pm.png?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "数月争议后，美国疾控中心修正麻疹死亡总数",
+    "url": "https://www.cnn.com/2026/12/11/health/cdc-measles-death-count?cid=external-feeds_iluminar_meta",
+    "summary": "美国疾控中心更新麻疹数据，报告 2026 年病例超过 7800 例、麻疹相关死亡 17 例。此举结束了联邦与州领导层之间数月来关于如何统计死亡人数的争执。",
+    "pub": "Fri, 11 Dec 2026 18:49:41 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2025-08-27t224947z-1764728980-rc2wfgara0hk-rtrmadp-3-usa-health-cdc.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "Netflix 击败福克斯，拿下 2030 与 2034 年世界杯美国转播权",
+    "url": "https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights?cid=external-feeds_iluminar_meta",
+    "summary": "Netflix 拿下 2030 与 2034 年男足世界杯的美国电视转播权，标志着赛事分发方式的重大转变。协议尚未正式宣布，福克斯称已获国际足联通知落选。",
+    "pub": "Fri, 11 Dec 2026 17:40:34 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2281452343-20261211173617754.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "德勤称美国员工薪酬数据受网络安全事件影响",
+    "url": "https://www.reuters.com/technology/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-2026-12-11/",
+    "summary": "德勤周五表示，其美国业务发生涉及员工薪酬记录个人信息的网络安全事件。公司称没有客户或客户系统受到影响，并已向执法部门报告。",
+    "pub": "Fri, 11 Dec 2026 22:08:28 GMT",
+    "image": ""
+   },
+   {
+    "headline": "巴勒斯坦篮球运动员在以军加沙空袭中丧生，至少 10 人死亡",
+    "url": "https://www.reuters.com/world/middle-east/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza-2026-12-11/",
+    "summary": "巴勒斯坦卫生官员称，以军周五在加沙地带多起空袭中造成至少 10 人死亡，死者包括一名巴勒斯坦国家篮球队球员。医护人员称，他在加沙中部的迈加齐难民营遇袭身亡。",
+    "pub": "Fri, 11 Dec 2026 22:09:11 GMT",
+    "image": ""
+   },
+   {
+    "headline": "瑞安航空称第三方支付服务商数据泄露波及约 50 万客户",
+    "url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
+    "summary": "瑞安航空周五表示，一家第三方支付服务提供商发生数据泄露，影响约 50 万名客户的个人数据。泄露源头在外部服务商，而非航空公司自身系统。",
+    "pub": "Fri, 11 Dec 2026 19:18:59 GMT",
+    "image": ""
+   },
+   {
+    "headline": "拨款法案或让特朗普掌控美国版权局，利好 AI 公司",
+    "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+    "summary": "美国国会正在加急推进的政府拨款法案中，一项条款可能为更亲 AI 的版权政策铺路。该条款将赋予总统任命版权局局长的权力，使特朗普得以更换现任局长。",
+    "pub": "Fri, 11 Dec 2026 22:09:29 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国民主党人要求毕马威提供特朗普政府与委内瑞拉石油资金记录",
+    "url": "https://www.reuters.com/business/energy/us-democrats-seek-kpmg-records-trump-administration-venezuela-oil-funds-2026-12-11/",
+    "summary": "美国参议院民主党人周五表示，已要求毕马威提供特朗普政府设立账户的详细记录。该账户处理委内瑞拉的石油收入，毕马威自 4 月起担任其财务监督与顾问。",
+    "pub": "Fri, 11 Dec 2026 21:15:14 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "上诉法院裁定五角大楼不得惩罚参议员凯利",
+    "url": "https://apnews.com/article/pentagon-senator-hegseth-4c7bd35654b515da25f87e9050306ea4",
+    "summary": "联邦上诉法院以分歧裁定，国防部长赫格塞思无权惩罚民主党参议员马克·凯利。凯利是退役海军上校，曾参与呼吁军人拒绝非法命令的视频。",
+    "pub": "Fri, 11 Dec 2026 21:07:58 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/28589d05687a4477340a62a62deb84bf64cd0839/_xlarge.jpeg"
+   },
+   {
+    "headline": "油价下跌与 AI 股企稳，华尔街止住全球抛售",
+    "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+    "summary": "周五美股在前一天抛售后站稳，油价回落带来支撑。与人工智能建设相关的股票趋于稳定，至少暂时止住了全球市场的跌势。",
+    "pub": "Fri, 11 Dec 2026 18:51:49 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/cd65b266c7dd1904325ec714e899395287eb2e37/_large.jpeg"
+   },
+   {
+    "headline": "马里兰州成首个因针对政府机构的网络攻击宣布紧急状态的州",
+    "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292",
+    "summary": "马里兰州州长摩尔周五因网络攻击宣布紧急状态，攻击导致美国多州政府门户网站关闭。受影响的包括失业救济系统等面向公众的在线服务。",
+    "pub": "Fri, 11 Dec 2026 19:44:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/9ca5d175876183a5076733ac894b75048bdf172b/_large.webp"
+   },
+   {
+    "headline": "美联储理事库克称白宫听证会是埋伏，拒绝出席",
+    "url": "https://apnews.com/article/trump-cook-federal-reserve-0b581df281c3cff9ceb78857a88be5a9",
+    "summary": "美联储理事丽莎·库克的律师周五表示，下周白宫就针对她的指控举行的听证会看似一场埋伏。律师称该听证会可能为刑事起诉铺路，库克不会出席。",
+    "pub": "Fri, 11 Dec 2026 18:46:05 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/0b1b7dfed4f450f2714d04f440465fc313ce15f0/_xlarge.jpeg"
+   },
+   {
+    "headline": "民主党人以可负担性竞选，能在多大程度上压低生活成本",
+    "url": "https://apnews.com/article/democrats-affordability-prices-inflation-trump-1257f9c6c0e3fc17e9317f789e667fdf",
+    "summary": "民主党人正重返国会权力中心，此前他们承诺解决可负担性问题。但联邦政府能为降低成本做多少，仍面临现实限制，选民期待有待检验。",
+    "pub": "Fri, 11 Dec 2026 05:03:05 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/94d0f4f7c0576aaba49c4b2f60d30e1af46df66e/_xlarge.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "白宫为特朗普在自家高尔夫俱乐部举办 G20 辩护",
+    "url": "https://www.barrons.com/articles/white-house-defends-trump-hosting-g20-at-his-golf-club-cb9aa8d3",
+    "summary": "白宫周五为特朗普决定在迈阿密自家高尔夫俱乐部举办 G20 峰会辩护。白宫表示，美国总统不会从这一安排中获利，回应外界的利益冲突质疑。",
+    "pub": "Fri, 11 Dec 2026 15:33:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/c50263ebb5ebdcb20d8424d7c9bca7962d72527e/_large.jpeg"
+   },
+   {
+    "headline": "女足世界杯抽签，美国与老对手瑞典同组",
+    "url": "https://www.barrons.com/articles/usa-draw-rivals-sweden-in-women-s-world-cup-d2748027",
+    "summary": "美国队将在 2027 年巴西女足世界杯首轮迎战老对手瑞典。赛事最终抽签周五完成，各队小组对手就此确定。",
+    "pub": "Fri, 11 Dec 2026 12:32:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/69d0cd369a858bd10c825b5db5662ce666fb697a/_large.jpeg"
+   },
+   {
+    "headline": "美国众议院通过两党农业法案，食品援助获喘息",
+    "url": "https://www.barrons.com/articles/us-house-passes-bipartisan-farm-bill-with-food-aid-reprieve-7c6602a4",
+    "summary": "美国众议院周五以压倒性票数通过两党农业法案，将农业项目延长五年。法案同时为食品援助提供喘息空间，缓解相关项目的削减压力。",
+    "pub": "Fri, 11 Dec 2026 12:31:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/8db72559f0ecb264909310fc1ad1763859b291b4/_large.jpeg"
+   },
+   {
+    "headline": "墨西哥农民阻挡贩毒集团通往大海的道路",
+    "url": "https://www.barrons.com/articles/the-mexican-farmers-barring-a-cartel-s-path-to-the-sea-d50b3a30",
+    "summary": "在墨西哥山区，仅凭霰弹枪或小口径步枪的农民正抵抗一个残暴贩毒集团的扩张。该集团试图打通一条通往大海的路径，农民则守在沿途村庄。",
+    "pub": "Fri, 11 Dec 2026 12:12:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/8c8b5ee62c6d42ffd69f72022e0a32ac76a4f7bb/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "特朗普政府加大施压，要求古巴领导层流亡",
+    "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html",
+    "summary": "特朗普政府正加大对古巴领导层的压力，要求其选择流亡。这一计划似乎遇到阻力，古巴领导人怀疑美国真的会兑现入侵威胁。",
+    "pub": "Fri, 11 Dec 2026 16:44:01 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw/10dc-cuba-intel-qmbw-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "加拿大出资让车企工厂停产待命，留住工人等特朗普离任",
+    "url": "https://www.nytimes.com/2026/12/11/world/canada/autos-trade-tariffs-stellantis.html",
+    "summary": "加拿大联邦与安大略省政府将向 Stellantis 提供数亿加元，让一座工厂及其工人在未来三年闲置待命。此举意在贸易关税压力下保住产能与就业。",
+    "pub": "Fri, 11 Dec 2026 18:38:08 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-autos-tgfb/11int-canada-autos-tgfb-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "以色列新政府誓言恢复遏制定居者暴力的关键工具",
+    "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+    "summary": "以色列国防部长表示，将恢复军方对约旦河西岸极端定居者实施行政拘留的能力。新政府称此举旨在遏制定居者暴力，是其上台后的政策转向之一。",
+    "pub": "Fri, 11 Dec 2026 19:06:06 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11israel-politics-bjtq/11israel-politics-bjtq-mediumSquareAt3X-v2.jpg"
+   },
+   {
+    "headline": "乌克兰前陆军司令称西方尚未准备好应对俄罗斯的危险",
+    "url": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+    "summary": "乌克兰前陆军司令瑟尔斯基在被解职后的首次采访之一中警告，盟友在加强自身防御方面做得不够。他认为西方尚未准备好应对来自俄罗斯的危险。",
+    "pub": "Fri, 11 Dec 2026 10:14:19 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-ukraine-syrskyi-01-gwjh/10int-ukraine-syrskyi-01-gwjh-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "印度总理莫迪访问加拿大与美国，有哪些看点",
+    "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
+    "summary": "印度总理纳伦德拉·莫迪此行旨在缓和印度与两个西方重要盟友之间的紧张关系。访问横跨加拿大与美国，外交修复是主要议题。",
+    "pub": "Fri, 11 Dec 2026 20:48:57 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-modi-canada-U.S.-vcmj/11int-modi-canada-U.S.-vcmj-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "厄立特里亚谴责英国签证禁令，遣返争端升级",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+    "summary": "英国内政部禁止所有厄立特里亚访客入境，此前厄方拒绝接收被拒的寻求庇护者。厄立特里亚谴责英国暂停向其公民发放签证的决定。",
+    "pub": "Fri, 11 Dec 2026 11:48:18 GMT",
+    "image": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/435_0_4669_3734/master/4669.jpg?width=140&quality=85&auto=format&fit=max&s=0f5fd5c7cb529ec922d45f652e7d7890"
+   },
+   {
+    "headline": "美国在扣押马杜罗后向委内瑞拉运送逾 5 亿美元现金",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+    "summary": "据报道，美国政府 7 月至 9 月间向委内瑞拉中央银行运送了逾 5 亿美元现金，资金据称以飞机运输。这笔钱来自美国接管财务管理后的委内瑞拉石油销售。",
+    "pub": "Fri, 11 Dec 2026 12:00:06 GMT",
+    "image": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df"
+   },
+   {
+    "headline": "哥伦比亚总统称空袭营地打死 20 名 Farc 异见分子",
+    "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "summary": "哥伦比亚总统德拉埃斯普列利亚称，一次毁灭性政府空袭打死了 20 名 Farc 异见分子。袭击发生前一天，他刚躲过一起据称针对其直升机的无人机袭击。",
+    "pub": "Fri, 11 Dec 2026 06:23:16 GMT",
+    "image": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=140&quality=85&auto=format&fit=max&s=0b4c8ac79742965fd3748296f8cacdc0"
+   },
+   {
+    "headline": "戴安娜复仇裙拍卖买家揭晓，成交价 580 万美元",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+    "summary": "以 580 万美元拍下戴安娜王妃复仇裙的买家身份揭晓，是智利圣地亚哥一家时尚博物馆的馆主。他表示自己清楚所购之物的价值。",
+    "pub": "Thu, 10 Dec 2026 20:13:00 GMT",
+    "image": "https://i.guim.co.uk/img/media/9980b467e9780e8e9acd85bc3b12f71661396980/212_0_2012_1610/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=037d41dcd5fb2e30faa2643dc97ac24c"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "莫迪在加拿大集会外，锡克教抗议者要求追责",
+    "url": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
+    "summary": "印度领导人莫迪的支持者欢迎两国关系回暖之际，锡克教活动人士在集会外抗议。他们指责加拿大把贸易置于安全之上，要求就相关事件追责。",
+    "pub": "Fri, 11 Dec 2026 21:57:05 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_1106-1797021416.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "马姆达尼欢迎内塔尼亚胡下台，呼吁结束加沙种族灭绝",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
+    "summary": "纽约市长佐赫兰·马姆达尼欢迎本雅明·内塔尼亚胡卸任以色列总理。他同时呼吁结束加沙的种族灭绝，表态引发关注。",
+    "pub": "Fri, 11 Dec 2026 21:11:36 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797023461.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]

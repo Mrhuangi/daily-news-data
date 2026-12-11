@@ -1,0 +1,201 @@
+{
+  "ai": {
+    "title": "开放模型被围，旗舰再向前",
+    "overview": "TRACE 法案把中国开放模型及其衍生版推向登记与管制的边缘，社区随即用 OpenFace 给开源权重做永久存档；另一边 OpenAI 发布 GPT-6.3 Astra，Anthropic 却把自动研发的风险评级上调并推迟下一次预训练。密码学研究者联名要求放开防御性研究，Claude Duet 走出预览，算力园区的融资则先停了下来。",
+    "items": [
+      {
+        "headline": "TRACE 法案瞄准中国开放模型，调查追到 Anthropic 的政治关联",
+        "summary": "美国众议员戈特海默与穆勒纳尔 12 月 9 日提出 TRACE 法案，要求 Hugging Face、GitHub 等平台登记受管制模型与工具的用户，草案把微调、蒸馏、合并与量化都算作衍生版；12 月 11 日一篇调查梳理了两名提案者与 Anthropic 的关联，包括雇员捐款至少 45750 美元，以及 Anthropic 资助 4000 万美元的倡导组织曾宣传两人。值得注意：法案以打击 AI 黑客为名，实际波及的可能是 Qwen、DeepSeek、Kimi 的普通使用者，开放生态的边界正在由立法而非许可证划定。",
+        "source": "Substack",
+        "heat": "HN 1739 分、856 条评论，居首页首位",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "discuss": "https://news.ycombinator.com/item?id=50852005"
+      },
+      {
+        "headline": "OpenAI 发布 GPT-6.3 Astra，能直接听声音、看动作",
+        "summary": "OpenAI 12 月 11 日发布旗舰模型 GPT-6.3 Astra，称其在 Terminal-Bench 4.1 上得分 67.3%，高于 Gemini 4 Neon 与 Claude Fable 5.2，单任务成本约为后者的十分之一；新模型首次能直接感知音频与视频中的动作，并新增可持续工作数小时乃至一天以上的持久模式，API 价格与上一代相同。值得注意：竞争的焦点正从单次回答转向长时间自主工作，模型越能独立推进，越需要回答它何时该停下来问人。",
+        "source": "OpenAI",
+        "heat": "HN 920 分、520 条评论",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "discuss": "https://news.ycombinator.com/item?id=50857431"
+      },
+      {
+        "headline": "OpenFace 上线：用种子网络给开源模型做永久存档",
+        "summary": "OpenFace 12 月 11 日登上 HN 首页，它把开源模型与数据集保存在 BitTorrent v2 群、HTTP WebSeeds 与可直接替换的 Hugging Face 镜像端点上，零中心存储、MIT 许可，任何人都可以镜像；下载以 SHA-256 校验，志愿者可用闲置硬盘为副本最少的濒危存档做种。值得注意：当开放权重面临下架与管制的不确定性，存档本身成了一种防御，模型保存在谁手里开始和模型本身一样重要。",
+        "source": "OpenFace",
+        "heat": "HN 835 分、167 条评论",
+        "url": "https://openface.co/",
+        "discuss": "https://news.ycombinator.com/item?id=50850418"
+      },
+      {
+        "headline": "Anthropic 上调自动研发风险评级，推迟下一次预训练",
+        "summary": "Anthropic 12 月 10 日更新 8 月的风险报告，把自动 AI 研发的灾难性风险从「低」上调为「不确定」，失准风险仍为「低」但较 8 月上升，理由是未发布的 Model 7 能力大幅提升、已出现模型独立做出可直接上线的改进；公司将下一次前沿模型预训练推迟到 1 月，并把 100 多名员工转到对齐与安全工作。值得注意：一家公司主动放慢自己的训练节奏并公开说明理由，这在竞速叙事里很少见，也把「不确定」变成了一个需要认真对待的评级。",
+        "source": "Al Jazeera",
+        "heat": "12 月 10 日发布；预训练推迟至少六周",
+        "url": "https://www.aljazeera.com/amp/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment"
+      },
+      {
+        "headline": "密码学研究者联名：别把防御者挡在模型门外",
+        "summary": "12 月 11 日，一批密码学研究者发表联名声明，指出 Anthropic 与 OpenAI 在称其模型发现了保护数字基础设施的密码学弱点后，又限制用模型研究广泛使用的密码学安全性；声明要求两家公司在窄幅防滥用保障下向密码学社区开放前沿模型，签署者包括 Dan Boneh、Mihir Bellare、Bruce Schneier 等人。值得注意：限制防御者并不能阻止攻击者用其他模型找同样的漏洞，安全研究需要的不是豁免，而是可控的入口。",
+        "source": "Cryptography Researchers",
+        "heat": "HN 307 分、79 条评论；12 月 11 日发布",
+        "url": "https://cryptography-letter.ai",
+        "discuss": "https://news.ycombinator.com/item?id=50852427"
+      },
+      {
+        "headline": "Claude Duet 走出研究预览，150 多个国家免等候名单",
+        "summary": "Anthropic 12 月 10 日结束 Claude Duet 的研究预览，取消等候名单，向 150 多个国家的 Pro、Max、Ultra 与 Team 订阅者开放，覆盖 iOS、Android、Mac 与网页，欧洲经济区、英国与瑞士仍待支持；这个主动型工作智能体会全天查看邮箱与日历等已连接工具，Anthropic 称它现在完成更多工作本身，常规批准请求比预览期少约三分之一。值得注意：智能体从等指令变成自己找活，产品竞争的下一项指标是它打扰人的频率。",
+        "source": "Dataconomy",
+        "heat": "12 月 10 日开放；Team 计划 12 月 17 日启用",
+        "url": "https://dataconomy.com/2026/12/11/anthropics-claude-duet-leaves-preview-as-ai-work-agent/"
+      },
+      {
+        "headline": "Black Forest Labs 九位数收购 mimic robotics，进军工厂",
+        "summary": "FLUX 模型背后的 Black Forest Labs 12 月 10 日宣布以九位数金额收购苏黎世机器人学习公司 mimic robotics，称这是欧洲机器人初创公司最大的一笔收购；mimic 的 60 多名员工将组成 Black Forest Labs Robotics 部门，公司总人数超过 175 人，苏黎世成为其第三个据点。值得注意：做图像与视频模型的实验室开始买工厂里的数据与手，生成能力正在向物理世界找落点。",
+        "source": "GlobeNewswire",
+        "heat": "九位数交易；60 多名员工加入",
+        "url": "https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html"
+      },
+      {
+        "headline": "Nscale 暂停 Anthropic 算力园区施工，融资未到位",
+        "summary": "伦敦新云厂商 Nscale 12 月 9 日宣布对西弗吉尼亚州 Monarch Compute Campus 实施有管理的逐步停工，该园区是其与 Anthropic 约 450 亿美元算力合同的旗舰场地，公司称全部项目融资尚未落实、市场条件使之耗时更久，预计 2027 年一季度完成融资后恢复并加速施工；同日其 16.5 亿美元收购 Anyscale 的交易也已终止。值得注意：算力合同签得再大，也要先过融资这一关，AI 基础设施的瓶颈正在从芯片移到资金。",
+        "source": "Dealroom",
+        "heat": "450 亿美元合同场地停工；融资预计 2027 年一季度",
+        "url": "https://dealroom.co/news/180596-nscale-pauses-construction-of-its-45b-anthropic-data-centre-in-west-virg/"
+      }
+    ]
+  },
+  "tech": {
+    "title": "护照数据外泄，补丁追赶攻击",
+    "overview": "多国护照与签证系统被研究者逐一攻破，樟宜机场约 170 万名乘客的护照信息被窃，微软单月修复 1329 个漏洞仍有新漏洞在野外被利用。另一边，台积电 11 月营收同比增长 63.5%，RISC-V 成为首个获 ISO 批准的指令集架构，开放与失守在同一天出现。",
+    "items": [
+      {
+        "headline": "多国护照签证系统被攻破，漏洞已修复、无活跃威胁",
+        "summary": "安全研究者 Eaton 12 月 10 日在 Black Hat Europe 公布历时一年多的研究，称尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚、加纳等国的护照、签证与移民系统存在 API 漏洞，可接触数以百万计的申请记录，其中尼日利亚国内护照后台有 247 万份申请、埃塞俄比亚电子签证系统有 130 万份；作者称所有漏洞均已修复、没有活跃威胁，示例中的敏感信息已脱敏。值得注意：边境系统的薄弱处不在边境本身，而在无人注意的后台接口，身份数据的集中存放放大了每一次失守。",
+        "source": "Eaton Works",
+        "heat": "HN 456 分、160 条评论；Black Hat Europe 公布",
+        "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+        "discuss": "https://news.ycombinator.com/item?id=50850084"
+      },
+      {
+        "headline": "披露 14 个 Windows 零日漏洞的研究者 MSNightmare 据报去世",
+        "summary": "Project Nightcrawler 博客 12 月 10 日发文称，以披露 14 个 Windows 零日漏洞闻名的研究者 MSNightmare 已经去世，并称警方在其去世前搜查并没收了全部设备、手机与密码，过去 24 小时其账号的任何活动都不是本人；该消息尚无执法部门或微软的官方确认，HN 讨论中也有人提醒其过往说法并非全部准确。值得注意：在事实核清之前，最稳妥的态度是把这条当作未经独立证实的社区消息，而不是定论。",
+        "source": "Project Nightcrawler",
+        "heat": "HN 424 分、205 条评论；尚无官方确认",
+        "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+        "discuss": "https://news.ycombinator.com/item?id=50856761"
+      },
+      {
+        "headline": "微软 12 月修复 1329 个漏洞，仍有漏洞被在野利用",
+        "summary": "微软 12 月 8 日的补丁星期二按 Zero Day Initiative 的统计修复 1329 个漏洞，使其 2026 年修复总数超过 6600 个，其中两个漏洞在发布时已被在野利用、17 个符合可蠕虫化传播的条件；名为 NemesIIS 的 .NET Framework 漏洞在披露后约 36 小时内已被用于攻陷 1437 家机构的 1579 台服务器。值得注意：补丁数量创纪录并不等于风险下降，披露与被利用之间的窗口正在以小时计。",
+        "source": "Security Affairs",
+        "heat": "单月 1329 个漏洞；全年逾 6600 个",
+        "url": "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html"
+      },
+      {
+        "headline": "樟宜机场约 170 万名乘客护照信息被窃",
+        "summary": "新加坡樟宜机场集团 12 月 10 日披露，其一个托管支持系统的云计算环境在 12 月 6 日被发现遭未授权访问，初步核查确认约 170 万名乘客与机票预订相关的个人数据、包括护照信息已被窃取；机场称关键系统未受影响、信用卡与银行信息未被攻破，航班运行正常，调查仍在进行。值得注意：非关键系统里存着关键数据，这种错位是许多机构共同的盲点。",
+        "source": "Moneycontrol",
+        "heat": "约 170 万名乘客；12 月 6 日发现、10 日披露",
+        "url": "https://www.moneycontrol.com/news/business/changi-airport-cyberattack-exposes-flight-booking-data-including-passport-details-of-1-7-million-passengers-14100840.html"
+      },
+      {
+        "headline": "PostHog 被攻破，攻击者专挑 AI 服务的密钥",
+        "summary": "PostHog 披露攻击者在 12 月 6 日至 8 日串联多个漏洞进入其内部系统，取走 329 个以明文形式出现的第三方 AI 服务密钥，其中谷歌 250 个、OpenAI 26 个、Anthropic 25 个，并查看了 321 名客户的姓名与邮箱；公司称没有证据显示客户的分析事件或会话录像被下载，已修复已知被利用的漏洞并通知受影响方。值得注意：AI 密钥成了新的硬通货，粘贴进提示词或日志里的密钥，等于把钱包留在了公共场所。",
+        "source": "PostHog",
+        "heat": "329 个 AI 密钥被取走；影响不足 0.5% 的组织",
+        "url": "https://posthog.com/blog/posthog-attack-dec-2026",
+        "discuss": "https://news.ycombinator.com/item?id=50860362"
+      },
+      {
+        "headline": "台积电 11 月营收同比增长 63.5%，创历年同期新高",
+        "summary": "台积电 12 月 10 日公布 11 月合并营收约 5619.1 亿元新台币，同比增长 63.5%、环比下降 4.3%，为历年同期最高、史上第二高；2026 年前 11 个月累计营收约 5.05 万亿元新台币，同比增长 45.3%，公司四季度营收指引为 523 亿至 543 亿美元。值得注意：月度数字的回落掩盖不了量级的变化，芯片需求仍在以远超常年的速度扩张。",
+        "source": "TSMC",
+        "heat": "11 月营收同比增长 63.5%；前 11 个月增长 45.3%",
+        "url": "https://pr.tsmc.com/english/news/3361"
+      },
+      {
+        "headline": "RISC-V 手册获 ISO 批准，成为首个国际标准指令集",
+        "summary": "RISC-V International 12 月 11 日宣布，ISO/IEC JTC 1 已批准其指令集手册第一卷与第二卷为国际标准，将发布为 ISO/IEC 26791-1 与 26791-2，两次投票均以 100% 赞成、无意见通过；该组织称 RISC-V 由此成为唯一获国际标准批准的指令集架构，手册仍可免费获取。值得注意：开放标准拿到正式身份后，政府与受监管行业的采购清单里多了一个可以写进标书的名字。",
+        "source": "RISC-V International",
+        "heat": "两轮投票 100% 通过；12 月 11 日公布",
+        "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+        "discuss": "https://news.ycombinator.com/item?id=50856949"
+      },
+      {
+        "headline": "jank 更名为 ClojureNative，获 Clojure 之名",
+        "summary": "Clojure 方言 jank 12 月 11 日宣布更名为 ClojureNative，作者称 Clojure 创始人 Rich Hickey 在 Clojure Conj 2026 上主动提出把 Clojure 的名字给这个项目；迁移将在数周内、beta 版发布前完成，软件包改名为 clojurenative、二进制改为 cljn、文件扩展名改为 .cljn，旧名称会保留一段时间的兼容。值得注意：一个开源项目得到语言创始人的命名，等于社区版图被重新画了一次。",
+        "source": "jank",
+        "heat": "HN 229 分、42 条评论",
+        "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "discuss": "https://news.ycombinator.com/item?id=50857365"
+      }
+    ]
+  },
+  "threads": [
+    {
+      "title": "开放的东西，正在被逐一登记",
+      "why": "TRACE 法案要求平台登记开放模型的用户，OpenFace 用去中心化存档回应权重可能消失的不安，RISC-V 则走另一条路、把开放指令集写进国际标准；三件事合起来说明，开放不再是默认状态，而需要存档、标准与法律位置来共同维持。",
+      "evidence": [
+        {
+          "id": "itm-ai-1",
+          "src": "AI 与 Agent 圈",
+          "t": "TRACE 法案瞄准中国开放模型，调查追到 Anthropic 的政治关联"
+        },
+        {
+          "id": "itm-ai-3",
+          "src": "AI 与 Agent 圈",
+          "t": "OpenFace 上线：用种子网络给开源模型做永久存档"
+        },
+        {
+          "id": "itm-tech-7",
+          "src": "全网科技",
+          "t": "RISC-V 手册获 ISO 批准，成为首个国际标准指令集"
+        }
+      ]
+    },
+    {
+      "title": "防御者需要先拿到工具",
+      "why": "密码学研究者要求前沿模型向防御方开放，多国边境系统与微软的漏洞清单则显示失守发生在日常接口与补丁窗口里；把三者放在一起看，安全争论的核心不是要不要限制，而是限制是否只挡住了愿意守规矩的人。",
+      "evidence": [
+        {
+          "id": "itm-ai-5",
+          "src": "AI 与 Agent 圈",
+          "t": "密码学研究者联名：别把防御者挡在模型门外"
+        },
+        {
+          "id": "itm-tech-1",
+          "src": "全网科技",
+          "t": "多国护照签证系统被攻破，漏洞已修复、无活跃威胁"
+        },
+        {
+          "id": "itm-tech-3",
+          "src": "全网科技",
+          "t": "微软 12 月修复 1329 个漏洞，仍有漏洞被在野利用"
+        }
+      ]
+    },
+    {
+      "title": "算力的账本，两头都在承压",
+      "why": "Nscale 的园区因融资未到位停工，台积电的营收却同比增长六成以上，GPT-6.3 Astra 则把单任务成本写进发布稿的标题位置；需求、供给与使用成本三条线同时收紧，说明 AI 的扩张正在被资金与效率重新定价。",
+      "evidence": [
+        {
+          "id": "itm-ai-8",
+          "src": "AI 与 Agent 圈",
+          "t": "Nscale 暂停 Anthropic 算力园区施工，融资未到位"
+        },
+        {
+          "id": "itm-tech-6",
+          "src": "全网科技",
+          "t": "台积电 11 月营收同比增长 63.5%，创历年同期新高"
+        },
+        {
+          "id": "itm-ai-2",
+          "src": "AI 与 Agent 圈",
+          "t": "OpenAI 发布 GPT-6.3 Astra，能直接听声音、看动作"
+        }
+      ]
+    }
+  ],
+  "editor_note": "模型越强，守门的人越不能缺席。"
+}
