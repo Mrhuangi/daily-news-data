@@ -1,0 +1,316 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "普京在G20称乌克兰战争不是入侵，伯纳姆敦促其立即停止杀戮",
+    "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+    "summary": "普京以视频连线向各国领导人讲话，称乌克兰战争不是入侵，并抨击西方对俄罗斯的制裁。英国首相伯纳姆在会上敦促普京立即停止杀戮。",
+    "pub": "Mon, 14 Dec 2026 19:35:45 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg"
+   },
+   {
+    "headline": "中国地震致61人死亡，救援人员在严寒中搜寻幸存者",
+    "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+    "summary": "甘肃发生地震，已造成61人死亡，建筑和房屋在地震中倒塌。据信仍有数十人被困，救援人员正在严寒天气中搜寻幸存者，搜救仍在持续。",
+    "pub": "Mon, 14 Dec 2026 15:03:43 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg"
+   },
+   {
+    "headline": "俄罗斯确认乌克兰圣诞与新年停火",
+    "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+    "summary": "俄罗斯确认将在乌克兰实施圣诞和新年停火，停火时段分布在12月和1月。如果停火得到遵守，乌克兰将获得总计六天的喘息时间。",
+    "pub": "Mon, 14 Dec 2026 16:23:19 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg"
+   },
+   {
+    "headline": "印度煤矿数十人被困，救援争分夺秒",
+    "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+    "summary": "印度西孟加拉邦一座煤矿发生爆炸后，50多名工人被困地下，确切人数仍在确认中。救援人员正在争分夺秒搜寻幸存者，救援仍在进行。",
+    "pub": "Mon, 14 Dec 2026 06:57:45 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1336/live/6afb3cb0-f78f-11f1-9763-ff4dc6fa8c92.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "12个共和党州与特朗普批评者联手，就预测市场起诉政府",
+    "url": "https://www.cnn.com/2026/12/14/politics/trump-prediction-markets-republicans?cid=external-feeds_iluminar_meta",
+    "summary": "12个共和党州与特朗普的批评者组成24州联盟，起诉其政府，称新的联邦预测市场规则违法允许平台开展体育博彩。联盟由俄亥俄州和纽约州牵头。",
+    "pub": "Mon, 14 Dec 2026 22:23:21 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2290645805.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "法官驳回指控前FBI局长科米泄露敏感信息的罪名",
+    "url": "https://www.cnn.com/2026/12/14/politics/judge-throws-out-doj-charge-against-james-comey?cid=external-feeds_iluminar_meta",
+    "summary": "联邦法官周一驳回了针对前FBI局长詹姆斯·科米的指控，该指控称他合谋向媒体发送敏感信息。法官称司法部对相关法律的解释站不住脚。",
+    "pub": "Mon, 14 Dec 2026 21:00:39 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2217014630.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "FBI捣毁被指攻击美国学校、医院和银行的犯罪团伙",
+    "url": "https://www.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks?cid=external-feeds_iluminar_meta",
+    "summary": "FBI与国际伙伴打击俄语勒索软件团伙Akira，一人被捕、数百台服务器被查封。FBI称该团伙对美国学校、医院和银行发动了1800多次网络攻击，勒索约4亿美元。",
+    "pub": "Mon, 14 Dec 2026 16:59:06 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2197198574-20261214162221215.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "17岁少年不认罪，将以成人身份受审，涉华人厨师之死",
+    "url": "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next?cid=external-feeds_iluminar_meta",
+    "summary": "法官裁定，17岁少年纳扎亚·加迪斯特将继续以成人身份受审，他被控在纽约地铁站台殴打布鲁克林厨师梁杰才致死。加迪斯特通过律师表示不认罪。",
+    "pub": "Mon, 14 Dec 2026 17:03:41 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308962282.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "最高法院不阻止得克萨斯州要求公立学校展示十诫",
+    "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments?cid=external-feeds_iluminar_meta",
+    "summary": "最高法院拒绝审查对要求公立学校张贴十诫的州法的挑战，维持了允许展示的下级法院裁决。该决定不设先例，得克萨斯州等地的学校将继续展示十诫。",
+    "pub": "Mon, 14 Dec 2026 14:35:42 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26320695918778.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "美国与印度签署贸易协议",
+    "url": "https://www.reuters.com/world/india/us-india-sign-trade-deal-2026-12-14/",
+    "summary": "美国和印度周一在佛罗里达州多拉尔的G20峰会期间签署了贸易协议。印度将在未来五年购买价值5000亿美元的美国商品，包括能源、飞机和数据中心设备。",
+    "pub": "Mon, 14 Dec 2026 22:44:15 GMT",
+    "image": ""
+   },
+   {
+    "headline": "甲骨文预测第三季度营收超预期，AI云需求支撑",
+    "url": "https://www.reuters.com/business/oracle-forecasts-third-quarter-revenue-above-estimates-ai-cloud-demand-2026-12-14/",
+    "summary": "甲骨文预测第三季度营收高于华尔街预期，显示AI云需求在基础设施担忧引发的抛售后仍保持强劲。其第二季度营收增长38%至221亿美元。",
+    "pub": "Mon, 14 Dec 2026 21:13:34 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普支持率徘徊职业生涯低点，美国人自认国家分裂",
+    "url": "https://www.reuters.com/world/us/trump-approval-holds-near-career-low-americans-see-divided-nation-reutersipsos-2026-12-14/",
+    "summary": "路透社与益普索的民调显示，32%的美国人认可特朗普的表现，接近其政治生涯最低点。52%的受访者认为美国人之间分歧多于团结。",
+    "pub": "Mon, 14 Dec 2026 22:26:34 GMT",
+    "image": ""
+   },
+   {
+    "headline": "特朗普称土耳其已达成协议将移除俄制S-400",
+    "url": "https://www.reuters.com/world/middle-east/trump-says-turkey-wants-buy-large-number-f-35s-talks-ongoing-2026-12-14/",
+    "summary": "特朗普称土耳其希望购买大量F-35战机，双方正在谈判。他重申土耳其已同意移除俄制S-400防空系统，以获得购买F-35的资格。",
+    "pub": "Mon, 14 Dec 2026 21:59:57 GMT",
+    "image": ""
+   },
+   {
+    "headline": "独家：Nscale曾探讨与Ionic Digital合并，财务压力加剧",
+    "url": "https://www.reuters.com/world/nscale-explored-ionic-digital-merger-recent-days-financial-pressures-mounted-2026-12-14/",
+    "summary": "据知情人士称，英国AI云公司Nscale曾探讨与数据中心伙伴Ionic Digital合并，以获得借壳上市和新资金，但谈判近日无果而终。Nscale的财务压力正在加大。",
+    "pub": "Mon, 14 Dec 2026 22:04:04 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "标普500指数下跌1.2%，美股早盘涨幅迅速消退",
+    "url": "https://apnews.com/article/stocks-markets-rates-ai-oil-12f8d875dd55c856d37575647ac9437c",
+    "summary": "美股周一下跌，早盘的反弹迅速消退，整个交易日走势震荡。标普500指数在抹去上午近1%的涨幅之后，最终收跌1.2%，市场情绪不稳。",
+    "pub": "Mon, 14 Dec 2026 21:05:38 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/fd07d3168bf7cef5e829f6995e17eab508d7c2db/_large.jpeg"
+   },
+   {
+    "headline": "G20峰会开幕，领导人在AI治理、贸易与乌克兰问题上分歧明显",
+    "url": "https://apnews.com/article/g20-summit-trump-russia-ukraine-ai-trade-57633b4da949fe97cfe275ca7741b48d",
+    "summary": "全球领导人周一在佛罗里达州多拉尔开启年度G20峰会，在人工智能治理、贸易和乌克兰战争等重大议题上分歧明显。峰会为期两天。",
+    "pub": "Mon, 14 Dec 2026 05:01:06 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/4ff1a87c98d7c0809b3d6269ae48bdce5e57414e/_large.webp"
+   },
+   {
+    "headline": "美国与越南签署贸易协议，含波音飞机与取消几乎全部对美关税",
+    "url": "https://apnews.com/article/g20-vietnam-trump-trade-tariffs-45fb3bb735487b06f693bdfa62f3f193",
+    "summary": "美国与越南领导人签署贸易协议，包括购买波音飞机和取消几乎全部对美国商品的关税。特朗普周一在G20峰会期间宣布了这一协议。",
+    "pub": "Mon, 14 Dec 2026 20:54:13 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/dc359a195b8a963914acb20c24c9547fc6dfe7fc/_large.jpeg"
+   },
+   {
+    "headline": "加州最高法院追问律师，纽森能否一次性减刑数百名死囚",
+    "url": "https://apnews.com/article/california-newsom-death-penalty-commutations-55872e87eb8d265cf111a37351d066e9",
+    "summary": "加州最高法院法官周一追问律师，州长加文·纽森是否有权一次性将数百名囚犯的死刑减为终身监禁。听证聚焦于州长这一减刑权力的边界。",
+    "pub": "Mon, 14 Dec 2026 20:51:30 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/f31a00c9d5124805e49d37652f7f5a25582a5a66/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "联合国秘书长称带着沉重心情离任，冲突正在增多",
+    "url": "https://www.barrons.com/articles/un-chief-says-leaving-with-heavy-heart-as-conflicts-multiplying-ff645200",
+    "summary": "即将离任的联合国秘书长安东尼奥·古特雷斯周一表示，他带着沉重的心情离任。他在讲话中警告，世界各地的冲突正在增多，形势严峻。",
+    "pub": "Mon, 14 Dec 2026 15:48:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/e2a6b71c1dd970a320ed51649f3f22902395033c/_large.jpeg"
+   },
+   {
+    "headline": "亚马孙标志性活动家劳尼酋长逝世，享年94岁",
+    "url": "https://www.barrons.com/articles/chief-raoni-iconic-amazon-activist-dies-at-94-dc544694",
+    "summary": "巴西劳尼酋长周一逝世，享年94岁，其孙子罗伊蒂证实了这一消息。劳尼是亚马孙雨林保护的标志性活动家，多年来为原住民土地奔走。",
+    "pub": "Mon, 14 Dec 2026 14:12:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/89a9073015c268d6b915ab463a31fa94d1c4bdcc/_large.jpeg"
+   },
+   {
+    "headline": "加拿大推出公众AI素养培训",
+    "url": "https://www.barrons.com/articles/canada-launches-public-ai-literacy-training-5a4c9754",
+    "summary": "加拿大周一推出免费AI素养培训项目，帮助公众理解快速变化的人工智能技术基础。该项目面向普通公众开放，旨在提升全民AI素养。",
+    "pub": "Mon, 14 Dec 2026 12:36:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/79b135dc1c6e7dc8e9134e7a767f250627a944bf/_large.jpeg"
+   },
+   {
+    "headline": "英国首相伯纳姆承诺2027年将AI安全列为G20紧迫优先事项",
+    "url": "https://www.barrons.com/articles/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-223f8d2c",
+    "summary": "英国首相安迪·伯纳姆周一表示，英国将把制定全球人工智能规则列为紧迫优先事项。他希望在2027年G20期间推动各国就AI安全达成规则。",
+    "pub": "Mon, 14 Dec 2026 12:35:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/70d1994603c19f760a257dd2a82001bdd5d333df/_large.jpeg"
+   },
+   {
+    "headline": "新版欧元纸币将采用鸟类与河流图案，迎重大改版",
+    "url": "https://www.barrons.com/articles/new-euro-banknotes-to-feature-bird-river-designs-in-major-revamp-6341d8da",
+    "summary": "欧洲央行周一宣布，未来欧元纸币将采用鸟类和河流图案，纸币设计迎来重大改版。这是欧元纸币数十年来首次全面更新设计，细节已公布。",
+    "pub": "Mon, 14 Dec 2026 12:27:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/6e08d6da347f7c6055c9b7b761a963c45beb8f45/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "G20实时更新：普京向峰会讲话，乌克兰战争分歧显现",
+    "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+    "summary": "特朗普在他位于迈阿密郊外的高尔夫度假村主持为期两天的G20峰会，普京向峰会发表讲话。他还将与中国领导人习近平会面，并与越南签署贸易协议。",
+    "pub": "Mon, 14 Dec 2026 23:01:00 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-promo5p-kmtl/14g20-live-promo5p-kmtl-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "艾森科特如何可能在伊朗问题上与内塔尼亚胡决裂",
+    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "summary": "以色列新总理艾森科特仍承诺阻止伊朗拥有核武器，目标与前任一致。但分析人士称，他已释放出对交而非仅靠武力的开放信号，路线或有不同。",
+    "pub": "Mon, 14 Dec 2026 10:24:59 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "荣誉、盾牌与气势：南非祖鲁棍棒格斗的传奇",
+    "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+    "summary": "南非年轻人正在延续一项数百年历史的祖鲁棍棒格斗传统，它凝聚着社区与历史。即使失业让他们的未来蒙上阴影，这项习俗仍在代代传承。",
+    "pub": "Mon, 14 Dec 2026 19:59:00 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00int-safrica-stickfighting-promo-mkhf/00int-safrica-stickfighting-promo-mkhf-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "薯条、棺材、汽车：第二波中国冲击令欧洲警觉",
+    "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+    "summary": "中国正在蚕食欧洲工业，从食品到汽车多个行业都感受到竞争压力。布鲁塞尔正竞相应对，力图维持欧洲大陆的商业运转，警觉情绪上升。",
+    "pub": "Mon, 14 Dec 2026 10:19:54 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "习近平警告欧洲不要试图把中国排除在外",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+    "summary": "中国领导人习近平淡化了欧洲的贸易抱怨，称其为暂时的困难，并警告欧洲不要把中国排除在外。与此同时，欧洲对中国的贸易逆差每天超过10亿美元。",
+    "pub": "Mon, 14 Dec 2026 12:40:46 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-g20-bkpf/14int-china-g20-bkpf-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "摩洛哥任命首位驻以色列大使以深化关系",
+    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "summary": "摩洛哥国王穆罕默德六世任命齐内卜·本塔希拉为该国首位驻以色列大使。此举标志着两国关系迈向更紧密，时值以色列新政府宣誓就职数日之后。",
+    "pub": "Mon, 14 Dec 2026 22:54:23 GMT",
+    "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4"
+   },
+   {
+    "headline": "雇佣打手：肯尼亚帮派用TikTok向政客推销服务",
+    "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+    "summary": "研究发现，被政客招募以恐吓对手、扰乱活动的肯尼亚帮派正在使用TikTok宣传其服务。这些被称为打手的组织正在从线下向线上转移。",
+    "pub": "Mon, 14 Dec 2026 13:33:39 GMT",
+    "image": "https://i.guim.co.uk/img/media/941097716aec0d13622772ab9fe5f7488c8d9c6e/417_0_4167_3333/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=97ba4bfa44d80c54972f4466d4be51bd"
+   },
+   {
+    "headline": "索马里国家航空时隔35年再次起飞",
+    "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+    "summary": "索马里航空的飞机在内战爆发35年后首次升空，摩加迪沙机场举行了复航仪式。首趟客运航班从摩加迪沙飞往内罗毕，标志着该航司正式恢复运营。",
+    "pub": "Mon, 14 Dec 2026 09:57:54 GMT",
+    "image": "https://i.guim.co.uk/img/media/8c1378114a6fcda31427c319936026d6d1ee2539/816_65_2381_1904/master/2381.jpg?width=140&quality=85&auto=format&fit=max&s=c947ddb78985e95e936772a0c94ed54f"
+   },
+   {
+    "headline": "欧盟被告知，与海湾国家打交道时人权不能是事后才考虑的事",
+    "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+    "summary": "活动人士在布鲁塞尔安全峰会前强调了海湾国家政治犯的处境和移民劳工受虐问题。欧盟被敦促在与海湾国家打交道时推动人权改革，而非事后考虑。",
+    "pub": "Mon, 14 Dec 2026 05:00:27 GMT",
+    "image": "https://i.guim.co.uk/img/media/ea09fbc3232c4f9f683c6feaa7a09c22e6a38608/567_0_5670_4536/master/5670.jpg?width=140&quality=85&auto=format&fit=max&s=06a068b1d5f552188f69dbfc5e209bc0"
+   },
+   {
+    "headline": "哥伦比亚游击队控制区枪手杀害至少13人",
+    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+    "summary": "袭击发生在哥伦比亚帕迪利亚，当时该国正爆发一波暴力事件，挑战右翼政府。据报道，游击组织反击中已有至少19人在暴力浪潮中丧生。",
+    "pub": "Mon, 14 Dec 2026 14:34:54 GMT",
+    "image": "https://i.guim.co.uk/img/media/786cd3bc93ff012d2ac62a3a7e6a392470800c45/409_388_3255_2605/master/3255.jpg?width=140&quality=85&auto=format&fit=max&s=a06c5c44096e676e9194a62d909425d8"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "塞浦路斯行动破获4800万欧元加密诈骗案，2600名受害者",
+    "url": "https://www.aljazeera.com/news/2026/12/14/cyprus-operation-breaks-up-48-million-euro-crypto-scam-with-2600-victims?traffic_source=rss",
+    "summary": "塞浦路斯一项行动破获了涉及4800万欧元的加密诈骗案，法国检察官称已在欧洲确认2600名受害者。截至目前，该行动尚未逮捕任何人。",
+    "pub": "Mon, 14 Dec 2026 23:01:09 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b20681c-1797285916.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "卡塔尔首相称卡塔尔致力于成为投资者和调解者",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/qatars-pm-says-country-is-committed-to-being-an-investor-and-mediator?traffic_source=rss",
+    "summary": "在G20峰会上，卡塔尔首相重申卡塔尔致力于其作为国际投资者和调解者的角色。他表示卡塔尔将继续在投资与斡旋两方面发挥作用。",
+    "pub": "Mon, 14 Dec 2026 22:30:37 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797287404.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "美国议员与倡导者推动改革以防止军人自杀",
+    "url": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
+    "summary": "美国海军承认自伊朗战争开始以来已有124起自杀未遂事件。这引发了对军人心理健康护理的质疑，议员与倡导者正推动改革以防止军人自杀。",
+    "pub": "Mon, 14 Dec 2026 22:21:49 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c7811-1797027857.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "以色列新的10月7日调查委员会有哪些权力",
+    "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+    "summary": "艾森科特政府宣布成立10月7日调查委员会，预计调查范围广泛且后果深远。半岛电视台梳理了这一新委员会被赋予的权力及其调查范围。",
+    "pub": "Mon, 14 Dec 2026 22:16:24 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2023/10/2023-10-07T074912Z_828133362_RC2JN3A3WSM8_RTRMADP_3_ISRAEL-PALESTINIANS-1696667095.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "黎巴嫩法官就贝鲁特港口爆炸案采取行动：谁可能被追责",
+    "url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+    "summary": "黎巴嫩一名承压的法官在贝鲁特港口爆炸案中发出了多份传票，案件已过去六年。半岛电视台梳理了谁可能在这一高度敏感案件中被追责。",
+    "pub": "Mon, 14 Dec 2026 21:30:34 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2021/09/AP20218324621823.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]
