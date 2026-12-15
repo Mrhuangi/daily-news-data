@@ -1,0 +1,330 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "俄乌开始战争以来最大规模换俘",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+    "summary": "俄乌已开始战争以来最大规模的战俘交换，首批交换周二在白俄罗斯进行。此次交换是双方上月在阿布扎比谈判中达成的。",
+    "pub": "Tue, 15 Dec 2026 21:32:38 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg"
+   },
+   {
+    "headline": "特朗普同意在BBC诽谤诉讼中宣誓作证",
+    "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+    "summary": "美国总统特朗普已同意在BBC提起的诽谤诉讼中宣誓回答问题。双方律师周二达成协议后，他预计将于1月19日起接受质询作证。",
+    "pub": "Tue, 15 Dec 2026 18:22:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/211b/live/d8a80ed0-f8a9-11f1-94a5-a7bbb50a8a75.jpg"
+   },
+   {
+    "headline": "俄克拉何马州小镇警察集体辞职，社区陷入震荡",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+    "summary": "俄克拉何马州一座小镇在一次暴力交通拦截后全体警察辞职，社区陷入震荡。一名警察曾对一名70岁女子使用电击枪，事件引发的后续影响已导致当地多项活动取消。",
+    "pub": "Tue, 15 Dec 2026 11:00:17 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a22/live/00b1db90-f80f-11f1-b1fc-3d2ba3261f7b.jpg"
+   },
+   {
+    "headline": "德国选择党州长拟设办公室组织“再移民”",
+    "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+    "summary": "德国选择党新任萨克森-安哈尔特州州长乌尔里希·齐格蒙德宣布一系列政策。计划包括设立专门办公室，从该东部州组织所谓“再移民”，这一移民计划极具争议。",
+    "pub": "Tue, 15 Dec 2026 17:02:38 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg"
+   },
+   {
+    "headline": "欧洲投票推进不依赖NASA与SpaceX的载人航天计划",
+    "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+    "summary": "欧洲各国部长投票决定制定一项区域航天计划。该计划旨在不借助美国国家航空航天局与SpaceX的力量，把欧洲宇航员送入太空。",
+    "pub": "Tue, 15 Dec 2026 16:49:01 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "大陪审团拒绝起诉科米，司法部未告知法院",
+    "url": "https://www.cnn.com/2026/12/15/politics/doj-failure-indict-comey-judge-reprimand",
+    "summary": "一个大陪审团拒绝起诉前联邦调查局局长詹姆斯·科米。但司法部没有把这一决定告知法院，法官在周二的庭审中得知此事后严厉批评了司法部。",
+    "pub": "Tue, 15 Dec 2026 21:59:07 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1494698655-20250926034218183.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "道琼斯指数抹去2026年全部涨幅",
+    "url": "https://www.cnn.com/2026/12/15/investing/us-stocks-dow",
+    "summary": "道琼斯指数周二下跌786点，跌幅1.6%，收于47714点。今年以来的全部涨幅就此被抹去，标普500指数下跌1.3%，纳斯达克指数下跌0.9%。",
+    "pub": "Tue, 15 Dec 2026 21:19:50 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-15t161339z-1256499741-rc2d8pawf9ko-rtrmadp-3-usa-stocks.JPG?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "射杀明尼苏达州抗议者普雷蒂的联邦探员被发全国逮捕令",
+    "url": "https://www.cnn.com/2026/12/15/us/alex-pretti-killing-charges-minneapolis",
+    "summary": "明尼苏达州检察官已对射杀抗议者亚历克斯·普雷蒂的联邦移民探员提出两项二级谋杀指控。法院已对涉案的边境巡逻探员发出全国逮捕令。",
+    "pub": "Tue, 15 Dec 2026 19:41:31 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2257805195-20260128191502473.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "FDA首次批准面向50岁以上人群的多癌种检测",
+    "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
+    "summary": "美国食品药品监督管理局首次批准了一种可检测多种癌症的血液检测。该检测名为Galleri，由格雷尔公司生产，适用于50岁及以上人群。",
+    "pub": "Tue, 15 Dec 2026 17:19:46 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/grail-october-2026-mcdt-13-1.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "库什纳与威特科夫拒绝表态俄罗斯是否非法入侵乌克兰",
+    "url": "https://www.cnn.com/2026/12/15/politics/jared-kushner-steve-witkoff-russia-ukraine",
+    "summary": "特朗普的特使库什纳与威特科夫拒绝表态俄罗斯是否非法入侵了乌克兰。两人称自己的角色是调停者，在努力促成停战之际公开表态并非其职责所在。",
+    "pub": "Tue, 15 Dec 2026 17:53:34 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/still-23246060-1904554-378-still.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "泽连斯基：若俄罗斯停战，愿下台",
+    "url": "https://www.reuters.com/world/europe/zelenskiy-says-he-is-ready-step-aside-if-russia-stops-war-2026-12-15/",
+    "summary": "乌克兰总统泽连斯基表示，若俄罗斯同意停止战争，他准备下台。他在接受路透社采访时称，届时将不再竞选未来的选举。",
+    "pub": "Tue, 15 Dec 2026 22:25:36 GMT",
+    "image": ""
+   },
+   {
+    "headline": "据报道，英伟达为甲骨文157亿美元设备融资提供资金",
+    "url": "https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/",
+    "summary": "据Semafor报道，英伟达是甲骨文本周披露的157亿美元融资安排背后的供应商。这笔交易将加深这家芯片制造商为其所供应的AI建设提供资金的角色。",
+    "pub": "Tue, 15 Dec 2026 21:36:35 GMT",
+    "image": ""
+   },
+   {
+    "headline": "泽连斯基：俄罗斯2026年在乌克兰前线无一次成功进攻",
+    "url": "https://www.reuters.com/world/europe/russia-had-no-successful-offensives-ukraines-front-2026-zelenskiy-says-2026-12-15/",
+    "summary": "泽连斯基告诉路透社，俄罗斯今年在乌克兰前线没有取得任何成功的进攻行动。他还称，俄军近几个月的兵力损失有所增加。",
+    "pub": "Tue, 15 Dec 2026 21:38:18 GMT",
+    "image": ""
+   },
+   {
+    "headline": "AI公司称俄企业用AI诱骗外国男子赴乌参战",
+    "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+    "summary": "Anthropic、OpenAI与Meta表示，一家俄罗斯软件公司滥用其AI模型与产品，诱骗非洲、亚洲和南美洲男子为俄罗斯在乌克兰作战。相关公司称，该行动以高额签约金和月薪为饵，承诺安排非战斗岗位。",
+    "pub": "Tue, 15 Dec 2026 18:08:35 GMT",
+    "image": ""
+   },
+   {
+    "headline": "英媒：英国备忘录称特朗普“与其说跛脚鸭，不如说愤怒的小鸟”",
+    "url": "https://www.reuters.com/world/uk-described-trump-more-angry-bird-than-lame-duck-memo-times-reports-2026-12-15/",
+    "summary": "《泰晤士报》报道称，英国驻美大使在一份为首相准备的简报中形容特朗普“与其说跛脚鸭，不如说愤怒的小鸟”。唐宁街表示首相仍信任其大使，泄密事件将被调查。",
+    "pub": "Tue, 15 Dec 2026 17:04:07 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "法院裁决或使德州理工大学四分卫无缘季后赛",
+    "url": "https://apnews.com/article/castellanos-cfp-elibility-b4f36a2ec666c7927f862bf349c36eea",
+    "summary": "德州理工大学首发四分卫托马斯·卡斯特利亚诺斯能否出战本周末在迈阿密举行的大学橄榄球季后赛首轮，因一项州法院裁决而存疑。该裁决源于一起针对NCAA的挑战。",
+    "pub": "Tue, 15 Dec 2026 21:06:51 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/649f260a2e528cf5c8126df520f459ed4178750e/_large.jpeg"
+   },
+   {
+    "headline": "旧金山路怒枪击案：司机称开枪前曾担心性命",
+    "url": "https://apnews.com/article/san-francisco-border-patrol-officer-shooting-driver-bffbe447f28c960a09eb5291e53222eb",
+    "summary": "旧金山警察局长周二表示，一名非执勤联邦官员在致命枪击一名女子前曾报警，称自己担心性命安全。这起枪击发生于旧金山的一起路怒事件中。",
+    "pub": "Tue, 15 Dec 2026 20:17:09 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/15740a70925f25686fa9f0a00c23a33101c8697f/_large.jpeg"
+   },
+   {
+    "headline": "特朗普政府以国家安全为由要求解除拱门工程禁令",
+    "url": "https://apnews.com/article/trump-arch-appeal-lawsuit-veterans-7561f2faf0550cced26f0668a3e98061",
+    "summary": "司法部已请求联邦上诉法院允许特朗普在华盛顿的纪念拱门开始施工。政府以国家安全关切为由，要求法院解除此前对该工程的阻止令。",
+    "pub": "Tue, 15 Dec 2026 19:17:49 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/e25d299ac5b4c27e6616342283bbeb9220e093f5/_large.jpeg"
+   },
+   {
+    "headline": "美军士兵作证称在Polymarket押注马杜罗倒台不违法",
+    "url": "https://apnews.com/article/polymarket-maduro-raid-soldier-intel-1b5ce218efab02267c15b723553588ac",
+    "summary": "一名美国特种部队士兵周二作证称，他不认为自己在Polymarket上押注委内瑞拉前领导人马杜罗倒台违反了信息披露规则。该士兵被指利用机密信息从押注中获利。",
+    "pub": "Tue, 15 Dec 2026 19:59:26 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/dadfc00600228914bd454cf1c9c9aebf8eb4eb1c/_xlarge.jpeg"
+   },
+   {
+    "headline": "特朗普政府突然暂停明尼苏达州灾害援助资金",
+    "url": "https://apnews.com/article/minnesota-fema-disasters-omb-russ-vought-fraud-a238124da3e10fe781f1a36c1cfb32bc",
+    "summary": "联邦紧急事务管理署已指示地区工作人员暂停明尼苏达州的全部灾害援助资金。明尼苏达州州长称此举是报复，该州由民主党主政。",
+    "pub": "Tue, 15 Dec 2026 19:46:02 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/6fd7b683e8700a6427ae66820d7ae98ebffe86a7/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "通用汽车晋升前特斯拉高管，继任CEO传闻升温",
+    "url": "https://www.barrons.com/articles/gm-promotes-ex-tesla-exec-boosting-chatter-he-will-be-ceo-6d898891",
+    "summary": "通用汽车周二晋升汽车技术专家斯特林·安德森为总裁。这位前特斯拉高管的晋升，加剧了外界关于他将成为通用汽车首席执行官的猜测。",
+    "pub": "Tue, 15 Dec 2026 15:40:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/713a7e8aa0b12813049e15c98cff5116eeb67af7/_large.jpeg"
+   },
+   {
+    "headline": "F-35：土耳其寻求的美国先进隐形战机",
+    "url": "https://www.barrons.com/articles/f-35-advanced-us-stealth-jet-sought-by-turkey-8cee8fdc",
+    "summary": "美国F-35隐形战斗机是北约成员国土耳其希望获得的机型。该机型已确立其作为欧洲主导性军用飞机的地位。",
+    "pub": "Tue, 15 Dec 2026 15:22:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/55c3f4bc82369868cc90267fc2d3a396fd228452/_large.jpeg"
+   },
+   {
+    "headline": "美国警方调查货车中发现的15具遗体",
+    "url": "https://www.barrons.com/articles/us-police-probe-15-bodies-found-in-idling-truck-c2c3f855",
+    "summary": "加利福尼亚州警方正在调查一起案件，15具遗体在一辆被盗租赁货车的后部被发现。这辆货车被遗弃时引擎仍在运转。",
+    "pub": "Tue, 15 Dec 2026 14:30:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/fb46f83f2580d30092e5c41684445ae279bfbc69/_large.jpeg"
+   },
+   {
+    "headline": "被尼日尔驱逐的阿拉伯游牧民抵达尼日利亚",
+    "url": "https://www.barrons.com/articles/destitute-arab-nomads-arrive-in-nigeria-to-uncertain-welcome-30112fe4",
+    "summary": "被尼日尔驱逐的阿拉伯游牧民正陆续抵达邻国尼日利亚。他们随身几乎只有身上的衣服，家园与财物已被抛下，等待他们的是不确定的接纳。",
+    "pub": "Tue, 15 Dec 2026 12:42:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/ab21dccca9c8392899844fd6d945623b60bff219/_large.jpeg"
+   },
+   {
+    "headline": "拉夫罗夫在G20称基辅是“纳粹政权”，并称赞美国主办方",
+    "url": "https://www.barrons.com/articles/lavrov-tells-g20-that-kyiv-heads-a-nazi-regime-praises-us-hosts-229b6cae",
+    "summary": "俄罗斯外交部长拉夫罗夫周二在G20峰会上指称乌克兰由一个“纳粹政权”领导。他同时对欧洲方面作出反击，并称赞了美国主办方。",
+    "pub": "Tue, 15 Dec 2026 12:11:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/d529ce99664bb63ae67bd53e71c1522455fbecfb/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "G20：特朗普称将在与习近平的晚宴上讨论AI护栏",
+    "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+    "summary": "特朗普在为期两天的G20峰会结束时向记者介绍了其计划。他表示将在今晚与习近平的会面中讨论人工智能护栏议题。",
+    "pub": "Tue, 15 Dec 2026 23:39:35 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15g20-live-promo5p-lgwp/15g20-live-promo5p-lgwp-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "美国制裁重创农场，古巴农业崩溃",
+    "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "summary": "半个多世纪的中央计划使古巴农业部门本就脆弱。美国的制裁加上如今的石油封锁，已使古巴粮食生产崩溃至战时规模。",
+    "pub": "Tue, 15 Dec 2026 16:29:07 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/15/world/15int-cuba-food/15int-cuba-food-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "艾森科特如何穿越阴谋与欺骗成为以色列总理",
+    "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "summary": "加迪·艾森科特在一次令人失望的选举结果后曾自认胜算渺茫。这位前军事首长克服重重障碍，最终取代了内塔尼亚胡。",
+    "pub": "Tue, 15 Dec 2026 10:02:23 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "特朗普每一次亲俄举动，都让乌克兰人对谈判的信心消退",
+    "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+    "summary": "G20峰会上泽连斯基受到冷落，一项未经乌克兰参与的节日停火也被宣布。乌克兰人将这些视为乌克兰被置于俄罗斯之后，谈判信心随之消退。",
+    "pub": "Tue, 15 Dec 2026 21:15:38 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-ukraine-pressure-wbml/15int-ukraine-pressure-wbml-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "因基督徒身份受迫害逃往美国的男子面临被送回厄立特里亚",
+    "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "summary": "一名26岁的五旬节派木匠是特朗普政府驱逐政策的一个例证。被驱逐到第三国的人即便有美国法院命令，仍面临被强制送回的处境。",
+    "pub": "Tue, 15 Dec 2026 18:26:50 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-eritrea-deportation-1-ltwq/15int-eritrea-deportation-1-ltwq-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "医生报告：刚果（金）性暴力激增，幸存者求助艰难",
+    "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+    "summary": "人权医师组织称，刚果民主共和国的强奸案件正在上升，2025年超过9万起。诊所也成为袭击目标，性暴力幸存者难以获得帮助。",
+    "pub": "Tue, 15 Dec 2026 05:00:12 GMT",
+    "image": "https://i.guim.co.uk/img/media/628383985bba8d4c0dec7493763826bfa99d9c6c/56_0_834_667/master/834.jpg?width=140&quality=85&auto=format&fit=max&s=182ba925e707ff4a4a80cdfd0ec6483b"
+   },
+   {
+    "headline": "摩洛哥任命首任驻以色列大使以深化关系",
+    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "summary": "摩洛哥国王穆罕默德六世周一任命齐娜卜·本塔希拉为该国首任驻以色列大使。此举发生在以色列新政府宣誓就职数日后，标志着两国关系迈向更紧密。",
+    "pub": "Mon, 14 Dec 2026 22:54:23 GMT",
+    "image": "https://i.guim.co.uk/img/media/c278db3fac13f8e6ff9f0460a8bee23c1564c5e0/531_0_4764_3814/master/4764.jpg?width=140&quality=85&auto=format&fit=max&s=d1a916872776cdd7c7671b44f25580e4"
+   },
+   {
+    "headline": "爱斯基摩杓鹬成为百年来首种被宣布灭绝的加拿大鸟类",
+    "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+    "summary": "爱斯基摩杓鹬曾在加拿大西部和阿拉斯加数量达数十万，如今已被宣布全球灭绝。这是加拿大百年来首次确认一种鸟类灭绝。",
+    "pub": "Tue, 15 Dec 2026 17:31:49 GMT",
+    "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d"
+   },
+   {
+    "headline": "海地卡勒富尔打击帮派行动中近300人死亡",
+    "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+    "summary": "联合国人权事务负责人称，12月2日至10日海地卡勒富尔一场针对帮派的安全行动中记录到近300人死亡。该行动涉及海地警察与萨尔瓦多士兵，死亡人数引发对其行动方式的质疑。",
+    "pub": "Tue, 15 Dec 2026 13:59:12 GMT",
+    "image": "https://i.guim.co.uk/img/media/6d16b408d15c9e10b80530605b9be9a1fb032de4/125_0_3319_2655/master/3319.jpg?width=140&quality=85&auto=format&fit=max&s=9d65466506a33814e674bb12aa4d2c7c"
+   },
+   {
+    "headline": "委内瑞拉宣布总统特赦1000多名政治犯",
+    "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+    "summary": "委内瑞拉临时总统德尔西·罗德里格斯宣布对1000多名政治犯实行总统特赦。她称特赦涵盖约1200人，美国国务卿鲁比奥对此表示欢迎。",
+    "pub": "Tue, 15 Dec 2026 13:52:00 GMT",
+    "image": "https://i.guim.co.uk/img/media/d11df97b63982787a6ea7d37e78a6dd83d9879ca/780_0_4611_3689/master/4611.jpg?width=140&quality=85&auto=format&fit=max&s=86876647783d64aab0cd8556d0b68848"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "乌克兰、AI与能源安全主导G20最后一天讨论",
+    "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+    "summary": "尽管乌克兰被排除在这场为期两天的迈阿密全球领导人会议之外，它仍是G20峰会的焦点。人工智能与能源安全同样主导了峰会最后一天的讨论。",
+    "pub": "Tue, 15 Dec 2026 23:24:19 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21a570-1797367152.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "巴勒斯坦副总统敦促以色列解除加沙封锁、结束定居者暴力",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+    "summary": "巴勒斯坦副总统侯赛因·谢赫敦促以色列允许援助进入加沙。他同时呼吁结束定居者暴力。",
+    "pub": "Tue, 15 Dec 2026 23:22:31 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797376876.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "特朗普在G20扩大的亚欧贸易走廊TRIPP是什么",
+    "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+    "summary": "哈萨克斯坦、乌兹别克斯坦和土耳其已加入一条由美国支持的走廊。该走廊绕开俄罗斯与伊朗，连接亚洲与欧洲。",
+    "pub": "Tue, 15 Dec 2026 22:40:47 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21bad9-1797372633.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "塞尔维亚工厂爆炸致至少14人死亡，居民返回受损家园",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/residents-return-to-wrecked-homes-after-deadly-serbia-factory-blast?traffic_source=rss",
+    "summary": "塞尔维亚巴里奇的居民返回了被爆炸震碎的家园。这场工厂爆炸造成至少14人死亡。",
+    "pub": "Tue, 15 Dec 2026 22:00:42 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371895.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "默茨：欧盟将在乌克兰和平谈判中对俄保持“压力”",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss",
+    "summary": "德国总理默茨在迈阿密G20峰会上严厉批评了俄罗斯总统普京。他表示，欧盟将在乌克兰和平谈判中继续对俄罗斯保持压力。",
+    "pub": "Tue, 15 Dec 2026 21:45:45 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797371119.jpg?resize=1328%2C1080&quality=80"
+   }
+  ]
+ }
+]
