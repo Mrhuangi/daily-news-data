@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-17T07:53:33+08:00",
+ "generated_at": "2026-12-17T15:01:27+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -192,17 +192,6 @@
   {
    "id": "time-2",
    "section": "time",
-   "title": "多数美国人认为国家已准备好迎接女总统，2028 谁可能参选",
-   "summary": "一项 Politico 民调显示，52% 的受访者预计美国首位女总统将出自民主党。《时代周刊》梳理了几位热门女性人物已排除参选后，2028 年值得关注的潜在人选。",
-   "insight": "",
-   "source": "时代周刊 TIME",
-   "url": "https://time.com/article/2026/12/16/most-americans-say-the-u-s-is-ready-for-a-woman-president-who-might-run-in-2028-/",
-   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt57aa5ff6dcb2de2f/6b22fda4f45c3b731caa8a51/GettyImages-2303137783.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
-  },
-  {
-   "id": "time-3",
-   "section": "time",
    "title": "美国选民转向的一年：民主党大胜重塑两党格局",
    "summary": "民主党在选举中取得压倒性胜利，被视为全国范围内对特朗普的否定。报道称，特朗普曾斥责幕僚没有为这场大败做好准备。",
    "insight": "",
@@ -212,18 +201,7 @@
    "published_at": "2026-12-17T07:30:00+08:00"
   },
   {
-   "id": "time-4",
-   "section": "time",
-   "title": "从 7.25 美元到 25 美元：民主党争论最低工资涨多少",
-   "summary": "民主党人希望把联邦最低工资提高一倍以上，但对具体涨到多少存在分歧。《时代周刊》探讨他们能否拟出一份特朗普不会否决的法案。",
-   "insight": "",
-   "source": "时代周刊 TIME",
-   "url": "https://time.com/article/2026/12/16/democrats-raising-minimum-wage-priority-but-differ-on-how-high-to-go/",
-   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5a4f0a5679efffd9/6b2186475c5be65415c995e8/GettyImages-2305269678.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
-  },
-  {
-   "id": "time-5",
+   "id": "time-3",
    "section": "time",
    "title": "一部三千年前的法律，或能管住人工智能",
    "summary": "作者加布里埃莱·马齐尼认为，政府因跟不上技术而无法监管人工智能的说法，建立在对法律作用的误解之上。文章探讨一项古老法律原则如何应用于人工智能治理。",
@@ -234,7 +212,7 @@
    "published_at": "2026-12-17T07:30:00+08:00"
   },
   {
-   "id": "time-6",
+   "id": "time-4",
    "section": "time",
    "title": "梁杰基与美国的生命价值",
    "summary": "作家阮清越在《时代周刊》撰文，谈梁杰基一事所折射的生命价值问题。他写道，人们不应被迫在梁的生命与三名未成年人的生命之间作选择，也不应选择仇恨。",
@@ -280,28 +258,6 @@
   {
    "id": "press-4",
    "section": "press",
-   "title": "涉嫌杀害亚历克斯·普雷蒂的美国移民执法人员仍未被捕",
-   "summary": "美国移民执法人员赫苏斯·奥乔亚被控谋杀美国公民亚历克斯·普雷蒂，全国逮捕令已发出。报道称，奥乔亚目前仍在逃避逮捕。",
-   "insight": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2b8/live/3ce58280-f975-11f1-be5f-ddde268a644a.jpg",
-   "published_at": "2026-12-16T19:26:16+00:00"
-  },
-  {
-   "id": "press-5",
-   "section": "press",
-   "title": "古巴称圣诞节前将释放700多名囚犯",
-   "summary": "古巴表示将在圣诞节前释放700多名囚犯。反对派媒体报道称，目前只有少数人已被释放，其中包括一些政治犯。",
-   "insight": "",
-   "source": "BBC",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
-   "published_at": "2026-12-16T17:45:34+00:00"
-  },
-  {
-   "id": "press-6",
-   "section": "press",
    "title": "佛州坠毁私人飞机在空中已解体，NTSB公布初步报告",
    "summary": "美国国家运输安全委员会的初步报告称，上月在佛罗里达州坠毁、造成9人死亡的私人飞机在空中已经开始解体。调查人员在距主撞击点较远的8处地点发现了飞机残骸。",
    "insight": "",
@@ -311,7 +267,7 @@
    "published_at": "2026-12-16T21:22:25+00:00"
   },
   {
-   "id": "press-7",
+   "id": "press-5",
    "section": "press",
    "title": "特朗普曾要求解雇，吉米·坎摩尔仍与ABC续约一年",
    "summary": "吉米·坎摩尔与ABC续签一年合同，其深夜节目将播至2028年5月。数月前，特朗普曾要求ABC解雇坎摩尔。",
@@ -322,7 +278,7 @@
    "published_at": "2026-12-16T21:01:50+00:00"
   },
   {
-   "id": "press-8",
+   "id": "press-6",
    "section": "press",
    "title": "纽约地铁两起暴力袭击遭联邦起诉，官员誓言打击累犯",
    "summary": "联邦检察官宣布对纽约地铁两起暴力袭击案提起联邦指控，两名被告均有重罪前科。官员同时推出新行动，誓言打击地铁系统中的累犯。",
@@ -333,29 +289,7 @@
    "published_at": "2026-12-16T19:26:21+00:00"
   },
   {
-   "id": "press-9",
-   "section": "press",
-   "title": "纽约州总检察长对英伟达展开调查",
-   "summary": "纽约州总检察长詹乐霞上月对英伟达展开调查，关注其董事会就首席执行官黄仁勋婚外情所知情况。这是第二起由州层面主导的针对英伟达与黄仁勋的调查。",
-   "insight": "",
-   "source": "CNN",
-   "url": "https://www.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
-   "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2295251687.jpg?c=16x9&q=w_800,c_fill",
-   "published_at": "2026-12-16T18:06:53+00:00"
-  },
-  {
-   "id": "press-10",
-   "section": "press",
-   "title": "麦肯齐·斯科特向Feeding America捐赠创纪录的10亿美元",
-   "summary": "慈善家麦肯齐·斯科特向美国饥饿救济组织Feeding America捐赠10亿美元，为该组织历史上最大一笔捐款。这笔不受限制的资金将分发给其250多家食物银行等伙伴机构。",
-   "insight": "",
-   "source": "CNN",
-   "url": "https://www.cnn.com/2026/12/15/business/ap-mackenzie-scott-donates-usd1-billion-to-feeding-america-her-largest-publicly-disclosed-gift",
-   "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-ap26349692733667.jpg?c=16x9&q=w_800,c_fill",
-   "published_at": "2026-12-16T02:36:00+00:00"
-  },
-  {
-   "id": "press-11",
+   "id": "press-7",
    "section": "press",
    "title": "特朗普称若中国同意，他对人工智能护栏持开放态度",
    "summary": "特朗普对路透社表示，他已与习近平讨论人工智能护栏，并称若中方采取行动，他也愿意跟进。两国贸易休战能否延长仍不确定。",
@@ -366,7 +300,7 @@
    "published_at": "2026-12-16T22:56:01+00:00"
   },
   {
-   "id": "press-12",
+   "id": "press-8",
    "section": "press",
    "title": "SpaceX与博通合作开发自研人工智能芯片",
    "summary": "两名知情人士称，SpaceX正与博通合作开发一款人工智能芯片，此举可能降低其对英伟达的依赖。SpaceX计划最早于2028年年中生产该芯片。",
@@ -377,7 +311,7 @@
    "published_at": "2026-12-16T22:28:54+00:00"
   },
   {
-   "id": "press-13",
+   "id": "press-9",
    "section": "press",
    "title": "美司法部成为人工智能驱动黑客攻击浪潮的目标",
    "summary": "《福布斯》报道称，黑客利用微软系统的漏洞攻击了包括美国司法部在内的多个政府机构。报道称，黑客窃取了联邦执法人员的数据，路透社尚未独立核实该报道。",
@@ -388,29 +322,7 @@
    "published_at": "2026-12-16T20:59:16+00:00"
   },
   {
-   "id": "press-14",
-   "section": "press",
-   "title": "要求公开爱泼斯坦档案的法案将于午夜生效",
-   "summary": "一项旨在迫使公开更多爱泼斯坦相关记录的法案将于周四午夜成为法律，无需特朗普采取行动。该法案此前在众议院以压倒性优势通过，并在参议院获一致批准。",
-   "insight": "",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/legal/government/new-epstein-files-law-set-take-effect-midnight-without-trump-action-2026-12-16/",
-   "image": "",
-   "published_at": "2026-12-16T21:09:14+00:00"
-  },
-  {
-   "id": "press-15",
-   "section": "press",
-   "title": "加拿大土壤中发现新型抗生素，靶向结核病细菌",
-   "summary": "研究人员在加拿大萨斯喀彻温省一处农田的土壤中发现一种新型抗生素，命名为saskemycin。试管实验显示，它对结核分枝杆菌及相关细菌效力极强。",
-   "insight": "",
-   "source": "Reuters",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-   "image": "",
-   "published_at": "2026-12-16T19:03:57+00:00"
-  },
-  {
-   "id": "press-16",
+   "id": "press-10",
    "section": "press",
    "title": "最高法院推翻下级法院关于阿拉巴马选区图歧视黑人选民的认定",
    "summary": "美国最高法院周三推翻了下级法院的一项裁决，该裁决曾认定阿拉巴马州国会选区图故意稀释黑人公民的投票权。这是围绕该选区图的长期诉讼中的最新进展。",
@@ -421,7 +333,7 @@
    "published_at": "2026-12-16T21:35:31+00:00"
   },
   {
-   "id": "press-17",
+   "id": "press-11",
    "section": "press",
    "title": "国家公园管理局允许在游客中心等公共建筑区域携带枪支",
    "summary": "美国国家公园管理局周三表示，国家公园今后允许人们在游客中心等建筑公共区域携带枪支。该局称这一变化立即生效。",
@@ -432,7 +344,7 @@
    "published_at": "2026-12-16T21:32:50+00:00"
   },
   {
-   "id": "press-18",
+   "id": "press-12",
    "section": "press",
    "title": "华尔街迎来数周来最佳单日表现，人工智能芯片股领涨",
    "summary": "美国股市周三大幅上涨，为感恩节次日以来最大单日涨幅，芯片公司等人工智能相关股票领涨。标普500指数上涨1.2%。",
@@ -443,18 +355,7 @@
    "published_at": "2026-12-16T17:18:57+00:00"
   },
   {
-   "id": "press-19",
-   "section": "press",
-   "title": "最高法院将审理各州对大容量弹匣的禁令",
-   "summary": "美国最高法院周三表示，将审理又一起重大枪支案件，考虑各州能否限制大容量弹匣。该案源自新泽西州。",
-   "insight": "",
-   "source": "AP",
-   "url": "https://apnews.com/article/supreme-court-guns-second-amendment-assault-weapons-1bc1113327231d9a64bbbe87ebee5260",
-   "image": "https://ic-cdn.flipboard.com/apnews.com/03023151a40575e25db2a853f1254bb6cebb026c/_xlarge.jpeg",
-   "published_at": "2026-12-16T16:49:13+00:00"
-  },
-  {
-   "id": "press-20",
+   "id": "press-13",
    "section": "press",
    "title": "马克龙承诺为乌克兰提供拦截武器，并就和平谈判批评特朗普",
    "summary": "法国总统马克龙周三承诺加快一个为乌克兰抵御俄罗斯空袭提供拦截武器的项目。他同时就和平谈判问题对特朗普提出批评。",
@@ -465,7 +366,7 @@
    "published_at": "2026-12-16T09:36:00+00:00"
   },
   {
-   "id": "press-21",
+   "id": "press-14",
    "section": "press",
    "title": "以色列总理誓言打击针对阿拉伯人的种族主义骚乱",
    "summary": "以色列总理埃森科特周三谴责针对阿拉伯公民的种族主义暴力，并誓言严厉打击。此前以色列发生了多起针对阿拉伯人的袭击事件。",
@@ -476,7 +377,7 @@
    "published_at": "2026-12-16T06:02:00+00:00"
   },
   {
-   "id": "press-22",
+   "id": "press-15",
    "section": "press",
    "title": "菲律宾参议院即将就莎拉·杜特尔特弹劾案作出裁决",
    "summary": "菲律宾参议院周三就副总统莎拉·杜特尔特弹劾案举行了结案陈词。检方与辩方律师在参议院完成了最后陈述，裁决即将出炉。",
@@ -487,29 +388,7 @@
    "published_at": "2026-12-16T04:36:00+00:00"
   },
   {
-   "id": "press-23",
-   "section": "press",
-   "title": "纽约致命撞机事故前提前离岗，两名空中交通管制员被解雇",
-   "summary": "两名空中交通管制员因在纽约一起致命撞机事故前提前离岗而被解雇。该事故为一架加拿大航空客机与一辆消防车相撞。",
-   "insight": "",
-   "source": "AFP",
-   "url": "https://www.barrons.com/articles/two-air-traffic-controllers-fired-for-leaving-early-before-deadly-ny-crash-3c760bb8",
-   "image": "https://ic-cdn.flipboard.com/barrons.com/76d377eb96f576ec494e2c4fffcbf84f184b1c65/_large.jpeg",
-   "published_at": "2026-12-16T03:47:00+00:00"
-  },
-  {
-   "id": "press-24",
-   "section": "press",
-   "title": "欧盟称速卖通承诺整治平台非法商品",
-   "summary": "欧盟周三表示，速卖通已承诺更好地整治其平台上非法商品的销售。速卖通是一家中国背景的在线零售平台。",
-   "insight": "",
-   "source": "AFP",
-   "url": "https://www.barrons.com/articles/aliexpress-vows-to-tackle-spread-of-illegal-items-eu-says-19f0688f",
-   "image": "https://ic-cdn.flipboard.com/barrons.com/1334fd0bbf2485d541ebcb80c11df2136beb982c/_large.jpeg",
-   "published_at": "2026-12-16T07:17:00+00:00"
-  },
-  {
-   "id": "press-25",
+   "id": "press-16",
    "section": "press",
    "title": "学校、工厂、企业停摆：伊朗在能源危机中大面积关闭",
    "summary": "严重的能源短缺正冲击伊朗这个天然气生产大国，战争加剧了数十年政策失误与投资不足的影响。学校、工厂和企业因此大面积关闭。",
@@ -520,7 +399,7 @@
    "published_at": "2026-12-16T14:54:06+00:00"
   },
   {
-   "id": "press-26",
+   "id": "press-17",
    "section": "press",
    "title": "海地帮派突袭失败，数千人乘船逃离",
    "summary": "海地卡勒富尔地区一场大规模打击帮派行动未能保护当地50万平民，许多人冒险乘船逃离。报道称，不少居民正冒着生命危险试图逃出该地区。",
@@ -531,7 +410,7 @@
    "published_at": "2026-12-16T20:51:08+00:00"
   },
   {
-   "id": "press-27",
+   "id": "press-18",
    "section": "press",
    "title": "在特朗普的G20舞台上，欧洲留在幕后",
    "summary": "在佛罗里达州举行的G20峰会凸显了特朗普与强人领导人的关系，以及多边主义影响力的减弱。欧洲在此次峰会上处于边缘位置。",
@@ -542,29 +421,7 @@
    "published_at": "2026-12-16T10:11:10+00:00"
   },
   {
-   "id": "press-28",
-   "section": "press",
-   "title": "德国极右翼上台后首个动作：瞄准公共电视",
-   "summary": "德国极右翼政党选择党长期指责主流媒体存在偏见。该党在赢得一个州的执政权后，周三投票决定取消与公共广播机构的合同。",
-   "insight": "",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-   "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-Germany-AfD-kbmc/16int-Germany-AfD-kbmc-mediumSquareAt3X.jpg",
-   "published_at": "2026-12-16T19:45:25+00:00"
-  },
-  {
-   "id": "press-29",
-   "section": "press",
-   "title": "萨尔瓦多军队为何在海地打击帮派",
-   "summary": "萨尔瓦多在海地的打击帮派行动使其总统成为一些人心中的英雄，但也导致至少1.6万人流离失所。《纽约时报》分析了萨尔瓦多军队在海地作战的原因。",
-   "insight": "",
-   "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/16/world/americas/el-salvador-troops-haiti-gangs.html",
-   "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-haiti-wtk-vgbz/15int-haiti-wtk-vgbz-mediumSquareAt3X.jpg",
-   "published_at": "2026-12-16T19:04:18+00:00"
-  },
-  {
-   "id": "press-30",
+   "id": "press-19",
    "section": "press",
    "title": "英国外交官呼吁公开联合国关于阿联酋在苏丹内战中角色的报告",
    "summary": "英国驻联合国代表团正敦促紧急公布一份联合国报告，该报告称阿联酋违反联合国武器禁运，向苏丹冲突派系和雇佣兵提供武器。该报告此前已被推迟发布。",
@@ -575,7 +432,7 @@
    "published_at": "2026-12-16T16:31:39+00:00"
   },
   {
-   "id": "press-31",
+   "id": "press-20",
    "section": "press",
    "title": "刚果（金）性暴力激增，幸存者难以获得帮助",
    "summary": "医生报告称，刚果民主共和国的性暴力案件正在上升，2025年相关案例超过9万起。报告还称，当地诊所也成为袭击目标，幸存者难以获得帮助。",
@@ -586,7 +443,7 @@
    "published_at": "2026-12-15T05:00:12+00:00"
   },
   {
-   "id": "press-32",
+   "id": "press-21",
    "section": "press",
    "title": "加拿大情报主管称伊朗可能与针对犹太教堂和美国领事馆的袭击有关",
    "summary": "加拿大情报机构负责人丹·罗杰斯详细介绍了加拿大面临的主要威胁，包括来自中国和俄罗斯的外国干预。他表示，伊朗可能与一个针对犹太教堂的雇凶网络有关。",
@@ -597,29 +454,7 @@
    "published_at": "2026-12-16T20:48:09+00:00"
   },
   {
-   "id": "press-33",
-   "section": "press",
-   "title": "研究称美国新建燃气数据中心排放量或相当于德国全年排放",
-   "summary": "一项研究发现，美国至少规划了130座燃气发电厂以满足人工智能数据中心不断增长的能源需求。这些电厂每年可能排放8.64亿吨温室气体，相当于德国一年的排放量。",
-   "insight": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-   "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=c5eb9c266a2f368fca5a507ff59436c0",
-   "published_at": "2026-12-16T11:01:36+00:00"
-  },
-  {
-   "id": "press-34",
-   "section": "press",
-   "title": "爱斯基摩杓鹬成为百年来首个被宣布灭绝的加拿大鸟类",
-   "summary": "爱斯基摩杓鹬已被加拿大当局宣布在全球灭绝，这是百年来首次确认的此类灭绝。该物种曾在加拿大西部和阿拉斯加有数十万只。",
-   "insight": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-   "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&quality=85&auto=format&fit=max&s=95171ce1730e98c348ff08aa6cc8ac5d",
-   "published_at": "2026-12-15T17:31:49+00:00"
-  },
-  {
-   "id": "press-35",
+   "id": "press-22",
    "section": "press",
    "title": "美国将终止苏丹的临时合法身份，尽管人道灾难持续",
    "summary": "美国国土安全部长马奎恩·马林为终止苏丹的临时保护身份辩护，称这符合该计划的初衷。苏丹目前正面临人道灾难。",
@@ -630,7 +465,7 @@
    "published_at": "2026-12-16T22:38:57+00:00"
   },
   {
-   "id": "press-36",
+   "id": "press-23",
    "section": "press",
    "title": "真主党支持者封锁垃圾填埋场，贝鲁特街道垃圾堆积",
    "summary": "真主党支持者封锁了通往一处垃圾填埋场的通道，导致黎巴嫩首都贝鲁特的垃圾收集服务中断。贝鲁特街道因此堆满垃圾。",
@@ -641,7 +476,7 @@
    "published_at": "2026-12-16T22:32:00+00:00"
   },
   {
-   "id": "press-37",
+   "id": "press-24",
    "section": "press",
    "title": "五角大楼批准伊朗战争中首例良心拒服兵役退役",
    "summary": "五角大楼批准了伊朗战争中首例基于良心拒服兵役的退役申请。良心与战争中心称，自伊朗战争开始以来，该中心已为200多名军人提供咨询。",
@@ -650,28 +485,6 @@
    "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image2-1-1-1797450490.jpg?resize=1200%2C630",
    "published_at": "2026-12-16T21:04:10+00:00"
-  },
-  {
-   "id": "press-38",
-   "section": "press",
-   "title": "保护记者委员会：以色列是2026年全球第二大记者关押者",
-   "summary": "保护记者委员会称，2026年有37名记者被以色列关押，均为巴勒斯坦人。该委员会将以色列列为2026年全球第二大记者关押者。",
-   "insight": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2299460726-1-1797453916.jpg?resize=1200%2C630",
-   "published_at": "2026-12-16T20:50:26+00:00"
-  },
-  {
-   "id": "press-39",
-   "section": "press",
-   "title": "阿拉斯加称同名参议院竞选调查未发现犯罪行为",
-   "summary": "阿拉斯加官员表示，对一起同名参议院竞选的调查未发现违法证据。批评者指责民主党招募了一名与共和党人同名的候选人。",
-   "insight": "",
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b22e88f-1797449871.jpg?resize=1920%2C1440",
-   "published_at": "2026-12-16T20:35:55+00:00"
   }
  ]
 }
