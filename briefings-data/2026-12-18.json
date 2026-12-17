@@ -1,0 +1,207 @@
+{
+ "ai": {
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50940325",
+    "headline": "Mistral 发布 Mistral 5 Nano 与 Flash，Nano 可在单张 Hopper 显卡上运行",
+    "heat": "HN 457 分、167 条评论；Flash 智能指数 40.4 分",
+    "source": "Mistral",
+    "summary": "Mistral 12 月 17 日发布开放权重预览模型 Mistral 5 Nano（950 亿总参数、70 亿激活参数）与 Flash（4220 亿总参数、240 亿激活参数），两款模型与英伟达 Nemotron 团队共同预训练，Nano 可在单张英伟达 Hopper 显卡上运行，Flash 在 Artificial Analysis 智能指数上得 40.4 分，API 价格分别为每百万输入 token 0.105 与 0.21 美元，权重采用附带收入条件的 Mistral Ecosystem Open-Weight 5 许可。值得注意：欧洲实验室这次卖的不是规模而是每美元的智能，单卡可跑的模型让自托管前沿能力从口号变成了普通团队的预算选项。",
+    "url": "https://mistral.ai/news/mistral-5/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50925298",
+    "headline": "谷歌发布 Gemini Live 1 与全双工模型 Live Duplex 1，能边看边听边说",
+    "heat": "HN 356 分、140 条评论；Duplex 1 语音对话指数第一",
+    "source": "Google",
+    "summary": "谷歌 12 月 16 日发布 Gemini Live 1 与 Gemini Live Duplex 1，前者面向 70 多种语言的生产级语音智能体，后者是其首个全双工模型，能同时观看摄像头画面、聆听并说话，可在用户说话中途插话纠正，两款模型已在 Google AI Studio 与 Live Interactions API 上线，Duplex 1 在 Artificial Analysis 语音对话指数上排名第一。值得注意：对话从轮流发言变成共享话语权，语音智能体的难点随之从听懂一句话，变成在打断、附和与纠错之间拿捏分寸。",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50938868",
+    "headline": "Anthropic 公开数百条生物猜想，出资至多 1 亿美元请实验室验证",
+    "heat": "HN 335 分、184 条评论；资助至多 1 亿美元",
+    "source": "Anthropic",
+    "summary": "Anthropic 12 月 17 日发布开放目录 Claude Conjectures，其分子生物学团队用数千个 Claude 智能体扫描公开基因组与蛋白质数据两个月，从数万条候选线索中整理出数百条有计算证据支持但尚未经实验确认的猜想，包括可能以八个字母为一组读取的遗传密码与鲨鱼的嗅觉受体，公司同时提供至多 1 亿美元资助学术与非营利实验室逐条验证，并称已有四条猜想获得初步实验支持。值得注意：生成想法第一次便宜到需要花钱请人证伪，生物学接下来真正的瓶颈不在数据中心里，而在湿实验室的台面上。",
+    "url": "https://www.anthropic.com/conjectures"
+   },
+   {
+    "headline": "Meta 开放 Muse Realtime Voice 接口，语音模型把推理交给后台智能体",
+    "heat": "12 月 17 日开放接口；语音对话指数 87 分",
+    "source": "Meta AI Research",
+    "summary": "Meta 12 月 17 日通过 Meta Model API 向开发者开放语音转语音模型 Muse Realtime Voice，定价为每分钟连接时长 0.02 美元，提供 200 多种预置声音与 11 种经充分验证的语言，该模型在 Artificial Analysis 语音对话指数上得 87 分、每小时输入音频成本 1.41 美元，其架构让语音模型维持对话的同时，把查询与多步推理异步交给 Muse 文本模型或开发者自己的智能体。值得注意：谷歌与 Meta 同日把语音和思考拆开，意味着实时对话的竞争点已从嗓音是否自然，转向后台那只手做事是否可靠。",
+    "url": "https://research.meta.ai/"
+   },
+   {
+    "headline": "Perplexity 发布开放权重研究模型 Hydra 1 Flash，多个副本分工查证",
+    "heat": "Legal Research Bench v2 开放权重第一，55.77 分",
+    "source": "Perplexity",
+    "summary": "Perplexity 发布开放权重模型 Hydra 1 Flash，这款 3210 亿参数的混合专家模型由 GLM-5.3-Flash 经大规模异步强化学习后训练而成，权重以 MIT 许可发布，同一模型的多个副本可分工进行网络研究并互相核对来源，Vals AI 的 Legal Research Bench v2 测得其得分 55.77%、每项任务成本 0.09 美元，为开放权重模型中最高。值得注意：研究型智能体开始以团队而非单兵的形态训练，分工与互查被写进了权重本身，而不只是提示词的安排。",
+    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+   },
+   {
+    "headline": "苹果智能随 iOS 27.3 在中国大陆上线，部分请求由阿里千问处理",
+    "heat": "12 月 14 日上线；首批 18 项功能",
+    "source": "MacRumors",
+    "summary": "苹果 12 月 14 日发布的 iOS 27.3、iPadOS 27.3 与 macOS 27.3 首次在中国大陆启用苹果智能，首批 18 项功能中，Siri、写作工具与视觉智能的部分请求由阿里巴巴的千问模型处理，使用千问需以千问账号或通过 Apple 登录，下一代 Siri AI 与新版健康应用不在此次上线之列。值得注意：等待两年多之后，苹果在中国交出的不是同一套功能，而是同一块招牌下按监管要求重新接线的版本。",
+    "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/"
+   },
+   {
+    "headline": "美国两党参议员提出前沿模型可见法案，商务部可临时叫停危险动作",
+    "heat": "12 月 14 日提出；急性风险 72 小时内通报",
+    "source": "The Superintelligence News",
+    "summary": "美国共和党参议员吉姆·班克斯与民主党参议员安迪·金 12 月 14 日提出《前沿模型可见法案》（S. 5953），要求年收入至少 5 亿美元或年模型开发支出至少 10 亿美元的大型闭源模型开发者每季度向商务部报告网络安全、内部威胁与模型评测等信息，急性国家安全风险须在 72 小时内通报，商务部可对构成迫近风险的特定动作发出最长 30 天的临时停止令，开放权重模型不在适用之列。值得注意：这份法案不发许可证、也不要求公开报告，它给政府留的是一扇只能向内看的窗，以及一只可以短暂按住的手。",
+    "url": "https://thesuperintelligencenews.com/articles/frontier-model-visibility-act-banks-kim-commerce-72-hour-reporting-30-day-halt-december-14-2026"
+   },
+   {
+    "headline": "Replit 收购开源编程智能体 Cline，为其史上最大一笔收购",
+    "heat": "12 月 16 日宣布；Cline 下载量逾 1500 万",
+    "source": "Replit",
+    "summary": "Replit 12 月 16 日宣布收购开源 AI 编程智能体 Cline，这是该公司第四笔也是最大的一笔收购，Cline 下载量逾 1500 万、日活跃用户逾 10 万，整个团队将加入 Replit，项目继续以 Apache 2.0 许可开源，Replit 称仅更换 Cline 的智能体框架就把一款开放权重模型在 Terminal-Bench 2.1 上的成绩从 77.5% 提升到 88.8%。值得注意：收购的标的不是模型而是模型外面的那层框架，编程智能体的胜负正在从谁家的模型更聪明，转向谁家的框架更会收拾残局。",
+    "url": "https://replit.com/"
+   }
+  ],
+  "overview": "开放权重在同一天交出两份以小博大的答卷：Mistral 的 Nano 能跑在单张显卡上，Perplexity 的 Hydra 让同一模型的多个副本分工做研究。语音也跨过了一条线，谷歌与 Meta 的新模型都能边听边说、边把活交给后台的智能体。与此同时，Anthropic 把数百条生物猜想摆上公开目录并出钱请人验证，苹果的智能功能终于在中国上线，美国参议院则提出让商务部盯住前沿实验室。能力变得更便宜、更贴身，谁来验证、谁能叫停，成了同一天被反复问起的问题。",
+  "title": "小模型、实时语音与生物猜想"
+ },
+ "editor_note": "模型越小，边界越要说清。",
+ "tech": {
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50936183",
+    "headline": "加拿大 C-22 法案获御准成法，Windscribe 宣布迁出加拿大",
+    "heat": "HN 相关帖 2,407 分、980 条评论；12 月 16 日获御准",
+    "source": "OpenMedia",
+    "summary": "加拿大下议院 12 月 9 日通过《合法访问法案》C-22，否决了参议院提出的多项隐私保障，包括禁止削弱加密的明确条款、必要性与相称性要求和年度公开报告，法案 12 月 16 日获御准成为法律，政府可下令数字服务商秘密构建监控能力并保留用户元数据至多六个月，VPN 服务商 Windscribe 同日宣布将总部迁出加拿大。值得注意：无日志架构第一次被法律要求反过来造日志，隐私公司的出路从技术设计变成了选择司法辖区。",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50925154",
+    "headline": "Own Your Phone 运动筹备欧洲公民倡议，要求无条件解锁引导程序",
+    "heat": "HN 1,690 分、481 条评论",
+    "source": "Own Your Phone",
+    "summary": "Own Your Phone 运动正在筹备一项欧洲公民倡议，要求欧盟立法保障三件事：所有消费设备可无条件解锁并以自有密钥重新锁定引导程序且不丧失保修，禁止 Play Integrity 等阻断第三方系统的封闭硬件证明，以及保证设备可脱离原厂商独立维护与更新，该倡议需先通过欧盟委员会审查，再征集一百万个签名。值得注意：当银行、政务与支付应用都要求硬件证明时，锁死的手机不再只是厂商的选择，而是普通人进入日常生活的门票。",
+    "url": "https://www.ownyourphone.org/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50924121",
+    "headline": "xkcd 新作《Internet Friends》引发对论坛与 IRC 时代的集体回望",
+    "heat": "HN 1,067 分、227 条评论",
+    "source": "xkcd",
+    "summary": "xkcd 12 月发表第 3338 期漫画《Internet Friends》，篇幅罕见地长，梳理了三十年来人们在网络上相识的方式，该帖在 Hacker News 获得 1,067 分、227 条评论，讨论中许多人回望无需账号即可阅读、内容可被索引且多年后仍能找到的论坛与 IRC 时代。值得注意：怀旧的对象其实有具体的工程属性，讨论曾经是持久的、可寻址的、不归任何信息流所有的。",
+    "url": "https://xkcd.com/3338/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50936753",
+    "headline": "OpenCode 2.6 弃用 Electron，改用 Rust 原生桌面应用",
+    "heat": "HN 676 分、373 条评论；首屏绘制 556 毫秒降至 38.1 毫秒",
+    "source": "OpenCode",
+    "summary": "OpenCode 发布 2.6.0 版，桌面端弃用 Electron 与 SolidJS，改用 Rust 在 Rune 框架上重写，官方称速度最高提升 100 倍、Windows 任务管理器中 CPU 占用低至 40 MB、安装包缩小至多 40%，启动时不再加载 Chromium，并可自动迁移 2.5.1 版数据，社区实测首屏绘制从 556 毫秒降至 38.1 毫秒。值得注意：当内存价格上涨、智能体又能代写原生代码时，把一个浏览器塞进每个应用的旧账，开始被一家家重新算。",
+    "url": "https://opencode.ai/changelog/v2.6.0"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50928210",
+    "headline": "Linux 内核 Dirty Wrap 漏洞潜伏八年，普通用户可提权至 root",
+    "heat": "HN 625 分、268 条评论；影响自 v4.20 起的内核",
+    "source": "oss-sec",
+    "summary": "研究人员 12 月 16 日披露 Linux 内核 kTLS 模块漏洞 CVE-2026-145930（Dirty Wrap），该漏洞自 2018 年的 v4.20 内核引入，任何无特权用户都能覆写自己只能读取的文件的页缓存，进而劫持以 root 运行的程序，在六个主流发行版的默认配置下均已确认可利用，修复已随 6.1.195、6.6.165、6.12.122、6.18.68 与 7.3.9 等稳定版发布。值得注意：一个记账用的游标在内核里躺了八年没人检查，性能优化留下的近路，最终要由所有发行版一起还。",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50924548",
+    "headline": "iOS 相机权限绕过漏洞披露：点下拒绝仍能拿到实时画面",
+    "heat": "HN 565 分、160 条评论；苹果 10 月 26 日已修复",
+    "source": "DBG.RE",
+    "summary": "研究人员披露 iOS 相机权限绕过漏洞 CVE-2026-86990，一个沙盒应用在用户点下拒绝后，借用为苹果测距仪应用创建的相机源令牌，仍能收到实时相机画面，原因是相机守护进程按令牌查找相机源时不核对请求者是否为该源的所有者，且测试设备上相机指示灯未亮起，苹果已于 10 月 26 日在 iOS 与 iPadOS 27.2 等版本中修复。值得注意：权限被存在了相机源上而不是请求者身上，一次查表疏忽就让拒绝这个动作失去了意义。",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+   },
+   {
+    "headline": "思科防火墙 10.0 分漏洞正被利用，修复九月已发布而公告十二月才出",
+    "heat": "CVSS 10.0；CISA 要求 12 月 19 日前修复",
+    "source": "The Hacker News",
+    "summary": "思科 12 月 16 日发布公告称，其 Secure Firewall ASA 与 FTD 软件 VPN 网页服务器中的堆缓冲区溢出漏洞 CVE-2026-131524（CVSS 10.0）正被在野利用，未经认证的远程攻击者可借此以 root 身份执行代码或使设备崩溃，思科称 11 月已察觉攻击，而修复早在 9 月的加固版中发布，美国网络安全和基础设施安全局同日将其列入已知被利用漏洞目录，要求联邦机构在 12 月 19 日前完成修复与取证分诊。值得注意：补丁先于公告三个月就躺在那里，被利用的窗口恰恰开在没人知道该去升级的那段时间里。",
+    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50928992",
+    "headline": "PgBouncer 1.26.2 修复十个漏洞，曾可用字面密码 md5 登录",
+    "heat": "HN 286 分、87 条评论；一次修复十个 CVE",
+    "source": "PgBouncer",
+    "summary": "PostgreSQL 连接池 PgBouncer 12 月 15 日发布 1.26.2 版，一次修复十个安全漏洞，其中 CVE-2026-145678 使 1.6.0 至 1.26.1 版在认证查询返回空密码时把字符串 md5 存为用户密码并接受其登录，攻击者只要知道密码已过期或无密码的角色名即可冒充登录，其余漏洞还包括空密码登录与跨用户执行 SQL。值得注意：一个表示无效的占位字符串被当成了真密码，认证代码里最危险的往往不是复杂的绕过，而是没人追问的默认值。",
+    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x"
+   }
+  ],
+  "overview": "加拿大把秘密监控令写进了法律，欧洲则要求手机真正归买家所有，欧盟对 TikTok 开出数字服务法史上最大的罚单。与此同时，一批关于权限的老问题在同一天集中露面：潜伏八年的 Linux 提权漏洞、点下拒绝仍能拿到摄像头画面的 iOS 漏洞、能用字面密码登录的数据库连接池，以及一个九月就已修复却仍在被利用的思科防火墙漏洞。规则在收紧，系统却还在漏，两件事说的是同一件事。",
+  "title": "监控成法，权限在漏"
+ },
+ "threads": [
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-7",
+     "src": "AI 与 Agent 圈",
+     "t": "美国两党参议员提出前沿模型可见法案，商务部可临时叫停危险动作"
+    },
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "加拿大 C-22 法案获御准成法，Windscribe 宣布迁出加拿大"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "Own Your Phone 运动筹备欧洲公民倡议，要求无条件解锁引导程序"
+    }
+   ],
+   "title": "谁有权让机器做事",
+   "why": "美国法案要让商务部能临时叫停前沿实验室的危险动作，加拿大法律让政府能秘密下令服务商构建监控能力，欧洲的手机运动则要求把解锁权还给买家；三件事争的都是同一件事，控制权最终握在谁手里。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "Mistral 发布 Mistral 5 Nano 与 Flash，Nano 可在单张 Hopper 显卡上运行"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "Perplexity 发布开放权重研究模型 Hydra 1 Flash，多个副本分工查证"
+    },
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "Replit 收购开源编程智能体 Cline，为其史上最大一笔收购"
+    },
+    {
+     "id": "itm-tech-4",
+     "src": "全网科技",
+     "t": "OpenCode 2.6 弃用 Electron，改用 Rust 原生桌面应用"
+    }
+   ],
+   "title": "小而可自托管的智能",
+   "why": "Mistral 的 Nano 把前沿级模型塞进单张显卡，Hydra 以 MIT 许可放出可自托管的研究模型，Replit 收购 Cline 看中的正是其本地部署能力，OpenCode 则把桌面应用从浏览器外壳里瘦身出来；效率与自托管正在变成同一条产品线。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "Anthropic 公开数百条生物猜想，出资至多 1 亿美元请实验室验证"
+    },
+    {
+     "id": "itm-tech-7",
+     "src": "全网科技",
+     "t": "思科防火墙 10.0 分漏洞正被利用，修复九月已发布而公告十二月才出"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "Linux 内核 Dirty Wrap 漏洞潜伏八年，普通用户可提权至 root"
+    }
+   ],
+   "title": "想法很多，验证很贵",
+   "why": "Anthropic 的生物猜想需要花钱请实验室逐条证伪，思科的防火墙修复九月就已发布却到十二月仍在被利用，Linux 的提权漏洞在内核里躺了八年才被发现；产生答案与修复都已不难，难的是有人去验证、去落地。"
+  }
+ ]
+}
