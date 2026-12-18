@@ -1,0 +1,218 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "曼焦内因杀害医保公司首席执行官被判35年以上监禁",
+    "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "summary": "路易吉·曼焦内因杀害联合健康集团首席执行官布赖恩·汤普森被判处35年以上监禁。庭审中汤普森家人陈述了悲痛，曼焦内就这起针对性杀害作了详细道歉。",
+    "pub": "Fri, 18 Dec 2026 22:41:40 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg"
+   },
+   {
+    "headline": "乌克兰袭击通往克里米亚的俄罗斯大桥，俄方称",
+    "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "summary": "俄罗斯称乌克兰袭击了通往克里米亚的一座俄罗斯大桥，这是俄方就袭击作出的最新表态。俄交通部表示列车服务一度暂停，但大桥受损程度尚不清楚。",
+    "pub": "Fri, 18 Dec 2026 21:45:15 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg"
+   },
+   {
+    "headline": "美军士兵因押注马杜罗下台获利40万美元被判电汇欺诈",
+    "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+    "summary": "美军士兵甘农·肯·范戴克因在押注委内瑞拉领导人马杜罗被推翻中获利40万美元，被判电汇欺诈罪成立。他另有四项指控被判无罪，包括非法使用机密信息押注马杜罗被抓获。",
+    "pub": "Fri, 18 Dec 2026 23:17:49 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "法官推翻特朗普在关塔那摩关押移民拘留者的政策",
+    "url": "https://www.cnn.com/2026/12/18/politics/judge-trump-cant-use-gitmo-detention-migrants-removal",
+    "summary": "联邦法官斯帕克尔·苏克纳南裁定，特朗普政府不得使用古巴关塔那摩湾海军基地关押移民拘留者。法官认为联邦法律未授权国土安全部在境外设立移民拘留设施，实施程序也不符合行政程序法。",
+    "pub": "Fri, 18 Dec 2026 18:16:08 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2025-02-22t183412z-350945974-rc23zcaiq5ez-rtrmadp-3-usa-trump-migration-deportations.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "美国国会通过八年来首部农业法案，涉及食品券与农药",
+    "url": "https://www.cnn.com/2026/12/18/politics/farm-bill-snap-vote",
+    "summary": "美国国会通过新的五年期农业法案，这是2018年以来首部综合农业与营养法案，参议院以88票对9票通过。法案将食品券资格收紧推迟至2029年底，并延后农药安全审查期限。",
+    "pub": "Fri, 18 Dec 2026 15:50:04 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/01-2026-12-11t225405z-1799390816-rc2w5pawxqsw-rtrmadp-3-usa-congress-shutdown.jpg?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "约翰逊为推翻特朗普爱泼斯坦文件否决辩护，称必须伸张正义",
+    "url": "https://www.cnn.com/2026/12/18/politics/mike-johnson-trump-veto-epstein-files",
+    "summary": "众议院议长迈克·约翰逊为投票推翻特朗普对爱泼斯坦文件法案的否决辩护，称必须为相关罪行伸张正义并维护国会权力。他同时表示理解特朗普对法案可能引发诉讼的担忧。",
+    "pub": "Fri, 18 Dec 2026 21:05:56 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-17t154748z-644480159-rc2q9pax8iyq-rtrmadp-3-usa-trump-epstein.JPG?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "土耳其防长称土方希望处置俄制S-400系统",
+    "url": "https://www.reuters.com/world/asia-pacific/turkey-wants-dispose-russian-s-400s-defence-minister-says-2026-12-18/",
+    "summary": "土耳其国防部长居莱尔表示，土耳其希望处置其俄制S-400防空系统，以化解与华盛顿的长期争议。土耳其2019年因购买S-400被移出美国F-35项目，处置该系统是重返项目的条件。",
+    "pub": "Fri, 18 Dec 2026 19:44:40 GMT",
+    "image": ""
+   },
+   {
+    "headline": "联合国安理会支持联黎部队分阶段撤出黎巴嫩",
+    "url": "https://www.reuters.com/world/middle-east/un-security-council-backs-phased-unifil-exit-lebanon-2026-12-18/",
+    "summary": "联合国安理会通过决议，规定驻黎巴嫩维和部队联黎部队在2027年内分阶段撤离，结束近五十年的部署。撤离将按安全条件推进，期间部队继续协助黎军排雷并在黎以两军间联络协调。",
+    "pub": "Fri, 18 Dec 2026 19:37:30 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国将47家实体列入贸易黑名单，包括Megaspeed印尼公司",
+    "url": "https://www.reuters.com/world/us-adds-47-entities-including-megaspeed-indonesia-trade-blacklist-2026-12-18/",
+    "summary": "美国商务部将47家实体列入贸易黑名单，包括Megaspeed印尼公司，理由是涉嫌向未经授权用户转移先进半导体与服务器。此举正值华盛顿计划出台芯片追踪要求，防止芯片转移至中国。",
+    "pub": "Fri, 18 Dec 2026 18:31:14 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "美股再涨，创下两年前四月以来最佳三日表现",
+    "url": "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7",
+    "summary": "美国股市周五再涨，标普500指数上涨1.5%，创下两年前四月以来的最佳三日表现。此次上涨延续了前一日的强劲涨势，AI相关股票持续走强。",
+    "pub": "Fri, 18 Dec 2026 14:42:04 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/5fab2439a0fec9d5edf571e5897b6cbb4ca5460b/_large.jpeg"
+   },
+   {
+    "headline": "众议院道德委员会将共和党议员米尔斯移送刑事调查",
+    "url": "https://apnews.com/article/cory-mills-ethics-criminal-investigation-cash-deposits-a6396b18abe9ffe3e58b34632cdd8b6f",
+    "summary": "众议院道德委员会周五将佛罗里达州共和党议员科里·米尔斯移送司法部，涉及其45万美元来源不明的现金存款。委员会称这些存款是其全面调查的核心，米尔斯可能面临刑事指控。",
+    "pub": "Fri, 18 Dec 2026 15:20:26 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/bf926ad966d466364cd064bb58f029756fba62e2/_xlarge.jpeg"
+   },
+   {
+    "headline": "九次躲过处决的格洛西普呼吁美国废除死刑",
+    "url": "https://apnews.com/article/richard-glossip-death-sentence-free-oklahoma-0d09df91ba834c8e9450359360221aac",
+    "summary": "前死刑犯理查德·格洛西普周五表示，美国应废除死刑，其案件表明司法系统无法保证无辜者不会被处决。格洛西普曾九次躲过处决，在死囚牢房中被称为“猫男”。",
+    "pub": "Fri, 18 Dec 2026 19:43:55 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/2326d34af26e4f349c2c737249b7f21ed7bfea5f/_large.webp"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "法国议会通过2027年预算，极左翼不信任动议均告失败",
+    "url": "https://www.barrons.com/articles/french-parliament-passes-2027-budget-as-no-confidence-measures-fail-98a518cc",
+    "summary": "法国议会周五晚完成2027年国家预算的通过程序，极左翼提出的四项不信任动议均未能获得足够支持。预算案由此在议会获得通过。",
+    "pub": "Fri, 18 Dec 2026 16:33:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/050d83ec113844ae41f589a062735bfaab62a49d/_large.jpeg"
+   },
+   {
+    "headline": "艾森科特称以色列在可预见的未来不会离开加沙",
+    "url": "https://www.barrons.com/articles/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future-38996d73",
+    "summary": "以色列前军方高层艾森科特表示，以军在可预见的未来不会撤出加沙，称其将在很长一段时间内留在当地。持续三年多的战争已造成数千人死亡，但尚未击败哈马斯。",
+    "pub": "Fri, 18 Dec 2026 16:26:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/54a54e8ce2c981bd655e12c89b7de212dd2f9134/_large.jpeg"
+   },
+   {
+    "headline": "纽约地铁遇害中国厨师梁杰基葬礼举行，悼念者呼吁改革量刑",
+    "url": "https://www.barrons.com/articles/we-are-jacky-funeral-held-for-chinese-chef-killed-on-ny-subway-93161379",
+    "summary": "在纽约地铁遇害的中国厨师梁杰基的悼念活动周五举行，悼念者呼吁修改青少年暴力量刑法律。梁杰基此前在地铁袭击中身亡，其葬礼在纽约举行。",
+    "pub": "Fri, 18 Dec 2026 13:10:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/a7e2841e0b3407d77f67f856929cb48826384a7f/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "德国赋予情报机构大幅新权力，批评者称侵犯公民自由",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+    "summary": "德国一项新法律大幅扩大情报机构权力，旨在强化被盟友指为低效的情报部门，背景是与俄罗斯的紧张关系加剧。批评者认为该立法侵犯了公民自由。",
+    "pub": "Fri, 18 Dec 2026 13:58:02 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "智利消防员纵火致138人死亡，警方仍在追问原因",
+    "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html",
+    "summary": "智利两年前一场野火造成138人死亡，调查发现本应灭火的消防人员正是纵火者。涉案消防与林业人员已被判处长期监禁，警方仍在调查纵火动机。",
+    "pub": "Fri, 18 Dec 2026 19:23:25 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-chile-firefighters-promo/18int-chile-firefighters-mlck-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "黎巴嫩夜间冲突考验真主党是否仍主导局势",
+    "url": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html",
+    "summary": "黎巴嫩连夜冲突考验真主党是否仍能主导局势，该组织虽处于一代人以来最弱的处境，其力量与支持者仍使首都贝鲁特陷入停滞。与此同时，黎巴嫩政府正对真主党采取更强硬立场。",
+    "pub": "Fri, 18 Dec 2026 10:27:39 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-Lebanon-Protest-qzjl/00int-Lebanon-Protest-qzjl-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "秘鲁山体滑坡致21人死亡，厄尔尼诺肆虐拉美",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "summary": "秘鲁一场山体滑坡造成21人死亡，厄尔尼诺引发的洪水同时迫使巴拉圭3万多户家庭离开家园。该气候现象正在拉丁美洲多地造成破坏。",
+    "pub": "Fri, 18 Dec 2026 19:23:13 GMT",
+    "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
+   },
+   {
+    "headline": "加拿大最高法院以种族定性为由禁止任意拦截车辆",
+    "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+    "summary": "加拿大最高法院周五裁定，允许警察任意拦截驾驶者的法律违反了宪法权利，指出种族在拦截对象选择中起了很大作用。此前魁北克警察拥有广泛的拦车裁量权。",
+    "pub": "Fri, 18 Dec 2026 17:18:16 GMT",
+    "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb"
+   },
+   {
+    "headline": "联合国警告赤道几内亚可能将被美国驱逐者遣返厄立特里亚",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "summary": "联合国警告，赤道几内亚可能将一名被美国驱逐的厄立特里亚男子遣返回厄立特里亚。该男子菲利蒙·吉尔迈曾在美国寻求庇护，虽获免于遣返的保护仍被驱逐至赤道几内亚。",
+    "pub": "Fri, 18 Dec 2026 20:06:26 GMT",
+    "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "古巴国内生产总值崩塌，美国实施新制裁",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+    "summary": "美国宣布对古巴金融服务、制造业与能源部门实施新制裁，古巴国内生产总值今年预计收缩12%。美国的施压行动加剧了古巴经济的困境。",
+    "pub": "Fri, 18 Dec 2026 22:43:57 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b259ed8-1797627608.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "美国政府将把特朗普关税退款扩大至小型进口商",
+    "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+    "summary": "美国政府将把特朗普关税的退款扩大至小型进口商，此前被排除在政府电子关税退款系统之外的小型进口商现在将获得使用资格。这一调整扩大了可申请退款的进口商范围。",
+    "pub": "Fri, 18 Dec 2026 22:14:40 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae16e805e42-1793158784.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "联合国教科文组织非物质文化遗产名录如何成为政治焦点",
+    "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+    "summary": "联合国教科文组织设立非物质文化遗产名录的初衷是帮助社区传承传统，但遗产列名经常引发争议。报道梳理了该名录如何成为政治争论的焦点。",
+    "pub": "Fri, 18 Dec 2026 22:21:51 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2596a09a135-1797625504.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]

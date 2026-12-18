@@ -1,0 +1,203 @@
+{
+ "ai": {
+  "title": "语音睁眼，证明先行",
+  "overview": "语音第一次同时拥有耳朵和眼睛：OpenAI 的新模型能边听边说边看，谷歌则把为智能体跑腿的模型做得更快更省。与此同时，要求先证明再放行的声音变响了，四州起诉九家实验室，Anthropic 拿出一门要求代码自带证明的语言，谷歌的网络安全模型也只对审查过的防御者开放。机器人把任务时域拉长了十倍，视频模型把成片缩短到三十秒，能力仍在加速，只是每一次加速旁边，都站着一个要求核对的人。",
+  "items": [
+   {
+    "headline": "OpenAI 发布 GPT-Live-1.2，语音模型能边听边说边看摄像头",
+    "summary": "OpenAI 12 月 18 日发布全双工语音模型 GPT-Live-1.2，能同时聆听、说话并处理手机摄像头或共享屏幕的实时画面，已成为 ChatGPT Plus、Pro、Business 与 Enterprise 用户的默认语音模型，实时视频与屏幕共享在 iOS 与 Android 上线，免费与 Go 用户使用仅音频的 Quip 版，API 按分钟计费、含视频时每分钟 0.07 美元，摄像头只在用户主动开启后才工作。值得注意：语音助手从回答问题变成了陪着做事，接下来被考验的不是它听得懂多少，而是它看着现场时判断何时开口、何时闭嘴的分寸。",
+    "source": "TechCrunch",
+    "heat": "12 月 18 日发布；新增 15 种声音，共 41 种",
+    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+   },
+   {
+    "headline": "美国四州起诉九家 AI 公司，要求高风险模型先经独立核验再发布",
+    "summary": "罗德岛、肯塔基、新罕布什尔与新墨西哥四州的总检察长 12 月 16 日在罗德岛联邦法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 与阿里巴巴、DeepSeek、月之暗面、Z.ai 等九家开发商，不索赔罚款，而是要求法院叫停可能造成大规模危害的高风险模型的训练与发布，直到法院认可的独立监督者确认其足够安全，并要求企业拿出至少一成算力做安全研究。值得注意：诉讼把实验室自己的警告写进了诉状，安全不再只是发布会上的承诺，而可能变成开工前要先通过的审查。",
+    "source": "USA TODAY",
+    "heat": "12 月 16 日立案；同时申请初步禁令",
+    "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/"
+   },
+   {
+    "headline": "谷歌发布 Gemini Helium，为并行子智能体提速降耗",
+    "summary": "谷歌 12 月 18 日发布 Gemini Helium，取代上线仅一个多月的 Hydrogen，面向高频工作量、并行子智能体与日常复杂任务，价格与前任相同，为每百万输入 token 1.50 美元、输出 7.50 美元，上下文窗口 100 万 token，谷歌称其在默认档位以少四成以上的输出 token 达到前任的最高智能分，内部实测编码成本降低两到三成、开发者的撤销率降低四成。值得注意：大模型负责规划、小模型负责跑腿的分工正在定型，智能体的成本账开始按子任务而不是按对话来算。",
+    "source": "9to5Google",
+    "heat": "12 月 18 日发布；智能指数 55 分",
+    "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+   },
+   {
+    "headline": "谷歌发布网络安全模型 Gemini Titanium，只对审查过的防御者开放",
+    "summary": "谷歌 DeepMind 12 月 16 日发布首个专用网络安全模型 Gemini Titanium，仅通过 Fairwind Beacon 向关键基础设施运营方、盟国政府与获授权的安全服务商开放，谷歌称五名外部研究者在 48 小时试用中报告了一百多个此前未知的零日漏洞，其 Chrome 团队用该模型在 Chromium 中找到 140 个此前未知漏洞，相关发现均在负责任披露流程中，API 价格为每百万输入 token 6 美元。值得注意：找漏洞的能力强到需要先审查使用者的资格，防御与攻击之间隔着的只剩一道准入手续。",
+    "source": "The Daily Star",
+    "heat": "谷歌称 48 小时发现 100 多个零日",
+    "url": "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376"
+   },
+   {
+    "headline": "Anthropic 开源 Rattle，要求 AI 写的代码自带数学证明",
+    "summary": "Anthropic 12 月 17 日在 GitHub 以 Apache 2.0 许可发布 Rattle，一门类似 Rust 的依赖类型语言，函数须写明前置与后置契约，证明由同仓的证明助手 AnTT 检查并一直验到 x86 Linux 可执行字节，仓库含已验证的 zlib 等示例，Anthropic 同时声明这是未经安全审计、不再维护的研究预览，前端翻译与证明内核本身仍在可信基之内。值得注意：当模型写下大部分代码时，逐行读代码的审查方式会失效，证明成了少数还能跟上生成速度的核对手段。",
+    "source": "Anthropic",
+    "heat": "GitHub 约 2,629 星；HN 233 分",
+    "url": "https://github.com/anthropics/rattle"
+   },
+   {
+    "headline": "Physical Intelligence 发布机器人模型 π1，任务时域拉长到近七分钟",
+    "summary": "Physical Intelligence 12 月 16 日发布机器人基础模型 π1，把动作与图像、视频、语言一起纳入预训练，公司称其物理任务时域为近七分钟，即在该时长内仍能完成约一半任务步骤，相比八个月前 π0.7 的 39 秒提升约十倍，评估覆盖三百多条程序生成的指令与一万多段未见过的杂乱场景，路透社同日报道该公司完成逾 15 亿美元融资、估值 206 亿美元。值得注意：机器人竞争的刻度从单步动作换成了能坚持做完多长的活，只是这把尺子目前仍由参赛者自己拿着。",
+    "source": "Physical Intelligence",
+    "heat": "12 月 16 日发布；报道融资逾 15 亿美元",
+    "url": "https://www.pi.website/blog/pi1"
+   },
+   {
+    "headline": "Meta 发布 Muse Video 2 与 Image 2，三十秒成片带同步声音",
+    "summary": "Meta 12 月 16 日发布 Muse Video 2 与 Muse Image 2，前者可生成最长 30 秒、带与画面同步的对白与音效的视频并支持续写与关键帧编辑，后者负责生成与编辑图像，两款模型已在 Muse 应用与 Meta Model API 上线，API 价格为视频每秒 0.08 美元、图像每张 0.01 美元，生成内容带有不可见的 AI 标识水印。值得注意：短视频的制作单位从拍摄变成了描述，创作者接下来要比拼的，是把一句想法说清楚的能力。",
+    "source": "Meta",
+    "heat": "12 月 16 日发布；30 秒成片 2.40 美元",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/amp/"
+   },
+   {
+    "headline": "马斯克称 Grok 4.8 下周发布，自承还不是领先模型",
+    "summary": "埃隆·马斯克 12 月 17 日在 X 上表示，1.7 万亿参数的 Grok 模型正在强化学习阶段，将于下周以 Grok 4.8 发布，他称其较 4.7 有明显进步但还不是领先模型，1.8 万亿参数的循环架构模型将在三到四周后以 Grok 4.9 发布，3.6 万亿参数模型则于 12 月 24 日开始训练，帖子未公布基准成绩、价格与上线顺序。值得注意：把丑话说在前面的发布节奏很少见，真正的考验要等独立基准出来后，才知道参数之外的差距还有多少。",
+    "source": "TeslaNorth",
+    "heat": "12 月 17 日 X 帖；未公布基准成绩",
+    "url": "https://teslanorth.com/2026/12/17/musk-grok-4-8-grok-4-9-release-timeline/"
+   }
+  ]
+ },
+ "tech": {
+  "title": "档案熄灯，默认收紧",
+  "overview": "一座装着七千多万本书的影子图书馆熄了灯，运营者说数据大多已经备份，只是入口没有了。同一天，默认设置成了各方争夺的领地：谷歌为默认开启的儿童 AI 付出一笔纪录罚金，德国要求运营商无差别留存 IP 地址三个月，未登录的谷歌搜索在第三十条结果后关上了门。更深一层，微软因为 AI 能攻破旧加密而提前了后量子迁移，两个身份系统的漏洞则提醒人们，钥匙放错了地方，再好的锁也只是摆设。",
+  "items": [
+   {
+    "headline": "影子图书馆 Anna's Archive 停运，运营者称被锁在服务器之外",
+    "summary": "Anna's Archive 12 月 16 日在其剩余域名上贴出告别信，称因疑似执法行动被锁在服务器之外、也无法动用大部分捐款，志愿团队平安但项目很可能就此结束，该站 2022 年在 Z-Library 被打击后创立，关停前索引约 7200 万册图书与 2.4 亿篇论文，此前已在美国吃到合计约 3.4 亿美元的缺席判决，团队称数据大多已被志愿者与少数公司备份并公布了源码与验签公钥。值得注意：入口可以一夜消失，副本却很难，保存与访问从此成了两件分开的事。",
+    "source": "Engadget",
+    "heat": "HN 相关帖 3,847 分、1,062 条评论",
+    "url": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+    "discuss": "https://news.ycombinator.com/item?id=50924202"
+   },
+   {
+    "headline": "谷歌与 FTC 达成 10 亿美元和解，为默认开启儿童版 Gemini 付费",
+    "summary": "美国联邦贸易委员会 12 月 16 日宣布，谷歌将支付 10 亿美元和解其违反儿童隐私规则的指控，这是该规则下有史以来最大的罚金，FTC 指控谷歌在未充分通知家长并取得同意的情况下，为 13 岁以下儿童默认开启 Gemini 聊天机器人与搜索中的 AI 功能，拟议命令要求谷歌为儿童提供不含 AI 对话模式的搜索版本，并删除未经家长同意保留的儿童个人信息，命令尚待法院批准。值得注意：默认开启省下的每一次点击，最终都要由同意这一步来偿还，儿童产品尤其如此。",
+    "source": "FTC",
+    "heat": "12 月 16 日宣布；COPPA 规则下最大罚金",
+    "url": "https://www.ftc.gov/"
+   },
+   {
+    "headline": "微软把后量子加密期限提前到 2027 年底，理由是 AI 攻得动旧数学",
+    "summary": "微软 12 月 18 日宣布，将关键产品与服务迁移到混合后量子加密的目标从 2029 年提前到 2027 年底，此前美国国家安全局在 12 月 2 日警告称前沿 AI 实验室的发现已影响部分现行加密系统的安全，微软同时加入 Linux 基金会的后量子密码联盟，并计划在 2027 年初推出帮助企业盘点旧加密的工具，详细路线图将于 2027 年 1 月底公布。值得注意：换锁的理由第一次不是更快的量子计算机，而是已经在工作的 AI，迁移的时钟因此走得比原计划快。",
+    "source": "Reuters",
+    "heat": "12 月 18 日宣布；期限由 2029 年提前两年",
+    "url": "https://www.reuters.com/technology/microsoft-speeds-up-post-quantum-encryption-overhaul-after-nsa-warning-ai-2026-12-18/"
+   },
+   {
+    "headline": "谷歌搜索未登录只给看前三十条，第四页起要求登录",
+    "summary": "自 12 月 16 日起，未登录用户在谷歌搜索只能翻看前三页共 30 条结果，打开第四页会看到要求登录以证明是真人的提示页，多家排名追踪服务商报告第 31 名之后的排名无法再刷新、只能沿用旧数据，谷歌尚未就此置评，变化发生在 12 月核心更新推送期间，报道者认为主要目标是抓取搜索结果的机器人与数据服务商。值得注意：当第一页被广告与 AI 摘要占满时，深处的结果反而成了普通人偶尔真正需要的东西，而门恰好关在了那里。",
+    "source": "Search Engine Roundtable",
+    "heat": "HN 470 分、267 条评论",
+    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+    "discuss": "https://news.ycombinator.com/item?id=50928360"
+   },
+   {
+    "headline": "德国议会通过 IP 地址留存法，运营商须无差别保存三个月",
+    "summary": "德国联邦议院 12 月 18 日通过法律，要求互联网接入服务商将分配给用户的 IP 地址与账户持有人信息无差别留存三个月，执政的联盟党与社民党投了赞成票，绿党、左翼党与选择党反对，法律只存连接与持有人信息、不存通信内容，调查人员仍须有具体犯罪的初步嫌疑才能调取，Freifunk 等不收集用户数据的社区网络获得豁免，预计 2027 年年中开始实施。值得注意：争论了二十年的问题以留存为答案落定，剩下的悬念是三个月这个期限在法院与现实中能站多久。",
+    "source": "PopPress",
+    "heat": "12 月 18 日通过；HN 相关帖约 206 条评论",
+    "url": "https://www.poppress.de/en/germany-s-bundestag-approves-three-month-ip-address-retention-law-48037/",
+    "discuss": "https://news.ycombinator.com/item?id=50950000"
+   },
+   {
+    "headline": "Keycloak 身份代理漏洞可冒充任意用户，9.6 分修复已发布",
+    "summary": "红帽 12 月 15 日披露开源身份服务器 Keycloak 的严重漏洞 CVE-2026-127227（CVSS 9.6），在启用外部身份代理的领域中，攻击者只要拥有受信任身份提供商的普通账号，就能利用会话中未绑定完成者的完成标记，冒充包括管理员在内的任意本地用户登录，无需对方密码与多因素认证，修复已随 Keycloak 26.8.3 等版本发布且无可用缓解办法，公开利用代码已经出现。值得注意：完成标记只记了事做完了、没记是谁做的，身份系统里这种少记一笔的疏忽，代价是整扇门。",
+    "source": "NVD",
+    "heat": "HN 351 分、102 条评论；CVSS 9.6",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+    "discuss": "https://news.ycombinator.com/item?id=50942394"
+   },
+   {
+    "headline": "macOS 系统钥匙串主密钥曾可被任意本地程序取走，已在 27.3 修复",
+    "summary": "安全研究者 Nicolas Seriot 公开的分析显示，macOS 15.7.4 至 27.3 beta 2 的 securityd 守护进程存在缺陷，任意本地进程、包括非管理员与沙盒程序，都能通过旧版 CSSM 接口以空凭据调用提取函数，无提示地拿到系统钥匙串主密钥并离线解密其中的 Wi-Fi 与 VPN 密码、私钥等机器级秘密，根源是提取函数收了凭据参数却从不检查，该问题 8 月 6 日报告、12 月 14 日随 macOS 27.3 修复。值得注意：守门人收下了证件却没有看，这种漏洞不需要高明的攻击，只需要有人多问一句。",
+    "source": "Nicolas Seriot",
+    "heat": "12 月 14 日已修复；HN 相关帖 61 分",
+    "url": "https://seriot.ch/security/macos_securityd_system.html",
+    "discuss": "https://news.ycombinator.com/item?id=50943225"
+   },
+   {
+    "headline": "Signal 机器码获形式化验证，证明共约四百万行 Lean 代码",
+    "summary": "一篇 arXiv 论文介绍 AlphaProof Code 框架，由人类与 AI 智能体共同编写 Lean 规约、再由自主智能体生成机器可检的证明，作者用它验证了 Signal 参考实现 libsignal 已编译机器码的关键安全性质，证明总量约 400 万行 Lean 代码，建立在约 1.5 万行人工审定的 Signal 规约与约 1.5 万行 Arm 机器码语义模型之上，作者称这是首个针对广泛部署的密码实现未改动编译代码的安全证明。值得注意：证明的终点从源代码移到了真正运行的字节上，信任的范围随之缩小到规约与硬件模型这两处。",
+    "source": "arXiv",
+    "heat": "HN 67 分、18 条评论；证明约 400 万行",
+    "url": "https://arxiv.org/abs/2612.26424",
+    "discuss": "https://news.ycombinator.com/item?id=50946331"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "title": "先证明，再放行",
+   "why": "四州的诉讼要求高风险模型先经独立核验，Rattle 要求代码自带可检的证明，Signal 的机器码证明则把核对推进到运行的字节；三件事的共同点是，不再接受做出来的人自己说没问题。",
+   "evidence": [
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "美国四州起诉九家 AI 公司，要求高风险模型先经独立核验再发布"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "Anthropic 开源 Rattle，要求 AI 写的代码自带数学证明"
+    },
+    {
+     "id": "itm-tech-8",
+     "src": "全网科技",
+     "t": "Signal 机器码获形式化验证，证明共约四百万行 Lean 代码"
+    }
+   ]
+  },
+  {
+   "title": "加密的期限被 AI 改写",
+   "why": "Titanium 展示了 AI 找漏洞的速度，微软因此把后量子迁移提前两年，macOS 的主密钥漏洞则说明旧系统里仍有没人检查的门；攻与守都在加速，中间留给拖延的时间变少了。",
+   "evidence": [
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "谷歌发布网络安全模型 Gemini Titanium，只对审查过的防御者开放"
+    },
+    {
+     "id": "itm-tech-3",
+     "src": "全网科技",
+     "t": "微软把后量子加密期限提前到 2027 年底，理由是 AI 攻得动旧数学"
+    },
+    {
+     "id": "itm-tech-7",
+     "src": "全网科技",
+     "t": "macOS 系统钥匙串主密钥曾可被任意本地程序取走，已在 27.3 修复"
+    }
+   ]
+  },
+  {
+   "title": "默认设置即是政策",
+   "why": "GPT-Live 的摄像头默认关闭、要用户亲手打开，谷歌却为默认开启儿童 AI 付了十亿美元，德国把留存设成了无差别的默认，谷歌搜索则把登录设成了看深处结果的默认；今天争的都是同一件事，未经询问时系统应该站在哪一边。",
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "OpenAI 发布 GPT-Live-1.2，语音模型能边听边说边看摄像头"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "谷歌与 FTC 达成 10 亿美元和解，为默认开启儿童版 Gemini 付费"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "德国议会通过 IP 地址留存法，运营商须无差别保存三个月"
+    },
+    {
+     "id": "itm-tech-4",
+     "src": "全网科技",
+     "t": "谷歌搜索未登录只给看前三十条，第四页起要求登录"
+    }
+   ]
+  }
+ ],
+ "editor_note": "能力先到，证明与同意随后。"
+}
