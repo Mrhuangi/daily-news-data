@@ -1,0 +1,218 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "罗马尼亚指控俄罗斯袭击其水域内三艘货船",
+    "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "summary": "罗马尼亚指控俄罗斯在其水域内袭击三艘货船，罗马尼亚是北约成员国。报道称，欧洲对俄罗斯针对支持乌克兰国家的举动担忧正在加剧。",
+    "pub": "Sat, 19 Dec 2026 17:22:40 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg"
+   },
+   {
+    "headline": "美国拟向以色列出售60亿美元武器，民主党高层称愤怒",
+    "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "summary": "一名民主党高层对美国向以色列出售60亿美元武器的计划表示愤怒。美国国务院称，将向四个盟友出售总计78亿美元的武器，其中包括这笔对以军售。",
+    "pub": "Sat, 19 Dec 2026 19:12:38 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg"
+   },
+   {
+    "headline": "乌克兰称已锁定基辅汽车炸弹案嫌疑人，该案致一名高级将领身亡",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "summary": "乌克兰称已确认基辅汽车炸弹案的嫌疑人，该爆炸导致一名高级将领身亡。乌克兰官员未公布这名拟以恐怖主义罪名缺席起诉的男子姓名。",
+    "pub": "Sat, 19 Dec 2026 15:59:59 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "内塔尼亚胡下台后走上街头，动员反对艾森科特新政府",
+    "url": "https://www.cnn.com/2026/12/19/middleeast/netanyahu-supporter-protest-israel-latam-intl?cid=external-feeds_iluminar_meta",
+    "summary": "内塔尼亚胡在失去权力后，将反对取代他的艾森科特新政府的斗争带上街头。周六晚，特拉维夫聚集了大量右翼集会人群，警方在当地部署了大批警力。",
+    "pub": "Sat, 19 Dec 2026 20:07:14 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-19t190258z-2032058424-rc25bpa7unga-rtrmadp-3-israel-protests.JPG?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "叙利亚与尼泊尔要求联合国独立调查以军炮火致四名维和人员身亡事件",
+    "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl?cid=external-feeds_iluminar_meta",
+    "summary": "叙利亚与尼泊尔周六要求联合国牵头独立调查四名尼泊尔维和人员身亡事件，他们死于周三以色列在缓冲区内的炮火。以色列称已展开自身调查，军方表示一枚炮弹误击了联合国维和哨所。",
+    "pub": "Sat, 19 Dec 2026 14:51:20 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal.JPG?c=16x9&q=w_800,c_fill"
+   },
+   {
+    "headline": "士气低落的年轻保守派对未来与万斯意见分裂",
+    "url": "https://www.cnn.com/2026/12/19/politics/jd-vance-turning-point-americafest?cid=external-feeds_iluminar_meta",
+    "summary": "在年轻保守派的聚会上，士气低落的与会者对自身未来以及副总统万斯的看法出现分裂。报道称，中期选举共和党大败的余波仍笼罩这场聚会，万斯是否应带领该党向前成为争论焦点。",
+    "pub": "Sat, 19 Dec 2026 16:02:34 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26353718191581.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "约旦将处决三名致命教堂袭击案男子，官方媒体称",
+    "url": "https://www.reuters.com/world/middle-east/jordan-execute-three-men-over-deadly-church-attack-state-media-says-2026-12-19/",
+    "summary": "约旦官方媒体周六晚报道，约旦将很快处决三名男子，他们因实施10月一起致命教堂袭击被判死刑。袭击发生在卡拉克省，枪手在哈穆德村一座希腊东正教教堂的葬礼上开火，造成九人死亡。",
+    "pub": "Sat, 19 Dec 2026 22:07:41 GMT",
+    "image": ""
+   },
+   {
+    "headline": "梅拉尼娅·特朗普指责共和党议员就爱泼斯坦档案散布毫无根据的谎言",
+    "url": "https://www.reuters.com/world/us/melania-trump-accuses-republican-lawmaker-baseless-lies-about-epstein-files-2026-12-19/",
+    "summary": "美国第一夫人梅拉尼娅·特朗普周六指责共和党众议员托马斯·马西在没有证据的情况下暗示爱泼斯坦档案含有关于她的尴尬内容。她在X上要求马西引用档案中任何一段能证明其说法的内容。",
+    "pub": "Sat, 19 Dec 2026 22:28:59 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美方将塞尔维亚工厂爆炸与俄罗斯军事情报机构格鲁乌关联，《纽约时报》称",
+    "url": "https://www.reuters.com/world/us-links-russias-gru-military-intelligence-serbia-plant-blasts-nyt-reports-2026-12-19/",
+    "summary": "据《纽约时报》报道，美国情报界评估认为俄罗斯军事情报局格鲁乌是塞尔维亚爆炸物工厂爆炸的幕后方。12月12日的爆炸造成14人死亡、数百栋房屋损毁。",
+    "pub": "Sat, 19 Dec 2026 20:21:06 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "俄亥俄州最高法院维持该州对跨性别青少年的激素治疗与青春期阻滞剂禁令",
+    "url": "https://apnews.com/article/transgender-affirming-care-ohio-dewine-15dacf30564599fa7816653d9aace18c",
+    "summary": "俄亥俄州最高法院周六维持该州对未成年人的性别肯定护理禁令，推翻了下级法院认定该禁令违宪的裁决。第68号众议院法案禁止医生开具激素治疗或青春期阻滞剂。",
+    "pub": "Sat, 19 Dec 2026 21:36:25 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/7696d64a028d8c7bb000c966bdfb0ef4b2229b1c/_xlarge.jpeg"
+   },
+   {
+    "headline": "美军袭击东太平洋疑似贩毒船只，三人幸存",
+    "url": "https://apnews.com/article/boat-strike-survivors-drugs-pacific-ocean-trump-9d7dab04c8464eff230a96249c904351",
+    "summary": "美国军方称，其在东太平洋对一艘小船的最新袭击留下三名幸存者。这是特朗普政府针对疑似贩毒船只行动中的又一次打击，船只被指与贩毒有关。",
+    "pub": "Sat, 19 Dec 2026 21:06:04 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/067f5e56242b9841d83e2619b26c66c53847dc42/_xlarge.jpeg"
+   },
+   {
+    "headline": "世卫组织总干事抵达刚果东部推动停火，暴力阻碍埃博拉应对",
+    "url": "https://apnews.com/article/congo-ebola-tedros-78031a8d2f121a06f79c811125fe2cee",
+    "summary": "世界卫生组织总干事周六抵达刚果东部时表示，刚果的埃博拉疫情在未受暴力影响的地区已得到控制，但在冲突地区仍在持续。他此行旨在推动停火，以利疫情应对。",
+    "pub": "Sat, 19 Dec 2026 12:18:17 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/f96dd2180cf1dc2521ef11fb6c53e5cbab2bb4f4/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "特朗普发表言论后，古巴领导人誓言若遭攻击将让对方尝到人间地狱",
+    "url": "https://www.barrons.com/articles/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments-0702eafe",
+    "summary": "古巴总统米格尔·迪亚斯-卡内尔周六誓言，任何攻击古巴的人都将尝到人间地狱，这是对特朗普威胁言论的强硬回应。报道称，他同时表示古巴不希望与美国发生军事对抗。",
+    "pub": "Sat, 19 Dec 2026 16:16:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/3667d11b7740a84aece97ddf577dbf622998ab57/_large.jpeg"
+   },
+   {
+    "headline": "哈马斯指责艾森科特公然无视加沙停火",
+    "url": "https://www.barrons.com/articles/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire-4a18475f",
+    "summary": "一名哈马斯高级官员周六指责以色列新任总理加迪·艾森科特无视加沙停火。报道称，艾森科特此前就以色列在加沙的行动发表了相关言论。",
+    "pub": "Sat, 19 Dec 2026 08:00:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/ffb68629b7bb2527dd3baddebe4e983185ff52b1/_large.jpeg"
+   },
+   {
+    "headline": "西班牙铁路运营商遭网络攻击，客户个人数据泄露",
+    "url": "https://www.barrons.com/articles/spain-s-rail-operator-hit-by-cyberattack-6dd5a693",
+    "summary": "西班牙国有铁路运营商Renfe周六表示遭到网络攻击，客户个人数据被泄露。报道称，这起攻击使近期遭网络攻击的机构名单继续扩大。",
+    "pub": "Sat, 19 Dec 2026 09:07:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/d7c6a129a404951e058478f4c9e49ab80493371b/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "波兰称俄罗斯付钱让青少年用煽动性涂鸦破坏纪念碑",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+    "summary": "波兰当局称，波兰战争纪念碑上突然出现的挑衅性涂鸦是俄罗斯为离间波兰与乌克兰所为。波兰方面表示，俄罗斯付钱让青少年实施了这些破坏行为。",
+    "pub": "Sat, 19 Dec 2026 18:17:53 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "法国在抗议与财政危机中通过选举年预算",
+    "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+    "summary": "法国总理塞巴斯蒂安·勒科尔尼周五挺过数次不信任投票，确保预算得以通过。周六，数千人在大批警力戒备下走上街头抗议，法国同时面临财政危机压力。",
+    "pub": "Sat, 19 Dec 2026 19:21:33 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg"
+   },
+   {
+    "headline": "德国赋予情报机构大幅新权力",
+    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+    "summary": "德国一项新法律旨在强化被盟友称为低效的情报机构，背景是与俄罗斯的紧张关系加剧。批评者称，该立法践踏了公民自由，赋予情报机构的权力过大。",
+    "pub": "Fri, 18 Dec 2026 13:58:02 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "厄尔尼诺引发厄瓜多尔灾难性降雨，至少12人死亡",
+    "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+    "summary": "厄瓜多尔沿海城镇圣维森特等地遭持续暴雨与山洪袭击，社区被摧毁，至少12人死亡。救援人员正在圣维森特搜寻幸存者，降雨由厄尔尼诺加剧。",
+    "pub": "Sat, 19 Dec 2026 18:33:08 GMT",
+    "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d"
+   },
+   {
+    "headline": "秘鲁山体滑坡致21人死亡，厄尔尼诺在拉美造成破坏",
+    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "summary": "秘鲁一场山体滑坡造成21人死亡，厄尔尼诺在拉丁美洲多地造成破坏。另有洪水在厄瓜多尔造成11人死亡，巴拉圭有三万多户家庭被迫离开家园。",
+    "pub": "Sat, 19 Dec 2026 06:49:56 GMT",
+    "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
+   },
+   {
+    "headline": "联合国警告：赤道几内亚可能将被美国驱逐的男子遣返厄立特里亚",
+    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "summary": "联合国警告称，一名曾在美国寻求庇护、尽管已获免于遣返保护仍被驱逐到赤道几内亚的厄立特里亚男子，可能被遣返回厄立特里亚。这名男子名为菲利蒙·吉尔迈。",
+    "pub": "Fri, 18 Dec 2026 20:06:26 GMT",
+    "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "联合国将设看守领导人：目前已知情况",
+    "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss",
+    "summary": "联合国安理会成员将于周一开会，正式确认其临时领导人的人选。报道梳理了关于这名看守领导人的目前已知情况，包括安理会确认人选的安排。",
+    "pub": "Sat, 19 Dec 2026 23:11:19 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26fb329819-1797716786.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "孟加拉国安全部队在亲谢赫·哈西娜抗议中打死五人、打伤61人",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss",
+    "summary": "孟加拉国安全部队与被推翻领导人谢赫·哈西娜的支持者在一场抗议中发生冲突。报道称，安全部队在冲突中打死五人、打伤61人。",
+    "pub": "Sat, 19 Dec 2026 22:00:39 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797717425.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "以色列在约旦河西岸实施全面行动限制",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
+    "summary": "以色列在被占领的约旦河西岸展开大规模军事行动，关闭了50多个检查站。报道称，当地实施了全面的行动限制，人员通行受到广泛影响。",
+    "pub": "Sat, 19 Dec 2026 20:52:16 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797713529.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]
