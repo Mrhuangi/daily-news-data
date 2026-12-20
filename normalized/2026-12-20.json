@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-20T07:51:39+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Gizmodo",
    "url": "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "The Daily Star",
    "url": "https://www.thedailystar.net/news/technology/news/former-openai-and-anthropic-researchers-say-safety-was-bent-keep-pace-rivals-4363361",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Meta",
    "url": "https://research.meta.ai/",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "CNBC",
    "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/faster-inference-with-etched",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "AI Frontier Post",
    "url": "https://aifrontierpost.com/articles/epoch-ai-131-models-kimi-k3-glm-5-3-claude-fable-5-similarity-dec18/",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Hacker News",
    "url": "https://project-elyx.github.io/ATor/",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Moneycontrol",
    "url": "https://www.moneycontrol.com/world/us-blacklists-47-entities-including-megaspeed-linked-firms-over-alleged-nvidia-chip-diversion-to-china-article-14107388.html",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Lianhe Zaobao",
    "url": "https://www.zaobao.com.sg/en/news/world/nvidia-expands-export-control-checks-requires-ai-cloud-providers-vet-customers-customers",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Cockroach Labs",
    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "GOV.UK",
    "url": "https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Engadget",
    "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "GrowthEngineer",
    "url": "https://growthengineer.ai/news/gitlab-com-adds-post-quantum-ssh-keys",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "AP",
    "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
    "image": "",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "time-1",
@@ -187,21 +187,10 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/19/luigi-mangione-sentenced-to-more-than-35-years-in-prison-what-happens-next/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0077bfdd27a5fd2d/6b26b7c686f35fefedc47ba0/GettyImages-2308584706.jpg?branch=production",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "time-2",
-   "section": "time",
-   "title": "国会推翻特朗普对爱泼斯坦档案法案的否决，六名共和党人投反对票",
-   "summary": "美国国会周四以压倒性票数推翻总统特朗普对《爱泼斯坦档案透明法案II》的否决，使该法案成为法律。《时代周刊》列出了六名投票反对推翻否决的共和党人。",
-   "insight": "",
-   "source": "时代周刊 TIME",
-   "url": "https://time.com/article/2026/12/17/the-five-republicans-who-voted-against-overriding-trump-s-epstein-files-veto/",
-   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltad5aa6d82acd7057/6b242d285c5be67808c9be8a/GettyImages-2292918422.jpg?branch=production",
-   "published_at": "2026-12-20T07:30:00+08:00"
-  },
-  {
-   "id": "time-3",
    "section": "time",
    "title": "保卫欧洲：北约、俄罗斯与极右翼的崛起",
    "summary": "作者乔舒亚·基廷写道，在对美国军事承诺的严重疑虑之下，欧洲国家终于开始增加军事开支。文章讨论北约、俄罗斯与欧洲极右翼崛起如何共同重塑欧洲安全格局。",
@@ -209,10 +198,10 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/19/defending-europe-nato-russia-and-the-rise-of-the-far-right/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltacd91b8a0fb5dcb3/6b25739a5c5be630c5c9d079/weekend-esaay-nato-russia-ukraine.jpg?branch=production",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
-   "id": "time-4",
+   "id": "time-3",
    "section": "time",
    "title": "赫格塞思阐述其美国愿景，未提及伊朗",
    "summary": "五角大楼负责人赫格塞思以「圣经、婴儿、边境与子弹」概括其美国愿景，演讲中未提及伊朗。一名军民关系专家向《时代周刊》表示，其党派化言论与其前任的做法形成反差。",
@@ -220,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/19/-bibles-babies-borders-and-bullets-hegseth-lays-out-his-vision-for-america-without-mentioning-iran/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte9dfe45f33155cf9/6b26d32bcae76458670136e0/AP26352673089258.jpg?branch=production",
-   "published_at": "2026-12-20T07:30:00+08:00"
+   "published_at": "2026-12-20T07:51:39+08:00"
   },
   {
    "id": "press-1",
@@ -412,13 +401,13 @@
   {
    "id": "press-18",
    "section": "press",
-   "title": "德国赋予情报机构大幅新权力",
-   "summary": "德国一项新法律旨在强化被盟友称为低效的情报机构，背景是与俄罗斯的紧张关系加剧。批评者称，该立法践踏了公民自由，赋予情报机构的权力过大。",
+   "title": "那加族先祖遗骸自英国归还印度，首次完成遣返",
+   "summary": "长期分裂的印度那加人多年来争取让先祖遗骸从英国归还故土，如今首次完成遣返。此次安葬仪式成为该族群罕见的团结展示。",
    "insight": "",
    "source": "The New York Times",
-   "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-   "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-   "published_at": "2026-12-18T13:58:02+00:00"
+   "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+   "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg",
+   "published_at": "2026-12-19T15:37:06+00:00"
   },
   {
    "id": "press-19",
@@ -434,27 +423,16 @@
   {
    "id": "press-20",
    "section": "press",
-   "title": "秘鲁山体滑坡致21人死亡，厄尔尼诺在拉美造成破坏",
-   "summary": "秘鲁一场山体滑坡造成21人死亡，厄尔尼诺在拉丁美洲多地造成破坏。另有洪水在厄瓜多尔造成11人死亡，巴拉圭有三万多户家庭被迫离开家园。",
+   "title": "里约海滩「零容忍」行动被指针对黑人与穷人",
+   "summary": "检察官与活动人士称，里约海滩以遏制犯罪为名的检查站正在剥夺人们的行动自由。这场「零容忍」行动被批评针对黑人与贫困人群。",
    "insight": "",
    "source": "The Guardian",
-   "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-   "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e",
-   "published_at": "2026-12-19T06:49:56+00:00"
+   "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+   "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54",
+   "published_at": "2026-12-19T11:00:36+00:00"
   },
   {
    "id": "press-21",
-   "section": "press",
-   "title": "联合国警告：赤道几内亚可能将被美国驱逐的男子遣返厄立特里亚",
-   "summary": "联合国警告称，一名曾在美国寻求庇护、尽管已获免于遣返保护仍被驱逐到赤道几内亚的厄立特里亚男子，可能被遣返回厄立特里亚。这名男子名为菲利蒙·吉尔迈。",
-   "insight": "",
-   "source": "The Guardian",
-   "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-   "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3",
-   "published_at": "2026-12-18T20:06:26+00:00"
-  },
-  {
-   "id": "press-22",
    "section": "press",
    "title": "联合国将设看守领导人：目前已知情况",
    "summary": "联合国安理会成员将于周一开会，正式确认其临时领导人的人选。报道梳理了关于这名看守领导人的目前已知情况，包括安理会确认人选的安排。",
@@ -465,7 +443,7 @@
    "published_at": "2026-12-19T23:11:19+00:00"
   },
   {
-   "id": "press-23",
+   "id": "press-22",
    "section": "press",
    "title": "孟加拉国安全部队在亲谢赫·哈西娜抗议中打死五人、打伤61人",
    "summary": "孟加拉国安全部队与被推翻领导人谢赫·哈西娜的支持者在一场抗议中发生冲突。报道称，安全部队在冲突中打死五人、打伤61人。",
@@ -476,7 +454,7 @@
    "published_at": "2026-12-19T22:00:39+00:00"
   },
   {
-   "id": "press-24",
+   "id": "press-23",
    "section": "press",
    "title": "以色列在约旦河西岸实施全面行动限制",
    "summary": "以色列在被占领的约旦河西岸展开大规模军事行动，关闭了50多个检查站。报道称，当地实施了全面的行动限制，人员通行受到广泛影响。",

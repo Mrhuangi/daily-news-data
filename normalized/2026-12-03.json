@@ -1,6 +1,6 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-03T07:42:10+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "英国 AI 安全研究所（AISI）",
    "url": "https://ai.info/news/gpt-6-astra-models-aisi-zero-energy-cyber-range",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "VentureBeat",
    "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Computerworld",
    "url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Gadgets 360",
    "url": "https://turbo.gadgets360.com/en/ai/anthropic-google-openai-frontier-model-forum-fighting-ai-model-distillation-attempts-china-report-11322546?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Gadgets 360",
    "url": "https://turbo.gadgets360.com/en/ai/new-york-times-reporter-authors-lawsuit-google-openai-meta-anthropic-xai-perplxity-ai-training-copyright-infringement-news-9932894",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Gadgets 360",
    "url": "https://turbo.gadgets360.com/en/ai/anthropic-claude-cowork-chat-unified-experience-features-news-12057580",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "TechNode",
    "url": "https://technode.com/2026/12/02/deepseek-opens-production-inference-code-for-huawei-ascend-chips/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "NSA",
    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/01/meta-working-on-new-irl-social-app/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "The Autowire",
    "url": "https://theautowire.com/2026/12/02/used-tesla-cybertrucks-now-outsell-every-other-secondhand-pickup-on-speed/",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
    "image": "",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-230734922",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/congress-federal-government-stock-trading-prediction-market-betting-democrats/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltaf18c6458f29649d/6b1077040378a6082c277318/GettyImages-230280005",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/glp-1s-may-help-keep-breast-cancer-from-coming-back/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3e2ffa6b6b67b42f/6b0eeb52e196fd34bcdc7a15/GettyImages-215253899",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/the-10-best-tv-shows-of-2026/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6c9a164e635955c9/6b0f290eca3d8d3028d9b7a6/BOC_TV.png?branch=production&width=1800&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/emmanuel-macron-interview/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt14ce4fdb0848ca80/6b0f2032bdb22b5ba3cbaa7d/Emmanuel-Macron-058.jpg?branch=production&width=2400&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt39e284e59088bdae/6b1005597052788e33b4006f/ar-15.jpg?branch=prod",
-   "published_at": "2026-12-03T07:30:00+08:00"
+   "published_at": "2026-12-03T07:42:10+08:00"
   },
   {
    "id": "press-1",

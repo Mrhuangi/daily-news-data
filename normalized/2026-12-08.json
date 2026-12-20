@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-08T07:53:40+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Google DeepMind",
    "url": "https://github.com/google-deepmind/superhuman",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "TIME",
    "url": "https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "DataCamp",
    "url": "https://www.datacamp.com/blog/gpt-6-2-cyber-openai",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "arXiv",
    "url": "https://arxiv.org/abs/2612.03914",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "MIT Technology Review",
    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "AI Weekly",
    "url": "https://aiweekly.co/alerts/metas-mini-frontier-lab-top-coding-agent-clears-just-34",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Hacker News",
    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Barchart",
    "url": "https://www.barchart.com/story/news/9170517/stocks-pressured-as-nvidia-woes-weigh-on-tech-stocks",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "AP",
    "url": "https://apnews.com/article/tesla-spacex-elon-musk-merger-ma-fb1347340c470afd53d7fb31bbbf9428",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Hacker News",
    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Hacker News",
    "url": "https://wasmdroid.dev/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Hacker News",
    "url": "https://www.int08h.com/post/p-256-obituary/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Hacker News",
    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
    "image": "",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt31486d341e33160c/6b172cb1ffd00277fe6cd28b/klobuchar-farm-bill-snap.jpg?branch=production",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/07/zelensky-ukraine-russia-hybrid-attacks-europe/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blteb92d7e099a92cf6/6b16a9cbe1298048d68fd273/zelensky-russia-speech-dec7.jpg?branch=production",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/07/what-to-know-about-dr-sara-brenner-new-fda-leader/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt86f13363318be7d1/6b16e90f1e6e9a744e946ced/Sara_Brenner.jpg?branch=production",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/07/friendly-fire-incorrectly-targeted-us-defense-f-16-iran-war/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb8d46a233b6e4fd7/6b1675171f48096f7388fa0b/fighter-jet-f-16.jpg?branch=production",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/07/france-teens-lower-voting-age-16-protests-school-funding/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc00ced3a4e70cfe1/6b16924f679229c9a44763fa/france_strike.jpg?branch=production",
-   "published_at": "2026-12-08T07:30:00+08:00"
+   "published_at": "2026-12-08T07:53:40+08:00"
   },
   {
    "id": "press-1",

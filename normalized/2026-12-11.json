@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-11T07:46:47+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "CNBC TV18",
    "url": "https://www.cnbctv18.com/business/companies/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-artificial-intelligence-ai-nvidia-chips-lunar-new-year-20052202.htm",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "PYMNTS",
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/google-challenges-enterprise-software-rivals-with-global-ai-agent-rollout/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "GitHub",
    "url": "https://github.com/facebookresearch/universal-brain",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Business Today",
    "url": "https://www.businesstoday.in/amp/technology/news/story/openai-announces-new-chatgpt-interventions-to-stop-potentially-harmful-conversations-all-deatils-572282-2026-12-10",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Anthropic Alignment Science",
    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Cloudflare",
    "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Wccftech",
    "url": "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Nikkei Asia",
    "url": "https://asia.nikkei.com/business/business-deals/samsung-electronics-to-buy-us-modexus-solutions-for-14.5-billion",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Business Standard",
    "url": "https://www.business-standard.com/world-news/spotify-to-cut-400-jobs-globally-250-more-roles-could-be-affected-in-2027-126121000360_1.html",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "NordiskPost",
    "url": "https://www.nordiskpost.com/2026/12/10/danish-social-network-theta-86000-users/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Channel News Asia",
    "url": "https://www.channelnewsasia.com/business/google-install-quantum-computer-mit-in-first-premises-deployment-6654066",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Physics World",
    "url": "https://physicsworld.com/a/nasa-releases-dazzling-first-images-from-the-nancy-grace-roman-telescope/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/10/youtube-adds-support-iphone-apple-vision-pro/",
    "image": "",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/10/gadi-eisenkot-ousts-netanyahu-winning-key-vote-to-become-israeli-prime-minister/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt151db1dcb4ced7b8/6b1b1220d0ef43c0504edb40/netanyahu-eisenkot-israel-prime-minister.jpg?branch=production",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/10/new-covid-variant-pj21/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd7dd8fbee4f63c4a/6b19b52e850936949c8d5fe9/GettyImages-2304156151.jpg?branch=production",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/10/us-house-china-chinese-electric-vehicle-cars-manufacturing-trade/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4ab793c7e43136fe/6b1a8ae417eec314241129da/chinese_EVs.jpg?branch=production",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/10/north-korea-kim-jong-un-military-navy-warship-construction-app-donation/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4e4700d3adeacd3f/6b1a84aa03bc096af8ff3ee2/kim_jong_un.jpg?branch=production",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/10/iran-shut-down-energy-crisis-flu-outbreak/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt97a71a402abfe505/6b1a79a280bddbd1ff937639/iran-shut-down.jpg?branch=production",
-   "published_at": "2026-12-11T07:30:00+08:00"
+   "published_at": "2026-12-11T07:46:47+08:00"
   },
   {
    "id": "press-1",

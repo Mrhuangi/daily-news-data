@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-18T07:49:19+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Mistral",
    "url": "https://mistral.ai/news/mistral-5/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/conjectures",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Meta AI Research",
    "url": "https://research.meta.ai/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Perplexity",
    "url": "https://huggingface.co/perplexity-ai/hydra-1-flash",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "The Superintelligence News",
    "url": "https://thesuperintelligencenews.com/articles/frontier-model-visibility-act-banks-kim-commerce-72-hour-reporting-30-day-halt-december-14-2026",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Replit",
    "url": "https://replit.com/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "OpenMedia",
    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Own Your Phone",
    "url": "https://www.ownyourphone.org/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "xkcd",
    "url": "https://xkcd.com/3338/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "OpenCode",
    "url": "https://opencode.ai/changelog/v2.6.0",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "oss-sec",
    "url": "https://seclists.org/oss-sec/2026/q4/1214",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "DBG.RE",
    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "PgBouncer",
    "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
    "image": "",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/17/trump-vetoes-epstein-files-bill-setting-stage-for-congress-override-vote/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte373a3e51092c1df/6b23e535e36344b4ab6fd727/GettyImages-2309441055.jpg?branch=production",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/17/trump-xi-jinping-china-america-g20/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt52117cf0078cc455/6b23e4a63bea452b847e05c3/GettyImages-2310078643.jpg?branch=production",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/17/howard-lutnick-senate-testimony-nvidia-chip-diversions-to-china/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcf22fbb57de760d9/6b23f58386f35f36aec4623d/GettyImages-2309642403.jpg?branch=production",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/17/2026-revealed-about-the-future-of-climate-change/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad375285ac9d304/6aa7c22cf09d97266c900514/GettyImages-2293487411.jpg?branch=production",
-   "published_at": "2026-12-18T07:30:00+08:00"
+   "published_at": "2026-12-18T07:49:19+08:00"
   },
   {
    "id": "press-1",

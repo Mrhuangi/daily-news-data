@@ -1,1 +1,202 @@
-{"ai":{"items":[{"discuss":"https://news.ycombinator.com/item?id=50889013","headline":"DeepSeek 发布 V4.1-Flash-1214：英伟达与昇腾联合训练，强化电脑操作","heat":"HN 当日头条，1770 分、768 条评论","source":"DeepSeek","summary":"DeepSeek 12 月 14 日更新 V4.1-Flash 至 1214 版，官方称新模型由英伟达 GPU 与昇腾 950DT 联合训练，网页端、App 与 API 同步切换，调用方式与价格不变；新版重点强化自主使用电脑执行长程任务的能力，并以并行工具调用缩短端到端耗时，OSWorld V2.1 无网子集得分 83.3。这意味着：国产模型与国产算力的结合第一次被写进官方更新日志的开头，电脑操作也从演示功能变成了小模型的标配战场。","url":"https://api-docs.deepseek.com/zh-cn/updates/"},{"discuss":"https://news.ycombinator.com/item?id=50895017","headline":"OpenAI 发布 Skydive：语音控制电脑，速度为原有方式的 17 倍","heat":"HN 870 分、816 条评论","source":"OpenAI","summary":"OpenAI 12 月 14 日在 macOS 版 ChatGPT 桌面应用中推出 Skydive，用户以语音或文字下指令，模型实时观看屏幕并点击、输入、导航，官方称默认档响应速度为原有电脑操作方式的 17 倍、最快档 26 倍，OSWorld 2.1 任务平均约 2 分钟完成，Pro 100 套餐若全用于 Skydive 约可使用每周 5 小时。值得注意：当操作速度超过键盘与鼠标，瓶颈就从模型能力转移到安全审查能否跟上，OpenAI 为此重写了实时安全栈。","url":"https://openai.com/index/meet-skydive/"},{"headline":"GPT-6.3 Astra 发布四天：原生音视频与持久模式，安全评级仍为最高档","heat":"12 月 11 日发布；Agent Arena 榜单第 2，距 Claude Fable 5.2 差 46 分","source":"MacRumors","summary":"OpenAI 12 月 11 日发布旗舰模型 GPT-6.3 Astra，面向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu 与 Enterprise 用户滚动推出，API 价格维持每百万 token 输入 8 美元、输出 40 美元；新模型可直接感知声音与视频，新增可在单个任务上持续工作数小时至一天以上的持久模式，安全评估中网络安全评级为 Critical，生物、化学与 AI 自我改进评级为 High。值得注意：发布仅隔三周便迭代旗舰，说明头部实验室的节奏已从按季发布变成按周修补，能力与风险评级则在同一张表上一起往上走。","url":"https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"},{"discuss":"https://news.ycombinator.com/item?id=50892409","headline":"开放模型身份核查法案引反弹：倡议组织号召国会否决 TRACE 法案","heat":"HN 380 分、71 条评论","source":"OSAI Defense","summary":"倡议组织 OSAI Defense 发起行动，呼吁国会否决 TRACE 法案，该法案拟对开放模型的使用设置身份核查要求；相关页面 12 月 14 日登上 Hacker News，获得 380 分、71 条评论。这意味着：围绕开放模型的争论正从技术社区的口头交锋进入立法程序，下载一个权重文件是否需要先证明身份，将成为接下来几个月最具体的分歧点。","url":"https://osaidefense.org/campaigns/stop-the-trace-act/"},{"discuss":"https://news.ycombinator.com/item?id=50893169","headline":"谷歌推出 Gemini agent：接通邮箱日历，还能替用户打电话订位","heat":"HN 356 分、190 条评论","source":"TechCrunch","summary":"谷歌 12 月 14 日推出 Gemini agent，在应用内新增 Agent 标签页，连接 Gmail、日历与云端硬盘，可在一条对话中跨应用完成查价、下单与整理邮件，还能代表用户致电商家询问库存与预约；该功能先向美国、加拿大、澳大利亚与韩国用户推出，Gemini Live 的新能力则扩展至 70 多种语言。值得注意：谷歌的智能体清单已经长到彼此功能重叠，这次更新的真正卖点不是又一个助手，而是把个人上下文收进同一条对话里。","url":"https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"},{"headline":"Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与","heat":"估值 350 亿美元，上轮为 2025 年 9 月的 200 亿美元","source":"TechCrunch","summary":"Perplexity 首席执行官阿拉温德·斯里尼瓦斯 12 月 14 日在领英披露，公司刚以 350 亿美元估值完成一轮融资，英伟达给予了实质支持，但未公布本轮金额；公司称企业业务占收入 48%，年内已处理超过一千万亿 token，其中 74% 为智能体任务。这意味着：在消费级 AI 浏览器热度退去之后，资本仍在为企业智能体买单，Perplexity 的叙事也已从搜索转向替企业干活。","url":"https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"},{"headline":"TIME 将 2026 年度人物授予阿莫迪，称其引领定义时代的竞赛","heat":"12 月 10 日公布；阿莫迪继去年与他人共同入选后今年单独当选","source":"TIME","summary":"TIME 12 月 10 日宣布 Anthropic 联合创始人兼首席执行官达里奥·阿莫迪为 2026 年度人物，理由是他开创了一种新形式的智能、为这个新时代的承诺与风险发声，并引领一场定义时代的竞赛；封面故事基于两次深度访谈与对 40 多人的采访，年度人物特刊为 12 月 28 日号，12 月 18 日上架。值得注意：这是 TIME 连续第二年把年度人物给了 AI 圈的人选，编辑部的判断很清楚，这个时代的影响力中心已经搬进了实验室。","url":"https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"},{"headline":"Polymarket 年底最强模型：谷歌 89.5%，OpenAI 仅 2.6%","heat":"截至 12 月 14 日谷歌 89.5%、Anthropic 7.5%、OpenAI 2.6%，交易量约 622 万美元","source":"Polymarket","summary":"Polymarket 上“年底谁家拥有最强 AI 模型”的市场 12 月 14 日给谷歌开出 89.5% 的隐含概率，Anthropic 为 7.5%，OpenAI 为 2.6%，该市场总交易量约 622 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。值得注意：GPT-6.3 Astra 发布三天后赔率几乎没有松动，说明交易者押注的是榜单的既有格局，而不是新模型的发布声量。","url":"https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026"}],"overview":"这一天的主线是智能体走进桌面：DeepSeek 的新模型强化了自主操作电脑的能力，OpenAI 的 Skydive 把语音控制电脑的速度推高十余倍，谷歌的 Gemini agent 则接通了邮箱、日历与电话。模型竞速没有停，GPT-6.3 Astra 发布四天后仍在榜单前列；与此同时，开放模型面临身份核查立法，TIME 把年度人物给了阿莫迪，预测市场则继续看好谷歌。","title":"智能体上桌，模型竞速"},"editor_note":"速度先到，责任在后面追赶。","tech":{"items":[{"discuss":"https://news.ycombinator.com/item?id=50888574","headline":"GitHub Sponsors 被指拖欠开源开发者赞助款，作者统计逾 5553 澳元未付或迟付","heat":"HN 1635 分、256 条评论","source":"Hacker News","summary":"开发者塔德格·刘易斯 12 月 14 日发文称，GitHub Sponsors 自 2025 年起存在一个把账户卡在手动打款模式的缺陷，他本人 750 澳元的赞助曾被拖欠 131 天、投诉后才到账；他统计公开投诉的案例中至少 5553 澳元未付或严重迟付，并称多次联系 GitHub 高管未获回应，该帖在 Hacker News 获得 1635 分、256 条评论。值得注意：赞助通道本是开源生态的输血管，拖欠的金额不大，伤害的却是开发者对平台最基本的信任。","url":"https://tadhglewis.dev/github-sponsors-not-paid/"},{"discuss":"https://news.ycombinator.com/item?id=50894458","headline":"Arm 批准社区文档站继续运行，架构手册的民间镜像获正式许可","heat":"HN 623 分、77 条评论","source":"Hacker News","summary":"社区维护的 Arm 架构文档站 12 月 14 日宣布已获得 Arm 的正式许可，可继续运行；该站为开发者提供 Armv8-A 与 Armv9-A 架构的社区文档，相关帖子在 Hacker News 获得 623 分、77 条评论。值得注意：芯片厂商愿意给民间文档站发许可，说明在架构生态的竞争中，让开发者查得到、读得懂手册，本身就是一种留住人的办法。","url":"https://arm.jonpalmisc.com/?date=20261214"},{"discuss":"https://news.ycombinator.com/item?id=50889233","headline":"HashiCorp HCP Terraform 周末后仍未恢复，云端基础设施管理受阻","heat":"HN 518 分、322 条评论；故障跨越周末未愈","source":"HashiCorp","summary":"HashiCorp 的 HCP Terraform 服务在周末故障后至 12 月 14 日仍处于中断状态，其状态页持续更新事件进展，相关讨论在 Hacker News 获得 518 分、322 条评论。值得注意：Terraform 是许多团队管理云资源的入口，它一停摆，受影响的不是某个网站，而是别人部署与变更基础设施的能力。","url":"https://status.hashicorp.com"},{"discuss":"https://news.ycombinator.com/item?id=50888073","headline":"谷歌 Antigravity 命令行被曝异常写入：25MB 日志写出 287GB 数据","heat":"HN 464 分、193 条评论","source":"GitHub","summary":"谷歌 Antigravity 命令行工具的 GitHub 仓库出现一条高热度缺陷报告：一个约 25MB 的后台任务日志在约 3.5 小时内写入了 287GB 数据，该议题在 Hacker News 获得 464 分、193 条评论。值得注意：智能体工具常驻后台、持续读写日志，一旦写入失控，消耗的不只是磁盘寿命，还有用户对这类工具长期运行的耐心。","url":"https://github.com/google-antigravity/antigravity-cli/issues/1641"},{"headline":"AI 工具助推新一轮网攻：微软服务器漏洞被利用，至少 80 个美国政府系统遭入侵","heat":"至少 80 个政府系统遭入侵；估计 1800 台 .gov 服务器未打补丁","source":"TechCrunch","summary":"安全研究人员披露微软 Web 服务器软件漏洞 NemesIIS（CVE-2026-142748）后，攻击者迅速利用 AI 攻击工具 Artex 批量入侵，SOCRadar 与 InfraWatch 称至少 80 个美国政府系统被攻陷，路透社核查称受影响域名包括 NASA、国家公园管理局与能源部；微软已于 12 月 8 日发布紧急补丁，研究人员估计联邦 .gov 域名下仍有至少 1800 台服务器未修复。值得注意：攻击的自动化把漏洞披露与大规模利用之间的窗口压缩到几小时，防御方拼的不再是发现速度，而是补丁落地的速度。","url":"https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"},{"discuss":"https://news.ycombinator.com/item?id=50891222","headline":"Azure 故障次日，微软 365 再现中断，Teams 与 SharePoint 受影响","heat":"HN 242 分、101 条评论；事件编号 MO1591835","source":"TechCrunch","summary":"微软 12 月 14 日确认西欧地区 Azure Front Door 网络路由层出现问题，波及 Teams、SharePoint Online、OneDrive for Business、网页版 Office 与 Microsoft Graph 等服务，公司正在把请求改道至备用基础设施以部分恢复；此次中断发生在周末 Azure 存储故障刚解决之后，微软尚未说明两者是否相关。这意味着：连续两天两起故障让用户对微软云的疑问从单点事故变成了稳定性本身，状态页上的 MO1591835 值得接下来几天盯住。","url":"https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"},{"headline":"芯片股领跌美股：英伟达跌 3%，距 10 月高点已近腰斩","heat":"英伟达单日跌 3%；SOXX 跌逾 3%","source":"Investopedia","summary":"12 月 14 日美股收低，标普 500 与纳斯达克综合指数各跌 1.2%，道琼斯指数跌 1%；英伟达下跌 3%，自 10 月初的历史高点以来市值已接近腰斩，交易员在等待其出口做法相关调查的进展，英特尔、德州仪器与高通各跌约 5%，半导体 ETF SOXX 跌逾 3%。值得注意：上周三大指数已跌逾 3%，市场的担忧从 AI 投入的回报一路蔓延到美联储是否继续加息，芯片股成了情绪最先落点的地方。","url":"https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"},{"headline":"苹果推迟 Siri Recap 与 Live Rewind，27.3 更新先行扩展 Siri 能力","heat":"27.3 更新 12 月 14 日推送；两项音频功能延期","source":"TechCrunch","summary":"苹果 12 月 14 日随 27.3 软件更新宣布，两项音频智能功能 Siri Recap 与 Live Rewind 不随本次更新发布，继续留在开发者与公开测试版中打磨；27.3 本身则让 Siri 能在日历、邮件、照片等自家应用中执行操作，新增繁体中文等四种语言，并重做健康应用。值得注意：能把对话变成纪要的功能最容易踩隐私的线，苹果选择先慢一步，说明它宁愿被说迟到，也不想在录音这件事上失分。","url":"https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"}],"overview":"基础设施这一天不太平：HashiCorp 的 Terraform 云服务周末后仍未恢复，微软 365 在 Azure 故障次日又出现新一轮中断，谷歌的智能体命令行工具被曝为一个 25MB 日志写入 287GB 数据。市场同样承压，英伟达领跌芯片股。另一边，开源社区在为 GitHub 赞助款拖欠讨说法，苹果则推迟了两项 Siri 音频功能。","title":"云端接连停摆，芯片股下挫"},"threads":[{"evidence":[{"id":"itm-ai-1","src":"AI 与 Agent 圈","t":"DeepSeek 发布 V4.1-Flash-1214：英伟达与昇腾联合训练，强化电脑操作"},{"id":"itm-ai-2","src":"AI 与 Agent 圈","t":"OpenAI 发布 Skydive：语音控制电脑，速度为原有方式的 17 倍"},{"id":"itm-ai-5","src":"AI 与 Agent 圈","t":"谷歌推出 Gemini agent：接通邮箱日历，还能替用户打电话订位"}],"title":"电脑操作，同一天三家","why":"DeepSeek 把自主操作电脑写进小模型的更新重点，OpenAI 的 Skydive 把语音控制的速度推高十余倍，谷歌的 Gemini agent 则接通邮箱、日历与电话。操作电脑不再是某一家实验室的演示，而是同一天摆上桌面的共同方向。"},{"evidence":[{"id":"itm-tech-5","src":"全网科技","t":"AI 工具助推新一轮网攻：微软服务器漏洞被利用，至少 80 个美国政府系统遭入侵"},{"id":"itm-ai-3","src":"AI 与 Agent 圈","t":"GPT-6.3 Astra 发布四天：原生音视频与持久模式，安全评级仍为最高档"},{"id":"itm-tech-6","src":"全网科技","t":"Azure 故障次日，微软 365 再现中断，Teams 与 SharePoint 受影响"}],"title":"攻击加速，防御被动","why":"AI 攻击工具让微软服务器漏洞在披露数小时内被批量利用，至少 80 个美国政府系统遭入侵；同一时期，GPT-6.3 Astra 的网络安全评级维持最高档，微软云则在两天内接连两次中断。攻防两端的速度差，正在成为基础设施最实际的压力。"},{"evidence":[{"id":"itm-ai-6","src":"AI 与 Agent 圈","t":"Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与"},{"id":"itm-tech-7","src":"全网科技","t":"芯片股领跌美股：英伟达跌 3%，距 10 月高点已近腰斩"},{"id":"itm-ai-8","src":"AI 与 Agent 圈","t":"Polymarket 年底最强模型：谷歌 89.5%，OpenAI 仅 2.6%"}],"title":"钱还在涌入，股价在跌","why":"Perplexity 以 350 亿美元估值完成新一轮融资，预测市场继续给谷歌开出近九成胜率；同一天，英伟达领跌芯片股、距高点近乎腰斩。一级市场的热与二级市场的冷，正在同一条 AI 叙事里并存。"}]}
+{
+ "ai": {
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50889013",
+    "headline": "DeepSeek 发布 V4.1-Flash-1214：英伟达与昇腾联合训练，强化电脑操作",
+    "heat": "HN 当日头条，1770 分、768 条评论",
+    "source": "DeepSeek",
+    "summary": "DeepSeek 12 月 14 日更新 V4.1-Flash 至 1214 版，官方称新模型由英伟达 GPU 与昇腾 950DT 联合训练，网页端、App 与 API 同步切换，调用方式与价格不变；新版重点强化自主使用电脑执行长程任务的能力，并以并行工具调用缩短端到端耗时，OSWorld V2.1 无网子集得分 83.3。这意味着：国产模型与国产算力的结合第一次被写进官方更新日志的开头，电脑操作也从演示功能变成了小模型的标配战场。",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50895017",
+    "headline": "OpenAI 发布 Skydive：语音控制电脑，速度为原有方式的 17 倍",
+    "heat": "HN 870 分、816 条评论",
+    "source": "OpenAI",
+    "summary": "OpenAI 12 月 14 日在 macOS 版 ChatGPT 桌面应用中推出 Skydive，用户以语音或文字下指令，模型实时观看屏幕并点击、输入、导航，官方称默认档响应速度为原有电脑操作方式的 17 倍、最快档 26 倍，OSWorld 2.1 任务平均约 2 分钟完成，Pro 100 套餐若全用于 Skydive 约可使用每周 5 小时。值得注意：当操作速度超过键盘与鼠标，瓶颈就从模型能力转移到安全审查能否跟上，OpenAI 为此重写了实时安全栈。",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "headline": "GPT-6.3 Astra 发布四天：原生音视频与持久模式，安全评级仍为最高档",
+    "heat": "12 月 11 日发布；Agent Arena 榜单第 2，距 Claude Fable 5.2 差 46 分",
+    "source": "MacRumors",
+    "summary": "OpenAI 12 月 11 日发布旗舰模型 GPT-6.3 Astra，面向 ChatGPT 与 Codex 的 Plus、Pro、Business、Edu 与 Enterprise 用户滚动推出，API 价格维持每百万 token 输入 8 美元、输出 40 美元；新模型可直接感知声音与视频，新增可在单个任务上持续工作数小时至一天以上的持久模式，安全评估中网络安全评级为 Critical，生物、化学与 AI 自我改进评级为 High。值得注意：发布仅隔三周便迭代旗舰，说明头部实验室的节奏已从按季发布变成按周修补，能力与风险评级则在同一张表上一起往上走。",
+    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50892409",
+    "headline": "开放模型身份核查法案引反弹：倡议组织号召国会否决 TRACE 法案",
+    "heat": "HN 380 分、71 条评论",
+    "source": "OSAI Defense",
+    "summary": "倡议组织 OSAI Defense 发起行动，呼吁国会否决 TRACE 法案，该法案拟对开放模型的使用设置身份核查要求；相关页面 12 月 14 日登上 Hacker News，获得 380 分、71 条评论。这意味着：围绕开放模型的争论正从技术社区的口头交锋进入立法程序，下载一个权重文件是否需要先证明身份，将成为接下来几个月最具体的分歧点。",
+    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50893169",
+    "headline": "谷歌推出 Gemini agent：接通邮箱日历，还能替用户打电话订位",
+    "heat": "HN 356 分、190 条评论",
+    "source": "TechCrunch",
+    "summary": "谷歌 12 月 14 日推出 Gemini agent，在应用内新增 Agent 标签页，连接 Gmail、日历与云端硬盘，可在一条对话中跨应用完成查价、下单与整理邮件，还能代表用户致电商家询问库存与预约；该功能先向美国、加拿大、澳大利亚与韩国用户推出，Gemini Live 的新能力则扩展至 70 多种语言。值得注意：谷歌的智能体清单已经长到彼此功能重叠，这次更新的真正卖点不是又一个助手，而是把个人上下文收进同一条对话里。",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+   },
+   {
+    "headline": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与",
+    "heat": "估值 350 亿美元，上轮为 2025 年 9 月的 200 亿美元",
+    "source": "TechCrunch",
+    "summary": "Perplexity 首席执行官阿拉温德·斯里尼瓦斯 12 月 14 日在领英披露，公司刚以 350 亿美元估值完成一轮融资，英伟达给予了实质支持，但未公布本轮金额；公司称企业业务占收入 48%，年内已处理超过一千万亿 token，其中 74% 为智能体任务。这意味着：在消费级 AI 浏览器热度退去之后，资本仍在为企业智能体买单，Perplexity 的叙事也已从搜索转向替企业干活。",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+   },
+   {
+    "headline": "TIME 将 2026 年度人物授予阿莫迪，称其引领定义时代的竞赛",
+    "heat": "12 月 10 日公布；阿莫迪继去年与他人共同入选后今年单独当选",
+    "source": "TIME",
+    "summary": "TIME 12 月 10 日宣布 Anthropic 联合创始人兼首席执行官达里奥·阿莫迪为 2026 年度人物，理由是他开创了一种新形式的智能、为这个新时代的承诺与风险发声，并引领一场定义时代的竞赛；封面故事基于两次深度访谈与对 40 多人的采访，年度人物特刊为 12 月 28 日号，12 月 18 日上架。值得注意：这是 TIME 连续第二年把年度人物给了 AI 圈的人选，编辑部的判断很清楚，这个时代的影响力中心已经搬进了实验室。",
+    "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+   },
+   {
+    "headline": "Polymarket 年底最强模型：谷歌 89.5%，OpenAI 仅 2.6%",
+    "heat": "截至 12 月 14 日谷歌 89.5%、Anthropic 7.5%、OpenAI 2.6%，交易量约 622 万美元",
+    "source": "Polymarket",
+    "summary": "Polymarket 上“年底谁家拥有最强 AI 模型”的市场 12 月 14 日给谷歌开出 89.5% 的隐含概率，Anthropic 为 7.5%，OpenAI 为 2.6%，该市场总交易量约 622 万美元，结算依据是 12 月 31 日 LMArena 文本榜的排名。值得注意：GPT-6.3 Astra 发布三天后赔率几乎没有松动，说明交易者押注的是榜单的既有格局，而不是新模型的发布声量。",
+    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026"
+   }
+  ],
+  "overview": "这一天的主线是智能体走进桌面：DeepSeek 的新模型强化了自主操作电脑的能力，OpenAI 的 Skydive 把语音控制电脑的速度推高十余倍，谷歌的 Gemini agent 则接通了邮箱、日历与电话。模型竞速没有停，GPT-6.3 Astra 发布四天后仍在榜单前列；与此同时，开放模型面临身份核查立法，TIME 把年度人物给了阿莫迪，预测市场则继续看好谷歌。",
+  "title": "智能体上桌，模型竞速"
+ },
+ "editor_note": "速度先到，责任在后面追赶。",
+ "tech": {
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50888574",
+    "headline": "GitHub Sponsors 被指拖欠开源开发者赞助款，作者统计逾 5553 澳元未付或迟付",
+    "heat": "HN 1635 分、256 条评论",
+    "source": "Hacker News",
+    "summary": "开发者塔德格·刘易斯 12 月 14 日发文称，GitHub Sponsors 自 2025 年起存在一个把账户卡在手动打款模式的缺陷，他本人 750 澳元的赞助曾被拖欠 131 天、投诉后才到账；他统计公开投诉的案例中至少 5553 澳元未付或严重迟付，并称多次联系 GitHub 高管未获回应，该帖在 Hacker News 获得 1635 分、256 条评论。值得注意：赞助通道本是开源生态的输血管，拖欠的金额不大，伤害的却是开发者对平台最基本的信任。",
+    "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50894458",
+    "headline": "Arm 批准社区文档站继续运行，架构手册的民间镜像获正式许可",
+    "heat": "HN 623 分、77 条评论",
+    "source": "Hacker News",
+    "summary": "社区维护的 Arm 架构文档站 12 月 14 日宣布已获得 Arm 的正式许可，可继续运行；该站为开发者提供 Armv8-A 与 Armv9-A 架构的社区文档，相关帖子在 Hacker News 获得 623 分、77 条评论。值得注意：芯片厂商愿意给民间文档站发许可，说明在架构生态的竞争中，让开发者查得到、读得懂手册，本身就是一种留住人的办法。",
+    "url": "https://arm.jonpalmisc.com/?date=20261214"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50889233",
+    "headline": "HashiCorp HCP Terraform 周末后仍未恢复，云端基础设施管理受阻",
+    "heat": "HN 518 分、322 条评论；故障跨越周末未愈",
+    "source": "HashiCorp",
+    "summary": "HashiCorp 的 HCP Terraform 服务在周末故障后至 12 月 14 日仍处于中断状态，其状态页持续更新事件进展，相关讨论在 Hacker News 获得 518 分、322 条评论。值得注意：Terraform 是许多团队管理云资源的入口，它一停摆，受影响的不是某个网站，而是别人部署与变更基础设施的能力。",
+    "url": "https://status.hashicorp.com"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50888073",
+    "headline": "谷歌 Antigravity 命令行被曝异常写入：25MB 日志写出 287GB 数据",
+    "heat": "HN 464 分、193 条评论",
+    "source": "GitHub",
+    "summary": "谷歌 Antigravity 命令行工具的 GitHub 仓库出现一条高热度缺陷报告：一个约 25MB 的后台任务日志在约 3.5 小时内写入了 287GB 数据，该议题在 Hacker News 获得 464 分、193 条评论。值得注意：智能体工具常驻后台、持续读写日志，一旦写入失控，消耗的不只是磁盘寿命，还有用户对这类工具长期运行的耐心。",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+   },
+   {
+    "headline": "AI 工具助推新一轮网攻：微软服务器漏洞被利用，至少 80 个美国政府系统遭入侵",
+    "heat": "至少 80 个政府系统遭入侵；估计 1800 台 .gov 服务器未打补丁",
+    "source": "TechCrunch",
+    "summary": "安全研究人员披露微软 Web 服务器软件漏洞 NemesIIS（CVE-2026-142748）后，攻击者迅速利用 AI 攻击工具 Artex 批量入侵，SOCRadar 与 InfraWatch 称至少 80 个美国政府系统被攻陷，路透社核查称受影响域名包括 NASA、国家公园管理局与能源部；微软已于 12 月 8 日发布紧急补丁，研究人员估计联邦 .gov 域名下仍有至少 1800 台服务器未修复。值得注意：攻击的自动化把漏洞披露与大规模利用之间的窗口压缩到几小时，防御方拼的不再是发现速度，而是补丁落地的速度。",
+    "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=50891222",
+    "headline": "Azure 故障次日，微软 365 再现中断，Teams 与 SharePoint 受影响",
+    "heat": "HN 242 分、101 条评论；事件编号 MO1591835",
+    "source": "TechCrunch",
+    "summary": "微软 12 月 14 日确认西欧地区 Azure Front Door 网络路由层出现问题，波及 Teams、SharePoint Online、OneDrive for Business、网页版 Office 与 Microsoft Graph 等服务，公司正在把请求改道至备用基础设施以部分恢复；此次中断发生在周末 Azure 存储故障刚解决之后，微软尚未说明两者是否相关。这意味着：连续两天两起故障让用户对微软云的疑问从单点事故变成了稳定性本身，状态页上的 MO1591835 值得接下来几天盯住。",
+    "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+   },
+   {
+    "headline": "芯片股领跌美股：英伟达跌 3%，距 10 月高点已近腰斩",
+    "heat": "英伟达单日跌 3%；SOXX 跌逾 3%",
+    "source": "Investopedia",
+    "summary": "12 月 14 日美股收低，标普 500 与纳斯达克综合指数各跌 1.2%，道琼斯指数跌 1%；英伟达下跌 3%，自 10 月初的历史高点以来市值已接近腰斩，交易员在等待其出口做法相关调查的进展，英特尔、德州仪器与高通各跌约 5%，半导体 ETF SOXX 跌逾 3%。值得注意：上周三大指数已跌逾 3%，市场的担忧从 AI 投入的回报一路蔓延到美联储是否继续加息，芯片股成了情绪最先落点的地方。",
+    "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605"
+   },
+   {
+    "headline": "苹果推迟 Siri Recap 与 Live Rewind，27.3 更新先行扩展 Siri 能力",
+    "heat": "27.3 更新 12 月 14 日推送；两项音频功能延期",
+    "source": "TechCrunch",
+    "summary": "苹果 12 月 14 日随 27.3 软件更新宣布，两项音频智能功能 Siri Recap 与 Live Rewind 不随本次更新发布，继续留在开发者与公开测试版中打磨；27.3 本身则让 Siri 能在日历、邮件、照片等自家应用中执行操作，新增繁体中文等四种语言，并重做健康应用。值得注意：能把对话变成纪要的功能最容易踩隐私的线，苹果选择先慢一步，说明它宁愿被说迟到，也不想在录音这件事上失分。",
+    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+   }
+  ],
+  "overview": "基础设施这一天不太平：HashiCorp 的 Terraform 云服务周末后仍未恢复，微软 365 在 Azure 故障次日又出现新一轮中断，谷歌的智能体命令行工具被曝为一个 25MB 日志写入 287GB 数据。市场同样承压，英伟达领跌芯片股。另一边，开源社区在为 GitHub 赞助款拖欠讨说法，苹果则推迟了两项 Siri 音频功能。",
+  "title": "云端接连停摆，芯片股下挫"
+ },
+ "threads": [
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "DeepSeek 发布 V4.1-Flash-1214：英伟达与昇腾联合训练，强化电脑操作"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "OpenAI 发布 Skydive：语音控制电脑，速度为原有方式的 17 倍"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "谷歌推出 Gemini agent：接通邮箱日历，还能替用户打电话订位"
+    }
+   ],
+   "title": "电脑操作，同一天三家",
+   "why": "DeepSeek 把自主操作电脑写进小模型的更新重点，OpenAI 的 Skydive 把语音控制的速度推高十余倍，谷歌的 Gemini agent 则接通邮箱、日历与电话。操作电脑不再是某一家实验室的演示，而是同一天摆上桌面的共同方向。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "AI 工具助推新一轮网攻：微软服务器漏洞被利用，至少 80 个美国政府系统遭入侵"
+    },
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "GPT-6.3 Astra 发布四天：原生音视频与持久模式，安全评级仍为最高档"
+    },
+    {
+     "id": "itm-tech-6",
+     "src": "全网科技",
+     "t": "Azure 故障次日，微软 365 再现中断，Teams 与 SharePoint 受影响"
+    }
+   ],
+   "title": "攻击加速，防御被动",
+   "why": "AI 攻击工具让微软服务器漏洞在披露数小时内被批量利用，至少 80 个美国政府系统遭入侵；同一时期，GPT-6.3 Astra 的网络安全评级维持最高档，微软云则在两天内接连两次中断。攻防两端的速度差，正在成为基础设施最实际的压力。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-6",
+     "src": "AI 与 Agent 圈",
+     "t": "Perplexity 以 350 亿美元估值完成新一轮融资，英伟达参与"
+    },
+    {
+     "id": "itm-tech-7",
+     "src": "全网科技",
+     "t": "芯片股领跌美股：英伟达跌 3%，距 10 月高点已近腰斩"
+    },
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "Polymarket 年底最强模型：谷歌 89.5%，OpenAI 仅 2.6%"
+    }
+   ],
+   "title": "钱还在涌入，股价在跌",
+   "why": "Perplexity 以 350 亿美元估值完成新一轮融资，预测市场继续给谷歌开出近九成胜率；同一天，英伟达领跌芯片股、距高点近乎腰斩。一级市场的热与二级市场的冷，正在同一条 AI 叙事里并存。"
+  }
+ ],
+ "generated_at": "2026-12-15T07:46:49+08:00"
+}

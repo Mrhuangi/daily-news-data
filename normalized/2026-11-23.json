@@ -1,6 +1,6 @@
 {
  "date": "2026-11-23",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-11-23T21:23:34+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Reddit r/LocalLLaMA",
    "url": "https://raw.githubusercontent.com/liyedanpdx/reddit-ai-trends/main/reports/2026/11/15/report_20261115_en.md",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "GitHub / RepoTrending",
    "url": "https://repotrending.com/repo/thedotmack/claude-mem/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "BeevR / Hacker News",
    "url": "https://beevr.ai/blog/ai-model-releases-november-2026",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "HPCwire AIwire / Hacker News",
    "url": "https://www.hpcwire.com/aiwire/2026/11/16/alibaba-releases-qwen4-max-with-2-4-trillion-parameters/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Better Data Center Project / Hacker News",
    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "MacRumors / Reddit r/LocalLLaMA",
    "url": "https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "OpenAI Developer Community",
    "url": "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531?ref=apidog.com",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Qovery Blog / Hugging Face",
    "url": "https://www.qovery.com/blog/kimi-k3-1-pro-self-host-kubernetes-gpu-memory-multi-node",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Hacker News / WhichCar (源自 Automotive News / Car and Driver)",
    "url": "https://www.whichcar.com.au/news/toyota-nissan-honda-lower-costs-collaboration-parts-standardise",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Wiz Blog / BleepingComputer",
    "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "DEV / Hacker News Daily（源自 NVIDIA 财报与 FT）",
    "url": "https://dev.to/976905690/nvidia-q3-first-ever-100-billion-dollar-quarter-1gmf",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "ET ElectronicsWorld (Reuters)",
    "url": "https://electronics.economictimes.indiatimes.com/news/consumer-electronics/apple-will-have-limited-iphone-duo-units-available-in-stores-on-friday/135104019?utm_source=top_news&utm_medium=homepage",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Palo Alto Networks 官方新闻稿",
    "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-applied-compute--bringing-secure-open-weight-ai-to-the-enterprise",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "NedvedTech (SC26 报道)",
    "url": "https://www.nedvedtech.com/post/2026/11/17/sc26-supercomputing-2026-rubin-venice-d270-explained/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "CHOSUNBIZ（源自 WSJ）",
    "url": "https://biz.chosun.com/en/en-industry/2026/11/20/WORQDO7URFA3ZISJDXDQOUQRWE/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Spaceflight Now",
    "url": "https://spaceflightnow.com/2026/11/21/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-national-reconnaissance-office-3/",
    "image": "",
-   "published_at": "2026-11-23T07:30:00+08:00"
+   "published_at": "2026-11-23T21:23:34+08:00"
   }
  ]
 }

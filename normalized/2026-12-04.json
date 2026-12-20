@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-04T07:50:23+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "TIME",
    "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "GeekWire",
    "url": "https://www.geekwire.com/2026/amazon-shifts-ai-strategy-with-new-open-weights-ergo-model-and-faster-trainium3sr-system/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Neowin",
    "url": "https://www.neowin.net/news/openai-brings-its-always-on-dots-ai-agents-to-millions-of-chatgpt-plus-users/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "About Amazon",
    "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "新墨西哥州司法部",
    "url": "https://nmdoj.gov/press-release/new-mexico-department-of-justice-sues-elon-musk-xai-over-groks-creation-of-child-sexual-abuse-material-and-nonconsensual-explicit-images/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Let's Data Science",
    "url": "https://letsdatascience.com/news/openeurollm-releases-fully-open-prelude-9b-base-model-85366133",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Morningstar",
    "url": "https://www.morningstar.com/news/globe-newswire/9887521/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "TIKR",
    "url": "https://www.tikr.com/blog/forget-tesla-alphabet-has-94-billion-riding-on-spacexs-merger-slide",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Cloudflare Blog",
    "url": "https://blog.cloudflare.com/project-quantum-leap",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Astral",
    "url": "https://astral.sh/blog/ty-1.0",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Product Watch",
    "url": "https://productwatch.io/stories/atproto-spaces-public-beta-is-live-private-data-comes-to-the-open-social-web",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "NixOS",
    "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Fortnite-is-now-playable-on-Linux-in-beta-but-not-on-the-Steam-Deck.1465702.0.html",
    "image": "",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/03/we-must-stop-funding-trump-s-war-in-iran/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc1d1b878c9d50924/6b11f723646559481f99d119/President-Donald-Trump-12-3.jpg?branch=production",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt699fcf4c1b42ec5c/6b11a18a8bad4fccee0f2387/GettyImages-525591674.jpg?branch=production",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt12269fb6eb606663/6b118af90378a6357227994b/GettyImages-2308082820.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltfaa7e4770bae06df/6b11461b172bcb44b47c1040/Ships_in_Hormuz.jpg?branch=production",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf08d7fcf942a7a46/6b11a19859961bdd506e9c80/Trump-Defends-Hegseth.jpg?branch=production",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/02/epstein-files-transparency-act-ii-house-senate-passed/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc06b9d2ad45b60e4/6b107e13729e01fde7ccfa57/GettyImages-2307349227.jpg?branch=production",
-   "published_at": "2026-12-04T07:30:00+08:00"
+   "published_at": "2026-12-04T07:50:23+08:00"
   },
   {
    "id": "press-1",

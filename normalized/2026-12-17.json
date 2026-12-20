@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-17T07:52:31+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Reuters",
    "url": "https://www.channelnewsasia.com/business/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight-6720581",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Open Intelligence Foundation",
    "url": "https://openintelligence.foundation/protect-open-models/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "Anthropic Institute",
    "url": "https://assets.claude.com/0cc541ea7ca88ae952caee54060fba473d45947d.pdf",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Anthropic",
    "url": "https://alignment.anthropic.com/reports/active-concealment-of-information",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Requesty",
    "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "RTINGS",
    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "TorrentFreak",
    "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Apple",
    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Allstate",
    "url": "https://www.allstate.com/serviceupdate",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "TRM Labs",
    "url": "https://www.trmlabs.com/resources/blog/a-record-year-for-crypto-hacks-with-nearly-usd-9-billion-stolen",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "GitHub",
    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Data Centre & Network News",
    "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Redis",
    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
    "image": "",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/16/you-can-now-test-blood-for-dozens-of-cancers-galleri-grail/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt27dc28b60d7eee7c/6b22e88a268d417d98e14322/GRAIL-October-2026_MCDT-13-1.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/16/the-year-america-turned-on-trump-and-upended-both-parties/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8ad123b364277f4d/6b2170d8cae764f01300f645/AP26313768415043.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltf901176cacee7ab3/6b22aa48e3634417c16fc3a0/AI-Bull-Regulation.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/16/jacky-liang-and-the-value-of-life-in-america/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3059e380313a95c3/6b22e20972b8cddcb21dfd19/Jacky-Liang-memoria.jpg?branch=production",
-   "published_at": "2026-12-17T07:30:00+08:00"
+   "published_at": "2026-12-17T07:52:31+08:00"
   },
   {
    "id": "press-1",

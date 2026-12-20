@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-16T07:48:45+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Simon Willison",
    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/dynamic-weird-machine-programming/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Google DeepMind",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Polymarket",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "Google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/enterprise-ai-in-2027/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "NVIDIA",
    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Oxide",
    "url": "https://rfd.shared.oxide.computer/rfd/0801",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Electrek",
    "url": "https://electrek.co/2026/12/15/tesla-assisted-driving-fsd-eu-approval-vote/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Apple",
    "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "GitHub",
    "url": "https://github.com/ds-kimi/keytremor",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "comma.ai",
    "url": "https://blog.comma.ai/openpilot1.0/",
    "image": "",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt663e08d30d7f27ea/6b2029f9aa4696d665a18285/GettyImages-2309834338.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/15/fda-approves-eli-lilly-glp-1-pill-foundayo-type-2-diabetes/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte19c6debbe4f74a0/6b202f21fff43568c235210a/GettyImages-2275860755.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7b9d8d83f1c6d5b5/6b21741f5c5be641f1c99418/GettyImages-2307446050.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/15/us-vietnam-trade-deal-hanoi-trump-tower-real-estate/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltce8c23f496ebaf61/6b211585460cca6734581c3b/Donald_Trump_To_Lam.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/nasa-economic-impact-report-2025/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt61d28f829d4be70b/6b20341074f72bb897ce93f6/GettyImages-458097145.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/3-things-americans-want-fixed-in-2027-and-what-it-will-take-to-get-there/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt88f0ddb2f478abb0/6b204511aa46960d8aa183c9/GettyImages-563993105.jpg?branch=production",
-   "published_at": "2026-12-16T07:30:00+08:00"
+   "published_at": "2026-12-16T07:48:45+08:00"
   },
   {
    "id": "press-1",

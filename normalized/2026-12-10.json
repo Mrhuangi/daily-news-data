@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-10T07:48:07+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "i10X News",
    "url": "https://i10x.ai/news/anthropic-music-publishers-lawsuit-amodei-libgen-torrenting-admission",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Weight Space Labs",
    "url": "https://weightspacelabs.ai/theta/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "UK AI Security Institute",
    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "i10X News",
    "url": "https://i10x.ai/news/openai-update-aware-reasoning-internal-model-training-alignment-faking",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Dataconomy",
    "url": "https://dataconomy.com/2026/12/09/meta-launches-cheaper-muse-ember-11-with-improved-business/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Hacker News",
    "url": "https://github.com/google/anneal",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Hacker News",
    "url": "https://soghoian.net/blog/internet-needs-new-locks/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/world/china/nvidia-files-delayed-quarterly-report-governance-china-chip-scrutiny-mounts-2026-12-09/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "The Register",
    "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Krebs on Security",
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Ars Technica",
    "url": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "arXiv",
    "url": "https://arxiv.org/abs/2612.13694",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Olo",
    "url": "https://olo-desktop.com/",
    "image": "",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/houthis-strike-skyscraper-in-riyadh-injuring-at-least-13-say-saudi-officials/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltc80226f8b3bf72f5/6b193f90df0a95d0677a2c73/saudi-kingdom-tower-dec9.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/elizabeth-warren-ai-big-tech-plans-senate-speech/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8af24e0f68b5e443/6b199210bb340700e2e11229/elizabeth-warren-huang-ai-big-tech.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/midterm-elections-louisiana-house-runoffs/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt06a14d0c2878828b/6b1960e0937f40cd318ce7e3/GettyImages-2306040933.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/athlete-of-the-year-2026-jalen-brunson/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt69c9c68ec6320e24/6b195cc73d86cbbe95be4e07/time-2026-athlete-of-the-year-jalen-brunson-04.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/sanae-takaichi-japan-prime-minister-appearance-spending-controversy-misogyny-affordability/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt304a26a2fe6c39fa/6b19392eecf0a955313ae3cd/sanae_takaichi.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/09/ai-could-create-jobs-or-destroy-them-what-if-it-is-both-/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltb652a5f8a13f27cb/6b197e59caa84441b7a7d719/Equinix-Data-Center-Virginia.jpg?branch=production",
-   "published_at": "2026-12-10T07:30:00+08:00"
+   "published_at": "2026-12-10T07:48:07+08:00"
   },
   {
    "id": "press-1",

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-02T07:43:39+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Nature",
    "url": "https://www.nature.com/articles/d41586-026-03913-3",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "i10X",
    "url": "https://i10x.ai/news/analysis-deepseek-v4-pro-safety-audit-guardrails",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "Medium（AI Newsletter）",
    "url": "https://medium.com/nlplanet/anthropic-and-openai-each-post-lean-checked-vp-vnp-proofs-weekly-ai-newsletter-december-1st-cf4678ba9048",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Gadgets 360",
    "url": "https://turbo.gadgets360.com/en/ai/deepseek-tsinghua-self-improving-ai-models-8106292?utm_source=website&utm_medium=content&utm_campaign=gadgets360turbo",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Gadgets 360",
    "url": "https://turbo.gadgets360.com/en/ai/anthropic-hacker-attempt-misuse-claude-ai-cybercrime-news-9175261",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/business/retail-consumer/berkshire-hathaway-says-warren-buffett-has-passed-away-2026-12-01/",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/world/uk/british-film-actor-michael-caine-dies-93-independent-reports-2026-12-01/",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "NVIDIA Newsroom",
    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Channel News Asia",
    "url": "https://www.channelnewsasia.com/world/jensen-huang-congress-testimony-nvidia-ceo-6596606",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Alp%C3%B6ge%27s_proof_of_the_Riemann_hypothesis",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/?utm_source=implicator.ai&utm_medium=techcrunch&utm_campaign=2026_11_nl_2026_11_26&utm_content=news",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Medium",
    "url": "https://medium.com/@miloashby/audibles-download-button-is-gone-here-s-what-still-works-5a651e140231",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "AT Protocol",
    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
    "image": "",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3e3a170197880ceb/6b0f35a89a20bcdb9f900cd7/la-flooding.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/credit-card-interest-rate-cap-trump-warren-democrats/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt1ad72075b8890a63/6b0f3ba694c0acd2ae4abf37/GettyImages-2306499008.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/u-s-population-set-for-historic-decline-due-to-trump-s-immigration-crackdown/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt76bb7105cc41fc4d/6b0f288b1b16e9c1d5184403/AP25277804821334.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/nato-chief-issues-warning-to-putin-russia-europe-aggression/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbf639be073a47c05/6b0ecc7f03a305541fa75670/mark-rutte-russia-warning-dec1.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/pfas-forever-chemicals-linked-to-higher-rates-of-aggressive-breast-cancer/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt4f50647565d24272/6b0f0ada7031a786e9eca2b4/GettyImages-1180810314.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/01/dire-wolf-puppies-colossal-biosciences/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt499d1764ea2bb006/6b0f1d1e4377b57a04438451/CLSL_DW_Ghost_1124-4.jpg?branch=production",
-   "published_at": "2026-12-02T07:30:00+08:00"
+   "published_at": "2026-12-02T07:43:39+08:00"
   },
   {
    "id": "press-1",

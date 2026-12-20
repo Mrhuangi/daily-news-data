@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-06T07:45:02+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Anthropic",
    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Semafor",
    "url": "https://techpresso.co/blog/white-house-ai-accord-auditor-deadlines-december",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "PYMNTS",
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo/",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Vibe Math Lab",
    "url": "https://www.vibemathlab.com/news/cohen-lenstra-5-torsion-deepmind-gemini-pagano-2026-12",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Digital Today",
    "url": "https://www.digitaltoday.co.kr/en/view/134503/chatgpt-paid-users-top-100-million-revenue-lags-anthropic",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "PulseAugur",
    "url": "https://pulseaugur.com/cluster/389376-mistral-ai-launches-vibe-coding-agent-for-large-codebases",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "欧盟委员会",
    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "OpenAI（经 AI Watch 整理）",
    "url": "https://seniors.maverickdigital.com.ai/ai-watch/",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Consumer Rights Wiki",
    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "OpenSSH",
    "url": "https://github.com/openssh",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Microsoft",
    "url": "https://microsoft.github.io/FreeHand",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "MalwareTips",
    "url": "https://malwaretips.com/blogs/pipedream-breach-perplexity-computer-api-key-rotation/",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "Latin American Post",
    "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Legal 500",
    "url": "https://www.legal500.com/intelligence/united-states/consumer-protection/california-ab-1609-requires-large-businesses-to-disclose-ai-customer-service-bots-and-provide-human-support",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "NixOS Discourse",
    "url": "https://discourse.nixos.org/t/nixos-26-11-released/81616",
    "image": "",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt169cd3af78a50a6f/6b1409f46a4417b879bbe8db/AP25121460444082.jpg?branch=production",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/05/mojtaba-khamenei-mohsen-rezaei-ghalibaf-power-politics-iran/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt348f71a6b65ed120/6b131bda0378a617f627bae1/Mohsen_Rezaei_Mojtaba_Khamenei_Iran.jpg?branch=production&width=2400&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt6270d146fc9a7941/6b070ee26465591aa2994ec5/GettyImages-1038012210.jpg?branch=production",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/04/democrats-house-majority-size-midterm-elections/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8301940e09080259/6b133d611b16e902c318a155/jeffries-house-democrats-midterm-elections.jpg?branch=production",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt66be140b587126b2/6b115f77d2065da178e19dad/ukraine-nato-membership-dec3.jpg?branch=production",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/04/baaja-permitting-reform-climate-change/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blta7735874f60db8a1/6b12fe15ca3d8de5ecda1860/capitol_building_permitting_reform.jpg?branch=production",
-   "published_at": "2026-12-06T07:30:00+08:00"
+   "published_at": "2026-12-06T07:45:02+08:00"
   },
   {
    "id": "press-1",

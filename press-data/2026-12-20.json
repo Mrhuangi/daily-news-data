@@ -42,7 +42,8 @@
     "url": "https://www.cnn.com/2026/12/19/middleeast/syria-nepal-israel-investigation-intl?cid=external-feeds_iluminar_meta",
     "summary": "叙利亚与尼泊尔周六要求联合国牵头独立调查四名尼泊尔维和人员身亡事件，他们死于周三以色列在缓冲区内的炮火。以色列称已展开自身调查，军方表示一枚炮弹误击了联合国维和哨所。",
     "pub": "Sat, 19 Dec 2026 14:51:20 GMT",
-    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal.JPG?c=16x9&q=w_800,c_fill"
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-19t121718z-1040867532-rc20bpahkhmu-rtrmadp-3-syria-security-israel-un-nepal.JPG?c=16x9&q=w_800,c_fill",
+    "update": true
    },
    {
     "headline": "士气低落的年轻保守派对未来与万斯意见分裂",
@@ -153,11 +154,11 @@
     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg"
    },
    {
-    "headline": "德国赋予情报机构大幅新权力",
-    "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-    "summary": "德国一项新法律旨在强化被盟友称为低效的情报机构，背景是与俄罗斯的紧张关系加剧。批评者称，该立法践踏了公民自由，赋予情报机构的权力过大。",
-    "pub": "Fri, 18 Dec 2026 13:58:02 +0000",
-    "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg"
+    "headline": "那加族先祖遗骸自英国归还印度，首次完成遣返",
+    "url": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+    "summary": "长期分裂的印度那加人多年来争取让先祖遗骸从英国归还故土，如今首次完成遣返。此次安葬仪式成为该族群罕见的团结展示。",
+    "pub": "Sat, 19 Dec 2026 15:37:06 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-india-remains-01-btfj/17int-india-remains-01-btfj-mediumSquareAt3X.jpg"
    }
   ]
  },
@@ -173,18 +174,11 @@
     "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d"
    },
    {
-    "headline": "秘鲁山体滑坡致21人死亡，厄尔尼诺在拉美造成破坏",
-    "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "summary": "秘鲁一场山体滑坡造成21人死亡，厄尔尼诺在拉丁美洲多地造成破坏。另有洪水在厄瓜多尔造成11人死亡，巴拉圭有三万多户家庭被迫离开家园。",
-    "pub": "Sat, 19 Dec 2026 06:49:56 GMT",
-    "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&quality=85&auto=format&fit=max&s=69ef1a554613e00e2fc44d16e974d08e"
-   },
-   {
-    "headline": "联合国警告：赤道几内亚可能将被美国驱逐的男子遣返厄立特里亚",
-    "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-    "summary": "联合国警告称，一名曾在美国寻求庇护、尽管已获免于遣返保护仍被驱逐到赤道几内亚的厄立特里亚男子，可能被遣返回厄立特里亚。这名男子名为菲利蒙·吉尔迈。",
-    "pub": "Fri, 18 Dec 2026 20:06:26 GMT",
-    "image": "https://i.guim.co.uk/img/media/7ed364a2f3e83f4e855b77a14807ebc4f3a06742/336_0_3363_2691/master/3363.jpg?width=140&quality=85&auto=format&fit=max&s=d19c72aad785e1a8dea0d253c95520d3"
+    "headline": "里约海滩「零容忍」行动被指针对黑人与穷人",
+    "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+    "summary": "检察官与活动人士称，里约海滩以遏制犯罪为名的检查站正在剥夺人们的行动自由。这场「零容忍」行动被批评针对黑人与贫困人群。",
+    "pub": "Sat, 19 Dec 2026 11:00:36 GMT",
+    "image": "https://i.guim.co.uk/img/media/6037f1c15aa4d556952b52674d18017b952825db/378_0_2478_1983/master/2478.jpg?width=140&quality=85&auto=format&fit=max&s=7d3efdb1c363145bd04090c04431ee54"
    }
   ]
  },

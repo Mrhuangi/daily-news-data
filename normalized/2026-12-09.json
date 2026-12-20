@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-09T07:50:26+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Hacker News",
    "url": "https://an.dywa.ng/ecc.html",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "Google DeepMind",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "LessWrong",
    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "OpenRouter",
    "url": "https://openrouter.ai/state-of-ai/2026",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "PYMNTS",
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "AI Weekly",
    "url": "https://aiweekly.co/alerts/anthropic-rct-claude-code-raises-project-starts-14-not-papers",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Google DeepMind",
    "url": "https://deepmind.google/discover/blog/introducing-codemender-an-ai-agent-for-code-security/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "SCMP",
    "url": "https://www.scmp.com/news/world/united-states-canada/article/3377195/us-told-nvidias-jensen-huang-he-not-under-investigation-vance-says",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/technology/three-people-charged-with-conspiring-divert-nvidia-technology-china-justice-2026-12-08/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "HashiCorp",
    "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "Reuters",
    "url": "https://www.reuters.com/legal/litigation/australia-post-says-hack-exposes-data-5-million-customers-2026-12-08/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Hacker News",
    "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "The Next Platform",
    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "War Thunder",
    "url": "https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "The National",
    "url": "https://www.thenationalnews.com/future/technology/2026/12/08/uaeus-ai-campus-completes-two-buildings-for-first-200-megawatts/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Hacker News",
    "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
    "image": "",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/trump-administration-rocket-launch-safety-laws/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt87ba04645a7f08bf/6b186fbbc06045313ce9c8f3/GettyImages-227718278",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef32b5551569d3ca/6b184cfbeffca3d0bb8546e8/GettyImages-230555558",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt813503f83c02ba72/6b1836a3effca324a68545e5/GettyImages-229606365",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5abd1132953d5295/6b18186b80bddb81b3935624/GettyImages-230512631",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/white-house-communication-director-announces-departure/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltbba88afef8569ae0/6b1869f6a6672c1c8f31e042/GettyImages-230121558",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt3b4bf767e2fc7521/6b182c27bb34078278e0ffb5/carina-nebula.jpg?branch=production&width=2400&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-12-09T07:30:00+08:00"
+   "published_at": "2026-12-09T07:50:26+08:00"
   },
   {
    "id": "press-1",

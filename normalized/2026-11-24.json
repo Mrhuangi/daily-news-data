@@ -1,6 +1,6 @@
 {
  "date": "2026-11-24",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-11-24T07:26:24+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Nasdaq / RTTNews",
    "url": "https://www.nasdaq.com/articles/anthropic-prices-ipo-83-shr-raises-81-bln-ahead-stock-market-debut",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "PYMNTS",
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-unlocks-cyber-power-as-google-slashes-ai-costs/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Microsoft Tech Community",
    "url": "https://techcommunity.microsoft.com/blog/agent-365-blog/whats-new-in-microsoft-agent-365-ignite-2026/4571753",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "Hacker News / RD Intelligence",
    "url": "https://static.rdintel.com/news/item/hn/50394444",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "PixelTapes / GitHub Trending",
    "url": "https://pixeltapes.com/trending-github-repos-november-2026/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/11/10/apple-claris-harbor-app/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "Startup Fortune",
    "url": "https://startupfortune.com/mit-researchers-show-gpt-6-astra-can-rewrite-another-ais-brain-without-training-it/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Polymarket / Forecasting Agent",
    "url": "https://forecast.agenticlearning.ai/scans/v2/7589",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "CNN / Hacker News / Facebook @NVIDIA",
    "url": "https://www.cnn.com/2026/11/23/tech/nvidia-reinstates-jensen-huang-ceo?cid=external-feeds_iluminar_meta",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Engadget / Hacker News Weekly",
    "url": "https://www.engadget.com/2311878/spacex-first-attempt-to-catch-both-starship-stages-november-13/?zsource=yahoo",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "DailyFRQ / Bloomberg via Zot News / Polymarket",
    "url": "https://dailyfrq.online/every-apple-product-announced-or-launched-in-october-2026-and-when-each-one-ships/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "Wiz Blog / The Register / Hacker News",
    "url": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "GeekWire / USA Today",
    "url": "https://www.geekwire.com/2026/early-data-points-to-vulcans-first-stage-in-launch-failure-that-cost-amazon-40-leo-satellites/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "TBB EV Weekly / LinkedIn Drive Forward",
    "url": "https://tbb.ceo/ev/e/23",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "Ladybird.org / Neowin / GitHub Trending via GitTrend",
    "url": "https://ladybird.org",
    "image": "",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/jensen-huang-return-nvidia-trump/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltedaff2308db0cfe9/6b047919144cf25daf64489f/GettyImages-2297774940.jpg?branch=production",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/how-taiwan-is-turning-tech-supremacy-into-a-security-shield/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd3eb83803a8e5e60/6aff5c307a7cf8fd445b72fd/GettyImages-2288734064.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/cop31-failure-new-phase-climate-action/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt51fae25dab4135dc/6b04668b729e012440cc87aa/cop31_climate_conference.jpg?branch=production",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/rohingya-genocide-myanmar-icj-gambia-the-hague/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltefcd54187d0af209/6b04a0cdca3d8d6afcd95c1e/GettyImages-855861622.jpg?branch=production",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/pardis-sabeti-interview-why-ebola-outbreak-keeps-growing/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7a41e82cbb7b4f28/6afda2800b864fe5eb999e68/GettyImages-2301848629.jpg?branch=production",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/23/thanksgiving-beaver-supermoon-what-to-know/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt0fecbc25e973a3f8/6b04a37a705278f11fb39ae2/beaver-moon-supermoon-thanksgiving.jpg?branch=production",
-   "published_at": "2026-11-24T07:30:00+08:00"
+   "published_at": "2026-11-24T07:26:24+08:00"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-15T07:46:49+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "DeepSeek",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "OpenAI",
    "url": "https://openai.com/index/meet-skydive/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "OSAI Defense",
    "url": "https://osaidefense.org/campaigns/stop-the-trace-act/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "TIME",
    "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "Polymarket",
    "url": "https://polymarket.com/event/which-company-has-best-ai-model-end-of-2026",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Hacker News",
    "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Hacker News",
    "url": "https://arm.jonpalmisc.com/?date=20261214",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "HashiCorp",
    "url": "https://status.hashicorp.com",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "GitHub",
    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Investopedia",
    "url": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "TechCrunch",
    "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
    "image": "",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/g20-summit-miami-trump-putin-appearance-zelensky-russia-tensions/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt95cb8b8f8b1d02ab/6b2031c1fff435c7b435215d/GettyImages-2309285251.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/israel-new-government-eisenkot-netanyahu-protests-oct-7-inquiry/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt38ba2a77bc9d96cc/6b1fca8a810524eda95ae0b1/israel_protest.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/earthquake-china-magnitude-death-toll-how-to-help/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt663e08d30d7f27ea/6b2029f9aa4696d665a18285/GettyImages-2309834338.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/ai-shopping-holidays-2026/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt8275d1d336e8764e/6b1c4bff937f4032c48d01aa/GettyImages-2253982794.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/nasa-economic-impact-report-2025/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt61d28f829d4be70b/6b20341074f72bb897ce93f6/GettyImages-458097145.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "time-6",
@@ -242,7 +242,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt89b211875368db62/6b1c0b8ecaa844b752a7efaa/GettyImages-1353829090.jpg?branch=production",
-   "published_at": "2026-12-15T07:30:00+08:00"
+   "published_at": "2026-12-15T07:46:49+08:00"
   },
   {
    "id": "press-1",

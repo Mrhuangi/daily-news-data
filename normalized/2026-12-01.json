@@ -1,6 +1,6 @@
 {
  "date": "2026-12-01",
- "generated_at": "2026-12-20T07:52:55+08:00",
+ "generated_at": "2026-12-01T07:47:41+08:00",
  "items": [
   {
    "id": "ai-1",
@@ -11,7 +11,7 @@
    "source": "Dario Amodei",
    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-2",
@@ -22,7 +22,7 @@
    "source": "AI Weekly",
    "url": "https://aiweekly.co/alerts/kobeissi-anthropics-cryptanalysis-paper-doesnt-hit-rsa",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-3",
@@ -33,7 +33,7 @@
    "source": "Mistral（经 Pan Parallax 报道）",
    "url": "https://pan.parallax.kr/article/mistral-releases-large-4-open-weights",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-4",
@@ -44,7 +44,7 @@
    "source": "MacRumors",
    "url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-5",
@@ -55,7 +55,7 @@
    "source": "Linkbaits",
    "url": "https://www.linkbaits.com/news/meta-muse-52-percent-agentic-orders-nov-29",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-6",
@@ -66,7 +66,7 @@
    "source": "Dataconomy",
    "url": "https://dataconomy.com/2026/11/30/alibabas-qwen-tops-3-billion-downloads-overtaking-metas/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-7",
@@ -77,7 +77,7 @@
    "source": "TIME（经 DNYUZ 转载）",
    "url": "https://dnyuz.com/2026/11/30/we-dont-know-how-ai-systems-work-mathematics-can-help/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "ai-8",
@@ -88,7 +88,7 @@
    "source": "BraveNewCoin（据 Android Authority 拆解）",
    "url": "https://bravenewcoin.com/insights/chatgpt-android-update-openai-plans-calls-sms-and-screen-control-to-challenge-gemini",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-1",
@@ -99,7 +99,7 @@
    "source": "Notebookcheck",
    "url": "https://www.notebookcheck.net/Reverse-engineered-open-source-Nvidia-driver-for-Linux-improves-performance-by-up-to-23-over-official-driver.1463274.0.html",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-2",
@@ -110,7 +110,7 @@
    "source": "Richard Feldman",
    "url": "https://rtfeldman.com/roc-0.1.0",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-3",
@@ -121,7 +121,7 @@
    "source": "InfoQ",
    "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-4",
@@ -132,7 +132,7 @@
    "source": "TIME（经 DNYUZ 转载）",
    "url": "https://dnyuz.com/2026/11/30/the-world-just-experienced-a-record-10-days-of-above-2c-global-temperatures/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-5",
@@ -143,7 +143,7 @@
    "source": "VPNCompare",
    "url": "https://www.vpncompare.co.uk/windscribe-warns-it-will-quit-canada-over-new-vpn-surveillance-law/",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-6",
@@ -154,7 +154,7 @@
    "source": "StartupHub",
    "url": "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/netflix-glownet-rebuilds-the-pixels-your-video-lost",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-7",
@@ -165,7 +165,7 @@
    "source": "Hacker News",
    "url": "https://app.hncompanion.com/item?id=50703573&from=%2F",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "tech-8",
@@ -176,7 +176,7 @@
    "source": "CDN77",
    "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
    "image": "",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "time-1",
@@ -187,7 +187,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/30/how-canada-new-border-entry-rules-will-impact-americans/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt7941dce7330921a0/6b0df00d4377b56a57437586/GettyImages-2242716200.jpg?branch=production",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "time-2",
@@ -198,7 +198,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/30/social-security-claiming-age-clarity-act-changes/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt90e020eca963810a/6b0dd3606465590b84997c2a/GettyImages-2206443388.jpg?branch=production",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "time-3",
@@ -209,7 +209,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/30/grocery-prices-anxiety/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blte159f807024bc784/6b004cb515881e071b0d24af/GettyImages-2213316979.jpg?branch=production",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "time-4",
@@ -220,7 +220,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/article/2026/11/30/why-some-people-get-a-fever-after-a-vaccine/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltef8d93aaef7e6123/6b070c9b6465591b57994ebb/GettyImages-2271436971.jpg?branch=production",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "time-5",
@@ -231,7 +231,7 @@
    "source": "时代周刊 TIME",
    "url": "https://time.com/",
    "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5ab9f36493f0a360/6b0ce9787052781029b3d586/AI-Mathematics.jpg?branch=production",
-   "published_at": "2026-12-01T07:30:00+08:00"
+   "published_at": "2026-12-01T07:47:41+08:00"
   },
   {
    "id": "press-1",
