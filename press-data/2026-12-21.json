@@ -1,0 +1,196 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "乌克兰再袭克里米亚大桥，桥上铁路交通暂停",
+    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+    "summary": "乌克兰称，其对克里米亚大桥的新一轮打击已使桥上铁路交通暂停。官员正在检查大桥结构是否受损，这座以普京命名的克里米亚大桥上的服务随之停运。",
+    "pub": "Sun, 20 Dec 2026 22:19:15 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+    "why": "连接克里米亚的通道再次被打断"
+   },
+   {
+    "headline": "数万真主党支持者在贝鲁特市中心举行大规模抗议",
+    "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+    "summary": "数万名真主党支持者在贝鲁特市中心举行大规模抗议活动。这场抗议发生之际，该武装组织与黎巴嫩政府的对峙已是近二十年来最严重的一次。",
+    "pub": "Sun, 20 Dec 2026 17:57:08 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+    "why": "真主党与黎巴嫩政府的对峙升至近二十年最烈"
+   },
+   {
+    "headline": "抗议转为暴力后，以色列总理艾森科特称政府不会投降",
+    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+    "summary": "以色列总理艾森科特表示，在抗议活动转为暴力之后，其政府不会投降。数千人此前响应前总理内塔尼亚胡的号召，走上特拉维夫街头。",
+    "pub": "Sun, 20 Dec 2026 11:14:22 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "德黑兰附近汽车爆炸致两人死亡，伊朗媒体称系定向暗杀",
+    "url": "https://www.cnn.com/2026/12/20/middleeast/iran-car-bombing-assassination-intl?cid=external-feeds_iluminar_meta",
+    "summary": "伊朗媒体报道，德黑兰附近一辆汽车爆炸起火，造成两人死亡，初步评估指向暗杀。遇难者为一家私营知识型公司的负责人及其司机，官方尚未证实爆炸原因。",
+    "pub": "Sun, 20 Dec 2026 15:15:10 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/breaking-news-1-5x.png?c=16x9&q=w_800,c_fill",
+    "why": "爆炸指向知识型公司负责人，官方未证实"
+   },
+   {
+    "headline": "横扫美国的风暴或扰乱圣诞出行",
+    "url": "https://www.cnn.com/2026/12/20/weather/a-storm-sweeping-the-country-could-disrupt-christmas-travel-climate?cid=external-feeds_iluminar_meta",
+    "summary": "一场风暴本周初横扫美国中部与东部，可能扰乱数百万人的圣诞出行。风暴将带来强雷暴、大雪与降雨，南部平原预计出现强雷暴，上中西部则有大雪。",
+    "pub": "Sun, 20 Dec 2026 18:01:00 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/web-rain-and-snow-accum-euro-1219.png?c=16x9&q=w_800,c_fill",
+    "why": "风暴赶上圣诞出行高峰，数百万人受影响"
+   },
+   {
+    "headline": "伊朗以毒品与性内容为由禁止《GTA VI》",
+    "url": "https://www.cnn.com/2026/12/20/middleeast/iran-gta-vi-ban-intl?cid=external-feeds_iluminar_meta",
+    "summary": "伊朗周日禁止销售与发行《侠盗猎车手 VI》，其游戏监管机构称该游戏涉及毒品、酒精与性内容等问题。监管机构还指出，游戏包含激烈逼真的暴力与“非常规关系”等内容。",
+    "pub": "Sun, 20 Dec 2026 13:23:35 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/shutterstock-editorial-17333245f.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "SpaceX 因发射台故障推迟星舰试飞",
+    "url": "https://www.reuters.com/business/media-telecom/spacex-postpones-starship-test-flight-over-launchpad-issue-2026-12-20/",
+    "summary": "SpaceX 周日取消了原定在得克萨斯州进行的第 16 次星舰飞行测试，原因是发射台出现技术问题且天气多云。该公司宣布推迟此次试飞。",
+    "pub": "Sun, 20 Dec 2026 21:36:57 GMT",
+    "image": ""
+   },
+   {
+    "headline": "泽连斯基称乌克兰从加拿大获得 31.5 亿美元支持 2027 年预算",
+    "url": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
+    "summary": "乌克兰总统泽连斯基周日感谢加拿大的决定，称这将使乌克兰为 2027 年预算获得约 31.5 亿美元支持。泽连斯基表示，该决定有助于保障乌克兰下一年的预算。",
+    "pub": "Sun, 20 Dec 2026 19:55:10 GMT",
+    "image": "",
+    "update": true
+   },
+   {
+    "headline": "伊拉克巴士拉港两艘油轮遭无人机袭击",
+    "url": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
+    "summary": "安全与港口消息人士称，两艘油轮在伊拉克巴士拉港的船对船装载区遭无人机袭击。一架不明无人机击中一艘悬挂马绍尔群岛旗的油轮，未有人员伤亡报告。",
+    "pub": "Sun, 20 Dec 2026 15:02:52 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "美国参议院通过监控权力临时延期，国会完成最终批准",
+    "url": "https://apnews.com/article/fisa-surveillance-extension-senate-approval-1f4e0091cf103a67c1c2ab66eb9794d5",
+    "summary": "美国参议院周日凌晨批准了对一项备受争议的国家安全监控工具的短期续期。支持者称该项目对防止恐怖主义至关重要，法案已完成国会最终批准程序。",
+    "pub": "Sun, 20 Dec 2026 13:37:55 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/a30eb8976a926a5e3fcd6eb52037814cf2a2a45c/_large.jpeg"
+   },
+   {
+    "headline": "加沙一名婴儿死于失温",
+    "url": "https://apnews.com/article/mideast-jordan-church-attack-gaza-israel-eisenkot-december-20-2026-0efe534fcfd665b91bb13676cf8f85ee",
+    "summary": "加沙卫生官员称，一名女婴死于失温。以色列总理同时谴责了一场反政府抗议中的暴力行为，约旦则处决了九名被判恐怖主义罪名的人。",
+    "pub": "Sun, 20 Dec 2026 18:07:20 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/831c8903e82215cbc327d62e31aae43b1185bb1a/_large.webp"
+   },
+   {
+    "headline": "纽约州地方政府就安大略湖更名起诉特朗普",
+    "url": "https://apnews.com/article/trump-lake-ontario-america-lawsuit-cc6327ecb47a356e5dcb906949d7657e",
+    "summary": "纽约州北部的两个地方政府正挑战特朗普政府将安大略湖更名为“美国湖”的决定，称此举小气且违法。该湖位于美加边境，其原住民语名称早于两国建国一个多世纪。",
+    "pub": "Sun, 20 Dec 2026 17:29:40 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/4e33e302c92fb0ae297cbeb4f7a1b65ec15c747f/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "泰国一岛上发现 120 多名来自缅甸与孟加拉国的移民",
+    "url": "https://www.barrons.com/articles/over-120-migrants-from-myanmar-bangladesh-found-on-thai-island-a4778f7c",
+    "summary": "泰国当局在泰国海岸外一座无人岛上发现 120 多名来自孟加拉国与缅甸的移民。被发现者中包括罗兴亚族人，他们被发现在这座无人居住的岛上。",
+    "pub": "Sun, 20 Dec 2026 05:57:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/6395f93e1d5abe71d8b0805f428b4c9790e89b0e/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "骄傲与政治如何促成尼泊尔的洪灾",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+    "summary": "《纽约时报》调查发现，尼泊尔曾数日拒绝援助，而中国在洪水造成数千人死亡前未回应一项信息请求。调查认为，骄傲与政治因素促成了这场洪水灾难。",
+    "pub": "Sun, 20 Dec 2026 18:41:30 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "印度矿井爆炸已致数十人死亡，工人曾多次警告",
+    "url": "https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+    "summary": "印度一座矿井爆炸已造成数十人死亡，仍有许多工人失踪，这是印度数十年来最致命的矿井爆炸。矿工告诉《纽约时报》，他们此前曾警告雇主存在危险状况。",
+    "pub": "Sun, 20 Dec 2026 14:15:27 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-india-mine-disaster-ktjp/20int-india-mine-disaster-ktjp-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "在加拿大被吊销执照的医生，如何在佛罗里达获得行医许可",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida",
+    "summary": "威廉·马基斯 2019 年在加拿大失去行医执照，今年又被禁止自称医生，但他在佛罗里达获得了行医许可。他推荐用工业漂白剂与抗寄生虫药治疗新冠、流感与癌症。",
+    "pub": "Sun, 20 Dec 2026 14:09:17 GMT",
+    "image": "https://i.guim.co.uk/img/media/a8c5f9a904e050f0a8d929a418e62a19a556967d/460_0_2385_1910/master/2385.jpg?width=140&quality=85&auto=format&fit=max&s=91e36bb18d8bb7dfbe97faa9cd412443"
+   },
+   {
+    "headline": "肯尼亚奥吉克人指责科学家就大象自我药疗研究犯下“抢劫”",
+    "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+    "summary": "肯尼亚原住民少数族裔奥吉克人谴责研究人员在未经同意的情况下发表其传统知识。一篇关于大象自我药疗的学术论文曾引发国际关注，奥吉克人称该研究是对他们的“抢劫”。",
+    "pub": "Sun, 20 Dec 2026 06:00:59 GMT",
+    "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=b8547c02354636e5bf7d921a9f6c20da"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "美国参议院未能通过国防政策预算，或打破 65 年纪录",
+    "url": "https://www.aljazeera.com/news/2026/12/20/us-senate-fails-to-pass-defence-policy-budget-maybe-breaking-65-year-streak?traffic_source=rss",
+    "summary": "美国参议院未能通过国防政策预算，议员们否决了这项 1.15 万亿美元的国防法案。这是该法案本月在国会第四次遭到否决，可能打破一项持续 65 年的纪录。",
+    "pub": "Sun, 20 Dec 2026 20:01:23 +0000",
+    "image": ""
+   },
+   {
+    "headline": "伊朗新任石油部长哈米德·博瓦尔德是谁",
+    "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+    "summary": "伊朗议会批准哈米德·博瓦尔德出任石油部长，正值美国制裁与能源压力不断加大之际。半岛电视台介绍了这位新任石油部长，以及他接任这一职务的背景。",
+    "pub": "Sun, 20 Dec 2026 20:19:08 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b280fda-1797787610.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "以色列突袭约旦河西岸，逮捕 60 多名巴勒斯坦人",
+    "url": "https://www.aljazeera.com/news/2026/12/20/more-than-60-palestinians-arrested-in-israeli-raids-on-occupied-west-bank?traffic_source=rss",
+    "summary": "以色列在被占领的约旦河西岸展开突袭，逮捕了 60 多名巴勒斯坦人。此次逮捕与该地区一系列定居者袭击同时发生，法国谴责这些行为是“恐怖行为”。",
+    "pub": "Sun, 20 Dec 2026 18:37:44 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b28116ad49a-1797788010.jpg?resize=1920%2C1440",
+    "update": true
+   }
+  ]
+ }
+]

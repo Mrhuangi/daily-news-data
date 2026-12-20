@@ -1,0 +1,209 @@
+{
+ "ai": {
+  "title": "限制引来反弹，账单跟着收紧",
+  "overview": "Anthropic 限制公开模型做预训练研究的决定，在第二天变成了取消订阅、封锁网络与价格拆解的连锁反应。同一天，OpenAI 的模型宣称证明了 BSD 猜想的秩部分，Skydive 登陆 Windows，攻击者则把目标对准了编码智能体的登录凭据。钱的一侧同样收紧：OpenAI 的贷款人要求更短的期限，反垄断机构把「买人才不买公司」的交易纳入申报，汇丰银行则直接拒绝第三方智能体进入客户账户。",
+  "section_title": "抗议从取消订阅走到封锁网络",
+  "section_intro": "对 Anthropic 限制的回应已从研究者的异议升级为站长与用户手里的工具：封锁其网络、取消订阅、逐项拆解其 API 价格。与此同时，智能体的权限在银行与监管者那里被逐项收回。",
+  "dek": "Anthropic 的限制引来封锁与取消，OpenAI 的数学宣称与债务条件同日摆上台面。世界一侧，参议院通过芯片出口法案，11 月首超工业化前 2°C。",
+  "items": [
+   {
+    "headline": "Anthropic 限制引来封锁工具：Robotic 登上 HN 头条，作者随后撤下说明",
+    "summary": "Anthropic 12 月 18 日宣布下一版 Opus 将封锁大模型预训练研究后，反弹在 12 月 20 日升级：一个名为 Robotic 的 GitHub 仓库汇总了 Anthropic 公布的网络地址段，并给出 nftables 与 Cloudflare 防火墙规则，供站长封锁其流量，该帖在 Hacker News 获得 1,268 分、537 条评论，作者随后把仓库说明改为「Removed」，但分叉仍保留完整名单；同日还有取消订阅的倡议站与一个拒绝一切请求的讽刺聊天机器人 Claudnt。值得注意：抗议的杠杆从订阅费变成了每个站长都握着的封锁权，只是封锁只对守规矩自报身份的爬虫有效，报复的实际作用因此有限。",
+    "source": "GitHub",
+    "heat": "HN 1,268 分、537 条评论；仓库获 593 星",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discuss": "https://news.ycombinator.com/item?id=50976255",
+    "update": true,
+    "why": "限制的第二天，抗议变成了可执行的封锁"
+   },
+   {
+    "headline": "OpenAI 宣称模型证明 BSD 猜想秩部分，800 多页预印本未经同行评审",
+    "summary": "OpenAI 的数学代码库 12 月 19 日新增一篇模型生成的预印本，宣称证明了 Birch 与 Swinnerton-Dyer 猜想的秩部分，即有理数域上每条椭圆曲线的秩等于其 L 函数在 s=1 处零点的阶数，附带 Lean 形式化证明，论文 800 多页；该结果不含完整猜想中的首项系数公式，OpenAI 在说明中称这些稿件是原始研究数据，未形式化的部分可能有误，留待数学界审阅，该帖在 Hacker News 获得 368 分、274 条评论。值得注意：宣称的规模已超过任何个人能快速核查的范围，数学的瓶颈正从产生证明转向组织足够多的人去验算证明。",
+    "source": "OpenAI",
+    "heat": "HN 368 分、274 条评论；预印本 800 多页",
+    "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+    "discuss": "https://news.ycombinator.com/item?id=50972208",
+    "why": "千年难题的宣称，验算成了新瓶颈"
+   },
+   {
+    "headline": "OpenAI 的 Skydive 登陆 Windows，Plus 用户每周可免费试用一小时",
+    "summary": "OpenAI 12 月 18 日更新发布帖称，可按语音或文字指令操作电脑应用的 Skydive 已在 Windows 版 ChatGPT 桌面应用上线，距 12 月 14 日 macOS 首发四天；该功能正式包含在 Pro 与 Business Premium 计划中，Plus 与 Business Standard 用户可在 2027 年 1 月 2 日前每周免费试用一小时，欧洲经济区、英国与瑞士的 Plus 用户不在试用范围内，OpenAI 称屏幕画面与音频不被保留、也不用于训练。值得注意：电脑操作智能体第一次以免费试用的形式进入 20 美元档位的订阅，桌面权限的争夺从演示走进了日常软件。",
+    "source": "AI Frontier Post",
+    "heat": "12 月 18 日上线 Windows；免费试用至 1 月 2 日",
+    "url": "https://aifrontierpost.com/articles/openai-skydive-windows-plus-free-hour-jan2-dec18/"
+   },
+   {
+    "headline": "拆解 Claude API 价格：顶端贵 4.3 倍，换来 0.74 分指数优势",
+    "summary": "一篇题为《不要付 Claude 的 API 价格》的分析 12 月 20 日在 Hacker News 获得 947 分、425 条评论，作者把 Artificial Analysis 智能指数的对数成本轴改为线性并按每任务成本重算，结论是 Anthropic 只有 Fable 5.2 还留在成本与智能的前沿上，在顶端比 GPT-6.3 Astra 贵 4.3 倍、指数仅高 0.74 分；两家每 token 价格相同（输入每百万 8 美元、输出 40 美元），差距来自 Claude 完成同一任务消耗的 token 更多，作者自称结论「可疑」，评论区也对指数本身的方法提出质疑。值得注意：按 token 标价掩盖了按任务结算的真实账单，模型选型的计价单位正在被用户自己改写。",
+    "source": "Lukas Schwab",
+    "heat": "HN 947 分、425 条评论",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discuss": "https://news.ycombinator.com/item?id=50971112"
+   },
+   {
+    "headline": "Vite 开发服务器漏洞被用来窃取编码智能体登录，CISA 已列入在野利用清单",
+    "summary": "安全公司 Lupovis 12 月 13 日披露，一套 12 月 12 日出现的植入工具利用 Vite 开发服务器的远程代码执行漏洞 CVE-2026-140097（CVSS 9.1），在暴露于网络的开发服务器内存中驻留后门，优先窃取 Claude Code、Codex、Antigravity 与 Gemini CLI 的登录凭据，再取云密钥与 SSH 私钥；该漏洞的修复已于 11 月 9 至 10 日发布，美国网络安全和基础设施安全局 12 月 11 日将其列入已知被利用漏洞清单，要求联邦机构在 12 月 14 日前修复。值得注意：攻击者先拿智能体的登录而不是源代码，说明开发者机器上最值钱的已不是代码本身，而是能替人动手的凭据。",
+    "source": "StepSecurity",
+    "heat": "CVE-2026-140097，CVSS 9.1；CISA 12 月 11 日列入 KEV",
+    "url": "https://www.stepsecurity.io/blog/vite-cve-2026-140097-dev-server-rce"
+   },
+   {
+    "headline": "OpenAI 的贷款人要求芯片贷款期限从五年缩到三年",
+    "summary": "据《金融时报》12 月 20 日报道，参与 OpenAI 芯片抵押融资谈判的部分贷款人要求合同期限短至三年，低于此前常见的五年，一些私人资本公司还要求债务在底层设备租约到期前全额偿还，博通为 OpenAI 的定制芯片 Jalapeño 提供融资兜底，部分与 OpenAI 关联的新兴云厂商交易可能需要英伟达的信用支持；OpenAI 拒绝置评，报道称这些仍是谈判立场而非已签署条款，其 2030 年前芯片与数据中心计划规模约 6,000 亿美元。值得注意：期限缩短意味着同样的本金要以快约三分之二的年均速度偿还，算力扩张的节奏开始由贷款人的耐心决定。",
+    "source": "Zeniteq",
+    "heat": "12 月 20 日报道；期限要求从五年缩至三年",
+    "url": "https://www.zeniteq.com/news/openai-faces-tougher-lending-terms-for-ai-chips-7pzaxm"
+   },
+   {
+    "headline": "FTC 与司法部：只买人才与技术的交易也要先申报反垄断审查",
+    "summary": "美国联邦贸易委员会与司法部 12 月 17 日发布联合政策声明，称所谓「反向收购人才」交易——一家公司不收购目标公司本身、只取得其技术权利并聘走关键员工——通常构成《哈特-斯科特-罗迪诺法》下的资产收购，达到法定门槛时须在完成前申报并等待 30 天；两机构称已观察到科技行业多起未申报此类交易，并举例称一家大型科技公司曾以此方式取得一家从事超级智能研究的公司的技术许可与多名关键员工，声明不改变仅许可不聘人或仅聘人不取技术的申报义务。值得注意：AI 人才交易此前绕开并购审查的通道被正式命名，今后「许可加聘人」的结构要先过反垄断这一关。",
+    "source": "FTC",
+    "heat": "12 月 17 日发布联合政策声明；申报等待期 30 天",
+    "url": "https://www.ftc.gov/"
+   },
+   {
+    "headline": "汇丰银行禁止第三方 AI 智能体进入客户账户，覆盖约 4,100 万客户",
+    "summary": "汇丰银行 12 月 16 日发布客户公告称，不允许第三方 AI 智能体访问其客户账户或在其数字银行平台上交易，范围包括付款、存款、托管与合同执行、资金转移、安全设置与个人信息变更以及受托授权本身，并要求客户不要向智能体或其开发者分享密码、一次性验证码或安全密钥代码；其首席 AI 官同日提出「没有身份就没有授权、没有问责就没有行动」的原则，称只有在风险可被安全管理时才会重新考虑，报道称该行全球客户约 4,100 万。值得注意：银行拒绝的不是某笔交易，而是客户把操作权委托给外部智能体这件事本身，智能体进入金融系统先要解决身份与责任归属。",
+    "source": "HSBC",
+    "heat": "12 月 16 日发布公告；全球客户约 4,100 万",
+    "url": "https://www.hsbc.com/ai-agents",
+    "update": true
+   }
+  ]
+ },
+ "tech": {
+  "title": "芯片立法加速，旧账集中到期",
+  "overview": "美国参议院在周日凌晨一致通过芯片出口管制法案包，众议院预计周一表决。与此同时，几笔旧账在同一天集中到期：1Password 公布了 11 月入侵的根源并宣布停用公司 Linux 设备，Block 因反洗钱失效被刑事起诉并支付逾 9.64 亿美元，Quest Diagnostics 确认 10 月泄露波及约 245 万人。开发工具一侧，TypeScript 7.1 的内容映射器结束了十年的变通办法，而 11 月成为有记录以来首个比工业化前高出 2°C 的月份。",
+  "items": [
+   {
+    "headline": "美国参议院一致通过芯片出口法案包，众议院预计周一表决",
+    "summary": "美国参议院 12 月 20 日凌晨以一致同意方式通过 S.6088《出口管制现代化法》，将 AI OVERWATCH、Chip Security 与 MATCH 三项法案打包送交众议院：OVERWATCH 要求对关注国家实体的先进芯片出口实行逐项许可并提前 15 天通知国会，Chip Security 要求出口芯片带位置验证等防转移机制并报告可疑转移，MATCH 要求盟友在关键芯片制造设备上与美国管制对齐；三项法案原计划搭乘国防授权法案，因该法案受阻改为单独推进，众议院预计 12 月 21 日表决，法案尚未成为法律。值得注意：曾多次在国防法案中搁浅的管制条款改走快速通道，芯片出口的规则可能在数日内从行政措施变成成文法。",
+    "source": "Reuters",
+    "heat": "12 月 20 日凌晨一致同意通过；众议院预计周一表决",
+    "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+    "why": "搁浅多时的芯片管制，改走快速通道"
+   },
+   {
+    "headline": "1Password 公布入侵根源：假面试窃走令牌，将停用公司 Linux 设备",
+    "summary": "1Password 公布 11 月安全事件的根源报告：攻击者 11 月 14 日冒充招聘者，让一名开发者在个人电脑上运行带恶意代码的「现场编程挑战」，随后经 SSH 跳转到一台未装齐强制安全工具的公司 Linux 设备，窃走 GitHub 令牌，11 月 17 日下载源码，11 月 19 日把未经评审的代码打上发布标签部署到生产环境，下载了美国区部分用户的账户记录，恶意服务在上线 24 分钟后被回滚；公司称未发现保险库数据被访问的证据，并宣布全面停用内部 Linux 公司设备、阻断入站远程连接，恢复代码由 6 位数字升至 10 位字母数字，该讨论在 Hacker News 获得 455 分、411 条评论。值得注意：一家密码管理公司的发布流水线曾允许未评审代码直达生产，失守的不是保险库的加密，而是它自己的工程流程。",
+    "source": "1Password",
+    "heat": "HN 455 分、411 条评论；恶意服务上线 24 分钟后回滚",
+    "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+    "discuss": "https://news.ycombinator.com/item?id=50965782",
+    "why": "密码公司的发布流水线，先于保险库失守"
+   },
+   {
+    "headline": "TypeScript 7.1 内容映射器：可直接导入 SQL 与 Vue 文件并获得类型",
+    "summary": "TypeScript 7.1 引入内容映射器（Content Mappers），为编译器提供真正的第一方插件系统：tsc 与编辑器通过标准输入输出的 JSON-RPC 与外部可执行程序通信，在 tsconfig 中注册后即可直接导入 .sql、.toml、.vue 等文件并获得真实类型，保存后类型随即更新，不再需要生成 .d.ts 文件或常驻代码生成监视进程，映射器还能把源文件中的诊断与跳转定位映射回原文件；命令行运行需加 --runExternalCode 标志，VS Code 中受工作区信任门控，该文在 Hacker News 获得 488 分、120 条评论。值得注意：十年来靠代码生成与包装编译器维持的变通办法被官方机制取代，发明新文件格式的成本随之大幅下降。",
+    "source": "Colin McDonnell",
+    "heat": "HN 488 分、120 条评论",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "discuss": "https://news.ycombinator.com/item?id=50974454"
+   },
+   {
+    "headline": "Block 被控违反《银行保密法》，支付逾 9.64 亿美元换取延期起诉",
+    "summary": "美国司法部纽约南区宣布，Cash App 运营商 Block 被控故意未能建立有效的反洗钱计划：检方称 2019 年 11 月至 2023 年 3 月间，Block 移除了阻止被终止用户重开账户的控制、允许每名用户开设不限数量的账户、身份验证与交易监控长期失效，致使诈骗、洗钱、人口贩运与儿童剥削等活动借 Cash App 转移了数十亿美元；Block 已同意承担责任、支付逾 9.64 亿美元并继续改革反洗钱计划，检方同意延期起诉三年，期满后寻求撤销指控。值得注意：这不是监管罚款而是刑事指控，增长优先于合规的内部取舍第一次被写进了认罪式的事实陈述。",
+    "source": "U.S. Department of Justice",
+    "heat": "支付逾 9.64 亿美元；延期起诉三年",
+    "url": "https://www.justice.gov/usao-sdny/pr/cash-app-operator-block-charged-violating-bank-secrecy-act"
+   },
+   {
+    "headline": "Quest Diagnostics 确认 10 月泄露波及约 245 万人，含检验结果与诊断代码",
+    "summary": "临床检验巨头 Quest Diagnostics 12 月 18 日向美国证券交易委员会提交 8-K 文件确认，其 Quanum 实验室服务管理系统的未授权访问发生在 10 月 12 日至 21 日，公司 10 月 21 日发现、10 月 23 日恢复系统，现正以直邮信件通知约 245 万名受影响者；被访问信息因人而异，可能包括姓名、出生日期、社会安全号码、检验项目与结果、诊断代码及保险会员编号，公司称业务运营未受实质干扰、目前不预计产生重大财务影响，入侵途径与攻击者身份仍未公布。值得注意：检验结果与诊断代码无法像银行卡那样挂失重发，245 万人的风险期从数据被取走的那天起就没有终点。",
+    "source": "BleepingComputer",
+    "heat": "12 月 18 日 8-K 披露；约 245 万人受影响",
+    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+   },
+   {
+    "headline": "「80 秒海妖」用议题与 PR 注入窃取 GitHub Actions 密钥",
+    "summary": "安全团队 OpenSourceMalware 12 月 19 日披露名为「80 秒海妖」（80-Second Kraken）的活动：自 12 月 13 日起，至少 11 个一次性 GitHub 账号在议题标题、正文、PR 标题与讨论中植入 shell 注入载荷，或提交带毒的 fork PR，目标是会执行攻击者可控文本的 GitHub Actions 工作流，得手后把运行环境与 GitHub 令牌压缩编码后打印进公开作业日志供攻击者读回；研究者在仍可查的日志中确认 6 个仓库执行了注入命令，其中 1 个泄露了仓库密钥、2 个泄露了作业令牌，多数议题在打开约 80 秒后被作者自行关闭。值得注意：这套攻击不需要任何自有基础设施，免费账号与免费运行器就是全部武器，维护者最少审查的 CI 流水线成了入口。",
+    "source": "OpenSourceMalware",
+    "heat": "12 月 13 日起活跃；至少 11 个一次性账号",
+    "url": "https://opensourcemalware.com/blog/80-second-kraken"
+   },
+   {
+    "headline": "2026 年 11 月成为首个比工业化前高出 2°C 的月份",
+    "summary": "世界气象组织援引哥白尼气候变化服务的数据称，2026 年 11 月全球平均气温比 1850 至 1900 年的 11 月平均高 2.05°C，是有记录以来首个可能超过 2°C 的月份，NOAA 的口径为高 1.8°C，差异来自监测方法与基线误差；11 月有 15 天日均气温达到或超过工业化前 2°C，其中 11 月 19 日至 30 日连续 12 天，全球海表温度也创 11 月纪录，世界气象组织称 1950 年以来最强的厄尔尼诺在推动这轮高温，2026 年全年合并数据将于 2027 年 1 月 14 日公布。值得注意：单月越过 2°C 不等于《巴黎协定》的长期门槛被突破，但它把协定上限的体感提前带进了现实。",
+    "source": "WMO",
+    "heat": "11 月高 2.05°C；15 天达到或超过 2°C",
+    "url": "https://wmo.int/media/news/temperature-records-smashed-november",
+    "update": true
+   },
+   {
+    "headline": "盲人程序员自述：代码在他脑中是盲文，缩进靠音高听出来",
+    "summary": "一位全盲开发者 12 月 18 日发文讲述自己的编程方式：他在 Windows 上用 NVDA 读屏软件以约每分钟 910 词的速度听代码，缩进层级由同时播放的音高表示，闭合大括号的音高逐级回落；他在脑中把代码想成六点盲文，散文用 EBAE、数学用 Nemeth、括号用 UEB，一次无参函数调用要在三种盲文编码之间切换，文中还附了一段他逐步读一段 Rust 代码的录音，该文在 Hacker News 获得 498 分、66 条评论。值得注意：这篇文章没有论点，只展示了一套真实工作多年的感官系统，它提醒人「代码的形状」从来不止一种。",
+    "source": "quin.fyi",
+    "heat": "HN 498 分、66 条评论；读屏约每分钟 910 词",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "discuss": "https://news.ycombinator.com/item?id=50965110"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "title": "开发者成了攻击面",
+   "why": "Vite 漏洞的植入工具先窃取编码智能体的登录，1Password 的入侵始于一次假面试编程挑战，「80 秒海妖」则把载荷藏进议题与 PR；三起事件绕开的都不是产品本身，而是开发者日常使用的工具与习惯。",
+   "evidence": [
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "Vite 开发服务器漏洞被用来窃取编码智能体登录，CISA 已列入在野利用清单"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "1Password 公布入侵根源：假面试窃走令牌，将停用公司 Linux 设备"
+    },
+    {
+     "id": "itm-tech-6",
+     "src": "全网科技",
+     "t": "「80 秒海妖」用议题与 PR 注入窃取 GitHub Actions 密钥"
+    }
+   ]
+  },
+  {
+   "title": "算力的钱与法同时收紧",
+   "why": "参议院连夜通过芯片出口法案包，OpenAI 的贷款人要求把芯片贷款期限从五年缩到三年，用户则逐项拆解 Claude 的 API 价格；一条是华盛顿的规则，一条是贷款人的期限，一条是买家的账本，三者都在给算力扩张重新定价。",
+   "evidence": [
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "美国参议院一致通过芯片出口法案包，众议院预计周一表决"
+    },
+    {
+     "id": "itm-ai-6",
+     "src": "AI 与 Agent 圈",
+     "t": "OpenAI 的贷款人要求芯片贷款期限从五年缩到三年"
+    },
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "拆解 Claude API 价格：顶端贵 4.3 倍，换来 0.74 分指数优势"
+    }
+   ]
+  },
+  {
+   "title": "先行者跑在前面，守门人逐个补位",
+   "why": "汇丰银行拒绝第三方智能体进入账户，反垄断机构把「买人才不买公司」纳入申报，Block 则为多年前移除的反洗钱控制付出刑事代价；平台与实验室先行一步之后，银行、监管者与检方正在逐个把门补上。",
+   "evidence": [
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "汇丰银行禁止第三方 AI 智能体进入客户账户，覆盖约 4,100 万客户"
+    },
+    {
+     "id": "itm-ai-7",
+     "src": "AI 与 Agent 圈",
+     "t": "FTC 与司法部：只买人才与技术的交易也要先申报反垄断审查"
+    },
+    {
+     "id": "itm-tech-4",
+     "src": "全网科技",
+     "t": "Block 被控违反《银行保密法》，支付逾 9.64 亿美元换取延期起诉"
+    }
+   ]
+  }
+ ],
+ "editor_note": "门开得越快，守门的人越忙。",
+ "generated_at": "2026-12-21T07:52:03+08:00"
+}
