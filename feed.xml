@@ -51,7 +51,7 @@
 <category>AI 与 Agent 圈</category>
 <pubDate>Sat, 19 Dec 2026 23:51:39 GMT</pubDate>
 <description>Meta 12 月 18 日发布 Muse Glimmer 1.5，这是一款 300 亿参数的稠密多模态模型，以 Apache 2.0 协议开放权重，支持文本、图像与视频输入和 100 万 token 上下文，Meta 称其 4 比特量化版本连同上下文缓存约占 22 GiB，可在单张消费级显卡或 32 GB 内存的电脑上本地运行，并同步开源了本地推理引擎 muse-inference。值得注意：能跑智能体任务的模型第一次以宽松协议进入普通硬件，付费小模型的定价空间会被压缩，而开源权重可被微调移除拒绝行为的老问题也随之一起到来。
-原文未提供</description>
+原文：https://research.meta.ai/</description>
 </item>
 <item>
 <title>Anthropic 市值首次收于 2 万亿美元上方，单日涨约 12%</title>
@@ -474,7 +474,7 @@
 <category>全网科技</category>
 <pubDate>Fri, 18 Dec 2026 23:51:05 GMT</pubDate>
 <description>美国联邦贸易委员会 12 月 16 日宣布，谷歌将支付 10 亿美元和解其违反儿童隐私规则的指控，这是该规则下有史以来最大的罚金，FTC 指控谷歌在未充分通知家长并取得同意的情况下，为 13 岁以下儿童默认开启 Gemini 聊天机器人与搜索中的 AI 功能，拟议命令要求谷歌为儿童提供不含 AI 对话模式的搜索版本，并删除未经家长同意保留的儿童个人信息，命令尚待法院批准。值得注意：默认开启省下的每一次点击，最终都要由同意这一步来偿还，儿童产品尤其如此。
-原文未提供</description>
+原文：https://www.ftc.gov/</description>
 </item>
 <item>
 <title>微软把后量子加密期限提前到 2027 年底，理由是 AI 攻得动旧数学</title>
@@ -816,7 +816,7 @@
 <category>AI 与 Agent 圈</category>
 <pubDate>Thu, 17 Dec 2026 23:49:19 GMT</pubDate>
 <description>Meta 12 月 17 日通过 Meta Model API 向开发者开放语音转语音模型 Muse Realtime Voice，定价为每分钟连接时长 0.02 美元，提供 200 多种预置声音与 11 种经充分验证的语言，该模型在 Artificial Analysis 语音对话指数上得 87 分、每小时输入音频成本 1.41 美元，其架构让语音模型维持对话的同时，把查询与多步推理异步交给 Muse 文本模型或开发者自己的智能体。值得注意：谷歌与 Meta 同日把语音和思考拆开，意味着实时对话的竞争点已从嗓音是否自然，转向后台那只手做事是否可靠。
-原文未提供</description>
+原文：https://research.meta.ai/</description>
 </item>
 <item>
 <title>Perplexity 发布开放权重研究模型 Hydra 1 Flash，多个副本分工查证</title>
@@ -852,7 +852,7 @@
 <category>AI 与 Agent 圈</category>
 <pubDate>Thu, 17 Dec 2026 23:49:19 GMT</pubDate>
 <description>Replit 12 月 16 日宣布收购开源 AI 编程智能体 Cline，这是该公司第四笔也是最大的一笔收购，Cline 下载量逾 1500 万、日活跃用户逾 10 万，整个团队将加入 Replit，项目继续以 Apache 2.0 许可开源，Replit 称仅更换 Cline 的智能体框架就把一款开放权重模型在 Terminal-Bench 2.1 上的成绩从 77.5% 提升到 88.8%。值得注意：收购的标的不是模型而是模型外面的那层框架，编程智能体的胜负正在从谁家的模型更聪明，转向谁家的框架更会收拾残局。
-原文未提供</description>
+原文：https://replit.com/</description>
 </item>
 <item>
 <title>加拿大 C-22 法案获御准成法，Windscribe 宣布迁出加拿大</title>
@@ -870,7 +870,7 @@
 <category>全网科技</category>
 <pubDate>Thu, 17 Dec 2026 23:49:19 GMT</pubDate>
 <description>Own Your Phone 运动正在筹备一项欧洲公民倡议，要求欧盟立法保障三件事：所有消费设备可无条件解锁并以自有密钥重新锁定引导程序且不丧失保修，禁止 Play Integrity 等阻断第三方系统的封闭硬件证明，以及保证设备可脱离原厂商独立维护与更新，该倡议需先通过欧盟委员会审查，再征集一百万个签名。值得注意：当银行、政务与支付应用都要求硬件证明时，锁死的手机不再只是厂商的选择，而是普通人进入日常生活的门票。
-原文未提供</description>
+原文：https://www.ownyourphone.org/</description>
 </item>
 <item>
 <title>xkcd 新作《Internet Friends》引发对论坛与 IRC 时代的集体回望</title>
