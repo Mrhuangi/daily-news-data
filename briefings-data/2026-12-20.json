@@ -10,7 +10,8 @@
     "heat": "HN 相关帖 577 分；开放科学阵营当晚反弹",
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "discuss": "https://news.ycombinator.com/item?id=50960304",
-    "update": true
+    "update": true,
+    "why": "头部实验室首次主动给公开模型的能力划线"
    },
    {
     "headline": "OpenAI 自查：研究员对智能体最重要决策的判断正确率仅 51%",
@@ -62,7 +63,10 @@
     "heat": "12 月 18 日公布；比对 131 个模型",
     "url": "https://aifrontierpost.com/articles/epoch-ai-131-models-kimi-k3-glm-5-3-claude-fable-5-similarity-dec18/"
    }
-  ]
+  ],
+  "section_title": "实验室开始给自己上锁",
+  "section_intro": "头部实验室同一天交出两份相反的答卷：一边主动封锁公开模型的研究能力，一边自查发现，人类对智能体最重要决策的判断只有半数正确。能力没有停下，开源模型与两万亿美元市值继续向前。",
+  "dek": "主线是边界：Anthropic 给公开模型划线，OpenAI 自查承认对智能体决策的判断只有半数正确。世界一侧，以色列政局与俄罗斯指控交织，抗议与伤亡同时升温。"
  },
  "tech": {
   "title": "出口收紧，档案抢救",
@@ -75,7 +79,8 @@
     "heat": "HN 1,082 分、303 条评论",
     "url": "https://project-elyx.github.io/ATor/",
     "discuss": "https://news.ycombinator.com/item?id=50955002",
-    "update": true
+    "update": true,
+    "why": "影子图书馆停运后，开放档案的自救样本"
    },
    {
     "headline": "美国商务部新增 47 个实体至出口管制清单，多数关联先进芯片转移",
