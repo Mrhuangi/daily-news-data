@@ -1,0 +1,166 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美国国会通过人工智能芯片出口限制，英伟达风波之后收紧",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "summary": "美国国会在英伟达风波之后通过人工智能芯片出口限制。近几周，议员们日益担忧美国能否在芯片技术竞争中保持对中国的领先优势。",
+    "pub": "Mon, 21 Dec 2026 22:52:24 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+    "why": "芯片出口再收紧，中美技术竞争升温"
+   },
+   {
+    "headline": "以军空袭加沙致七人死亡，卫生官员称一名儿童遇难",
+    "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "summary": "加沙卫生官员称，以色列的空袭造成七人死亡，其中一次空袭击中一栋关闭的联合国办公楼，里面避难的一名儿童身亡。以军表示，空袭目标是哈马斯武装人员。",
+    "pub": "Mon, 21 Dec 2026 22:44:35 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+    "why": "加沙空袭未停，平民伤亡再添新例"
+   },
+   {
+    "headline": "扎波罗热居民生活被俄军袭击打乱，致命攻击明显增多",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "summary": "扎波罗热是乌克兰距前线最近的主要城市，近期致命袭击明显增多。当地居民的生活已被俄罗斯的袭击打乱，BBC 将其称为一座饱受折磨的城市。",
+    "pub": "Mon, 21 Dec 2026 18:35:49 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "星舰试飞重演成功，助推器这次回到发射台",
+    "url": "https://apnews.com/article/spacex-starship-elon-musk-rocket-74ddebe477905fd61b3e78effe7e0a41",
+    "summary": "SpaceX 的星舰周一冲入轨道，埃隆·马斯克比以往更接近首次完成双回收。第一级助推器在升空后不久完美掉头，返回了发射台。",
+    "pub": "Mon, 21 Dec 2026 22:04:16 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/9c8a81384b7f8fcfebfc6a9b3bb367cc2c684f95/_large.jpeg"
+   },
+   {
+    "headline": "纽约超市仇恨犯罪杀人案罪名成立，被告可能面临死刑",
+    "url": "https://apnews.com/article/payton-gendron-buffalo-death-penalty-ba64b0b0eaa8f56470898590e1f6c314",
+    "summary": "一名白人男子周一被判仇恨犯罪罪名成立，他在纽约州北部一家超市因受害者是黑人而杀害了十人。这一裁决可能使他面临联邦死刑。",
+    "pub": "Mon, 21 Dec 2026 15:31:22 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/9fa94272162839224f43b77b9df2e46d3f8a5466/_large.jpeg"
+   },
+   {
+    "headline": "太平洋西北部大雪打乱圣诞出行，数十万人断电",
+    "url": "https://apnews.com/article/weather-snow-rain-christmas-travel-seattle-885be61e6c0e074468f9e9383ce9c439",
+    "summary": "一场突如其来的暴风雪让西雅图陷入停滞，交通受阻、数百个航班取消。数十万人断电，这场雪被视为全国圣诞出行可能面临困境的预演。",
+    "pub": "Mon, 21 Dec 2026 17:12:12 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/cda3c8a1557a72a62e23e071a71e996f058b47b9/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "安理会选定波拉德为联合国临时负责人",
+    "url": "https://www.barrons.com/articles/security-council-picks-top-official-pollard-as-interim-un-chief-da1f7758",
+    "summary": "联合国安理会周一投票，任命联合国高级官员凯瑟琳·波拉德为该机构的临时领导人。此前，安理会已就临时人选作出决定。",
+    "pub": "Mon, 21 Dec 2026 16:19:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/6f542c0d5ac8830d07ca55a8061ab30fd5f0757b/_large.jpeg"
+   },
+   {
+    "headline": "澳大利亚警告第二波网络攻击可能到来",
+    "url": "https://www.barrons.com/articles/australia-warns-second-wave-of-cyberattacks-could-be-coming-39c1f459",
+    "summary": "澳大利亚内政部长托尼·伯克周二警告，第二波网络攻击可能到来。他敦促公众保持警惕，此前该国已遭遇一轮网络攻击。",
+    "pub": "Mon, 21 Dec 2026 17:29:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/7a184b525d418185a320fb4fe1eaf703b28a7835/_large.jpeg"
+   },
+   {
+    "headline": "伊拉克无人机袭击致真主党旅指挥官与三名伊朗人死亡",
+    "url": "https://www.barrons.com/articles/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-4b0240e5",
+    "summary": "消息人士称，周一伊拉克南部的一次袭击造成亲伊朗派别真主党旅一名指挥官和三名伊朗人死亡。袭击由无人机实施，地点在伊拉克南部。",
+    "pub": "Mon, 21 Dec 2026 12:24:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/0b6c37620f38909f175fad943f78445ae07ede6c/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "伊朗军方攫取石油财富，为战争机器筹资",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "summary": "《纽约时报》对多年公共支出的分析显示，伊朗将领们如何打造了一座能确保其不惜代价生存的军火库。普通伊朗人为此付出了代价，军方则攫取了国家的石油财富。",
+    "pub": "Mon, 21 Dec 2026 17:47:53 +0000",
+    "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "印度新规致 Meta 删除 540 万条社交媒体帖子",
+    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+    "summary": "印度的新规今年引发社交媒体平台被屏蔽帖子数量激增，Meta 因此删除了 540 万条帖子。这些规定招致了抗议、诉讼和网上的广泛投诉。",
+    "pub": "Mon, 21 Dec 2026 05:01:06 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "以色列防长给和平委员会 90 天期限解除哈马斯武装",
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+    "summary": "以色列新任国防部长阿维格多·利伯曼表示，若哈马斯在 90 天内不解除武装，以色列将动用一切可用手段实现这一目标。他将期限给了特朗普的和平委员会。",
+    "pub": "Mon, 21 Dec 2026 13:33:52 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-israel-deadline-hqcz/21int-israel-deadline-hqcz-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "美国对古巴威胁升级，引发突袭担忧",
+    "url": "https://www.theguardian.com/world/2026/dec/21/us-cuba-threats-attack-trump",
+    "summary": "华盛顿增派数百名士兵进行训练并实施新制裁，令人联想到 1 月对委内瑞拉的突袭。美国正在加强对古巴的军事姿态，威胁升级引发对突袭的担忧。",
+    "pub": "Mon, 21 Dec 2026 10:00:31 GMT",
+    "image": "https://i.guim.co.uk/img/media/94495649abcc9983e09e7f6fddfa52f1e4dc391e/834_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=1166a76047656f9c95374d7304e867c8"
+   },
+   {
+    "headline": "英美资源铜矿有毒泄漏流入智利河流，酿成环境危机",
+    "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+    "summary": "矿业公司英美资源正努力控制一场日益严重的环境危机，其铜矿的有毒泄漏流入智利的马波乔河。该公司称已停止排放，并将泄漏归因于安第斯山融雪。",
+    "pub": "Mon, 21 Dec 2026 16:32:03 GMT",
+    "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba"
+   },
+   {
+    "headline": "风暴戴安重创西班牙，掀起 20 米高巨浪",
+    "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+    "summary": "风暴戴安重创西班牙，掀起 20 米高的巨浪，加利西亚记录到时速 100 英里的风。西班牙和葡萄牙西部海岸大部在周末处于红色预警之下。",
+    "pub": "Mon, 21 Dec 2026 09:28:17 GMT",
+    "image": "https://i.guim.co.uk/img/media/7d2d5795eeab76e1e69e4aeb3a686599001d9685/195_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=fd151f801ec9c6ee31db4ed9ee211a02"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "饥荒威胁南苏丹，数百万人饥饿加剧",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+    "summary": "一个联合国支持的专家组警告，到 2027 年 3 月，饥荒可能袭击南苏丹部分地区。数百万人正面临日益严重的饥饿。",
+    "pub": "Mon, 21 Dec 2026 21:41:29 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797889241.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "以色列命令耶路撒冷附近巴勒斯坦人自行拆除家园",
+    "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+    "summary": "阿纳塔的居民被要求在 1 月 7 日前拆除房屋和商铺，他们称这些建筑持有巴勒斯坦的许可。以色列向耶路撒冷附近的巴勒斯坦人下达了自行拆除的命令。",
+    "pub": "Mon, 21 Dec 2026 21:21:22 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26208580409621-1797872386.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "委内瑞拉被监禁的异见者缺席圣诞庆祝",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+    "summary": "委内瑞拉家庭在圣诞节为仍被关押的政治犯留出空椅子。被监禁的异见者因此缺席了家人的圣诞庆祝。",
+    "pub": "Mon, 21 Dec 2026 21:37:11 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797888979.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]
