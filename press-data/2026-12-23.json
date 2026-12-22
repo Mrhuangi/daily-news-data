@@ -1,0 +1,178 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "圣诞停火临近，俄乌加大对桥梁的攻击",
+    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+    "summary": "首次圣诞停火临近之际，俄罗斯与乌克兰加大了对桥梁的攻击。乌克兰称已成功发射一枚国产新型弹道导弹。",
+    "pub": "Tue, 22 Dec 2026 21:32:03 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "伊朗首次向女性发放摩托车驾照",
+    "url": "https://www.cnn.com/2026/12/22/middleeast/iran-women-motorcycle-license-authorization-intl?cid=external-feeds_iluminar_meta",
+    "summary": "伊朗周二首次向女性发放摩托车驾照，标志着女性自由长期受国家限制的局面出现转变。此前女性并非被禁止骑摩托车，但无照使她们在保险理赔与事故责任上面临难题。",
+    "pub": "Tue, 22 Dec 2026 16:59:00 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2308736360-2.jpg?c=16x9&q=w_800,c_fill",
+    "why": "女性首次拿到驾照，限制松动但仍有边界"
+   },
+   {
+    "headline": "NBA扩军落子拉斯维加斯，报价130亿美元",
+    "url": "https://www.cnn.com/2026/12/22/sport/las-vegas-awarded-nba-franchise?cid=external-feeds_iluminar_meta",
+    "summary": "NBA董事会周二一致投票，接受130亿美元报价，将扩军球队授予拉斯维加斯。新球队将于2029-30赛季开始比赛，这是NBA 24年来首次扩军。",
+    "pub": "Tue, 22 Dec 2026 22:31:34 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-2026-12-20t191635z-2063046935-mt1usatoday30634331-rtrmadp-3-nfl-denver-broncos-at-las-vegas-raiders.jpg?c=16x9&q=w_800,c_fill",
+    "why": "130亿美元落子拉斯维加斯，NBA时隔24年扩军"
+   },
+   {
+    "headline": "特朗普任命阿根为白宫新通讯主任",
+    "url": "https://www.cnn.com/2026/12/22/politics/trump-communications-director-white-house?cid=external-feeds_iluminar_meta",
+    "summary": "特朗普选定贾罗德·阿根出任白宫通讯主任，接替即将离任的斯蒂芬·张。阿根此前担任国家能源主导委员会执行主任。",
+    "pub": "Tue, 22 Dec 2026 19:26:34 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-2025-10-06t220741z-695938920-rc2k6hamlndu-rtrmadp-3-usa-trump.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "国际货币基金组织批准向乌克兰提供16亿美元",
+    "url": "https://www.reuters.com/world/europe/imf-approves-16-billion-ukraine-russian-attacks-strain-economy-2026-12-22/",
+    "summary": "国际货币基金组织周二批准向乌克兰提供约16亿美元新资金，俄罗斯对基础设施的攻击正加重该国经济压力。基金组织预计乌克兰经济2026年收缩0.8%。",
+    "pub": "Tue, 22 Dec 2026 21:00:30 GMT",
+    "image": ""
+   },
+   {
+    "headline": "贝鲁特爆炸案起诉50多名前官员谋杀",
+    "url": "https://www.reuters.com/world/beirut-blast-indictment-accuses-more-than-50-former-officials-murder-2026-12-22/",
+    "summary": "一名法官就2020年贝鲁特港爆炸案提起起诉，指控50多名前官员犯有谋杀等罪名。被指控者包括爆炸发生时的总理与前军队首长。",
+    "pub": "Tue, 22 Dec 2026 20:29:19 GMT",
+    "image": ""
+   },
+   {
+    "headline": "苹果称安全漏洞或被用于极复杂攻击",
+    "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+    "summary": "苹果称，一处安全漏洞可能已被用于针对特定个人的极复杂攻击。苹果表示已通过最新iOS版本27.3.1处理该问题，受影响的是27.3之前版本。",
+    "pub": "Tue, 22 Dec 2026 20:37:32 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "特朗普称其基金会将买下红十字会总部",
+    "url": "https://apnews.com/article/trump-library-red-cross-headquarters-sale-27a6939aa3258be9dc492d9846bba645",
+    "summary": "特朗普周二表示，联邦政府将把美国红十字会百年历史的华盛顿总部出售给他的图书馆基金会。该建筑将被用于白宫扩建项目，民主党人称这笔交易腐败。",
+    "pub": "Tue, 22 Dec 2026 05:43:30 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/798ab99d9c7982ee277cd4a304be2d2e18c5c1bf/_large.webp"
+   },
+   {
+    "headline": "黄仁勋承诺英伟达将更好追踪芯片去向",
+    "url": "https://apnews.com/article/jensen-huang-nvidia-chips-export-supply-chain-ce8712a2732b093281e8a3153bbf3be7",
+    "summary": "英伟达正应对中国获取其技术的丑闻，黄仁勋承诺公司将作出改变。改变旨在帮助英伟达更好地追踪其贵重人工智能芯片的去向。",
+    "pub": "Tue, 22 Dec 2026 17:38:59 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/1734ad5b6f85fd6524ba49157a860ca14d4ac640/_xlarge.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "俄罗斯以弹道导弹袭击基辅，并打击扎波罗热",
+    "url": "https://www.barrons.com/articles/russia-attacks-kyiv-with-ballistic-missiles-strikes-zaporizhzhia-8f1da8e6",
+    "summary": "俄罗斯周二晚向基辅发射弹道导弹，破坏基础设施并扰乱首都的电力与供暖。法新社还报道了对扎波罗热的袭击。",
+    "pub": "Tue, 22 Dec 2026 15:13:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/adaece854b9501e274daef6dc0ec3b78c31a124a/_large.jpeg"
+   },
+   {
+    "headline": "美军在古巴附近举行演习",
+    "url": "https://www.barrons.com/articles/us-holds-military-drills-near-cuba-as-tensions-grow-2331026f",
+    "summary": "美国军方周二表示，美军正在古巴附近举行演习。演习正值华盛顿加大对哈瓦那的压力之际。",
+    "pub": "Tue, 22 Dec 2026 12:31:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/fb98aa5ff0021fc34ed200bf7a1a395786685305/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "无人机疑按俄方命令点燃塞尔维亚军工厂",
+    "url": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+    "summary": "12月12日贝尔格莱德附近的爆炸造成至少20人死亡、1700多人受伤。西方情报官员称，无人机似乎按俄罗斯的命令点燃了塞尔维亚军工厂。",
+    "pub": "Tue, 22 Dec 2026 19:28:04 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "印度禁止外国人参加违背国家利益的抗议",
+    "url": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
+    "summary": "印度新规禁止外国人参加被认定违背国家利益的抗议，规定还涵盖言论与罢工等活动。新规出台数月前，青年主导的抗议曾挑战执政党的权力掌控。",
+    "pub": "Tue, 22 Dec 2026 15:48:40 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-india-foreigners-gbzl/22int-india-foreigners-gbzl-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "内塔尼亚胡在街头与美国媒体推动推翻新政府",
+    "url": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+    "summary": "前总理内塔尼亚胡在以色列街头与美国媒体上推动推翻新政府。他在继任者艾森科特即将会见特朗普之前不久，把宣传攻势带上了美国电波。",
+    "pub": "Tue, 22 Dec 2026 23:21:32 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "逃离战斗的埃塞俄比亚难民被要求离开肯尼亚学校",
+    "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+    "summary": "数千名逃离埃塞俄比亚战斗的难民被告知离开肯尼亚的学校庇护所，返回家园或迁往其他营地。许多人担心暴力重演。",
+    "pub": "Tue, 22 Dec 2026 05:00:56 GMT",
+    "image": "https://i.guim.co.uk/img/media/e77fdde0ff70594dc5f265b57fab34951ac66471/507_141_3323_2659/master/3323.jpg?width=140&quality=85&auto=format&fit=max&s=2279e2cecc239758019c123cbeec68b0"
+   },
+   {
+    "headline": "英国或因福克兰群岛否决阿根廷加入贸易协定",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+    "summary": "英国准备阻止阿根廷加入一项太平洋贸易协定，理由涉及其对福克兰群岛的经济战。英国已是该协定成员，政府希望米莱政府停止威胁群岛经济与民众。",
+    "pub": "Tue, 22 Dec 2026 15:00:06 GMT",
+    "image": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=140&quality=85&auto=format&fit=max&s=932d767ea0c78a40e4d24aad0f858b97"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "美国批准向沙特出售120亿美元弹道导弹预警系统",
+    "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss",
+    "summary": "美国国务院批准向沙特阿拉伯出售价值120亿美元的弹道导弹预警系统。国务院称，这笔拟议出售将推进美国的外交政策与国家安全目标。",
+    "pub": "Tue, 22 Dec 2026 22:36:31 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2acfbc8b913-1797967804.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "瑞士边境城市麻疹暴发，70多人被隔离",
+    "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak?traffic_source=rss",
+    "summary": "瑞士巴塞尔暴发麻疹后，70多人被隔离。巴塞尔上周确认三例病例后，瑞士、法国与德国共追踪了350多人。",
+    "pub": "Tue, 22 Dec 2026 22:06:12 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/ap_6aa7012f4b52f-1789329711.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]

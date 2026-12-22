@@ -1,0 +1,221 @@
+{
+ "ai": {
+  "title": "拒绝之后，开源在接人",
+  "overview": "Anthropic 的限制进入第三天：一句拒绝登顶，审计自己网站也要先证明身份，数据保留改成默认。另一边，Mistral 把开放权重写成科学主张，Kimi 把价格压到每百万输入 token 0.30 美元。说不的一边与开门的一边，今天同框。",
+  "section_title": "工具开始说不",
+  "section_intro": "拒绝从预训练研究蔓延到分词器与安全审计，数据保留也改了默认。用户开始认真计算：留下要接受什么，离开又能去哪。",
+  "dek": "Claude 的拒绝蔓延到分词器与安全审计，Mistral 与 Kimi 以开放和低价接人；星舰整枚回收，芯片管制再扩半径。",
+  "items": [
+   {
+    "headline": "「我不能给你那个分词器」：一句拒绝登上 Hacker News 当日第一",
+    "summary": "一名用户分享了与 Claude 的对话，要求它写一个分词器，模型只回了一句不能给，该帖以 2,802 分成为当日最高。值得注意：分词器是基础组件，拒绝落在这种日常工具上，用户质疑的已不是某条边界，而是工具是否还听自己的话。",
+    "source": "Claude",
+    "heat": "Hacker News 当日第一，2,802 分、764 条评论",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "discuss": "https://news.ycombinator.com/item?id=50999227",
+    "why": "一句拒绝登顶，边界之争已变成信任之争"
+   },
+   {
+    "headline": "审计自己网站的 XSS，Claude 中途停下，要他先拿到「Defense Access」",
+    "summary": "一名开发者请 Claude 审计自己网站的跨站脚本问题，模型中途拒绝继续，要求先取得名为 Defense Access 的权限，他随后提交了人脸扫描与证件并获批。值得注意：防御性审计与攻击在模型眼中难以区分时，守规矩的站长先被拦下，安全工具的门槛就落在了最需要它的人身上。",
+    "source": "Comentr",
+    "heat": "Hacker News 1,643 分、496 条评论",
+    "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+    "discuss": "https://news.ycombinator.com/item?id=51002442",
+    "why": "连查自己的站都要先证明身份，防御先被拦下"
+   },
+   {
+    "headline": "DeepSeek 便宜 56 倍之后，Anthropic 转向游说与立法",
+    "summary": "一篇长文算账称，DeepSeek v4.1 Flash 经第三方接口的单次请求成本约为 Claude Sonnet 5.5 的五十六分之一，并列举 Anthropic 支持的州级法案与政治行动委员会，推论其游说动机来自价格竞争。这意味着：当模型价格差拉开到几十倍，竞争的战场会从产品挪到规则，开放模型的用户也成了规则之争的一方。",
+    "source": "mutable.cc",
+    "heat": "Hacker News 1,172 分、614 条评论",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+    "discuss": "https://news.ycombinator.com/item?id=51000839"
+   },
+   {
+    "headline": "Mistral 成立科学团队 Discovery：不到 1 美元，拿下 IMO 满分",
+    "summary": "Mistral 宣布成立科学研究团队 Mistral Discovery，与 CNRS、INRIA、CERN 等机构合作，其开放权重模型 Mistral 5 Flash 以不到 1 美元的成本在国际数学奥林匹克拿到 42 分满分，同一任务在 Claude 上花费 51 美元。值得注意：它把开放权重与低成本写成科学主张本身，正对着同一天闭门拒绝的另一条路线。",
+    "source": "Mistral",
+    "heat": "Hacker News 1,041 分、216 条评论",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "discuss": "https://news.ycombinator.com/item?id=51008586"
+   },
+   {
+    "headline": "Kimi K3.2 Flash 发布：百万上下文，输入每百万 token 0.30 美元",
+    "summary": "月之暗面发布 Kimi K3.2 Flash，支持 100 万 token 上下文与原生图像、视频输入，接口定价为每百万输入 token 0.30 美元、输出 1.20 美元，缓存命中降至 0.006 美元，权重将在数周内开放。这意味着：日常任务的模型价格继续下探，闭源旗舰要守住的只剩最难的那部分工作。",
+    "source": "Kimi",
+    "heat": "Hacker News 876 分、172 条评论",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+    "discuss": "https://news.ycombinator.com/item?id=51000756"
+   },
+   {
+    "headline": "Opus 5.6 默认保留数据 30 天，零保留要先过资格审查",
+    "summary": "Anthropic 更新说明称，自助版 Claude 平台用户使用 Opus 5.6 时数据默认保留 30 天，企业客户可申请零数据保留，消费者套餐不变。这意味着：升级模型之前，企业要先把数据留存写进合规清单，模型选择变成了法务选择。",
+    "source": "Claude",
+    "heat": "Hacker News 548 分、250 条评论",
+    "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+    "discuss": "https://news.ycombinator.com/item?id=51009951"
+   },
+   {
+    "headline": "一份审计地图：533 名国会议员中 459 人与 Anthropic 网络有记录关联",
+    "summary": "一份标注为草稿的独立审计称，美国国会 533 名在任议员中有 459 人出现在与 Anthropic 网络相关的记录中，员工与政治行动委员会捐款在 2025 至 2026 年合计约 622 万美元，页面同时注明记录本身不证明对投票的影响。值得注意：数字的口径很宽，但它把一家模型公司的政治触角第一次摊成了可查的地图。",
+    "source": "kevinnbass.github.io",
+    "heat": "Hacker News 274 分、76 条评论",
+    "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+    "discuss": "https://news.ycombinator.com/item?id=51001448"
+   },
+   {
+    "headline": "审计 Rattle：1,328 万行里 70.3% 来自开源，真正新写的约 5.8%",
+    "summary": "一名独立审计者逐文件核查 Anthropic 的 Rattle 仓库后称，其 1,328 万行代码中 70.3% 源自开源移植与形式化规格，真正新颖的编译器架构约占 5.8%，且未发现复制的 GPL 或 AGPL 文件。值得注意：当模型能把开源库整体翻译成新语言，署名与来源的核查方式也要跟着变。",
+    "source": "Gary Gitton",
+    "heat": "Hacker News 229 分、90 条评论",
+    "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+    "discuss": "https://news.ycombinator.com/item?id=51010508"
+   }
+  ]
+ },
+ "tech": {
+  "title": "回收、开源与更省的内存",
+  "overview": "星舰第一次整枚回收，Aurora 把 Linux 装进 M1 到 M6 的 Mac，苹果亲自做容器工具。Git 跳号预告 3.0，Ruby 在内存涨价的年份学会节俭，ASML 则为美国法案作答。",
+  "items": [
+   {
+    "headline": "Aurora Beta 发布：M1 到 M6 的 Mac 都能装 Linux",
+    "summary": "Aurora Silicon 发布 Aurora Beta，支持 M1 至 M6 芯片与 MacBook Neo，提供 Omarchy、Fedora、Arch Linux ARM、Debian 与 NixOS 等发行版安装，硬件清单中 31 项可用、3 项部分可用。值得注意：苹果芯片上跑原生 Linux 从社区补丁走向成套安装器，Mac 的封闭性又松了一格。",
+    "source": "Aurora Silicon",
+    "heat": "Hacker News 644 分、540 条评论",
+    "url": "https://aurorasilicon.org/blog/aurora-beta/",
+    "why": "苹果芯片的墙上，又开了一扇能装的门",
+    "discuss": "https://news.ycombinator.com/item?id=51006486"
+   },
+   {
+    "headline": "星舰第 16 次飞行：助推器与飞船都被发射塔接住",
+    "summary": "SpaceX 星舰第 16 次飞行在 12 月 22 日完成双回收，超重型助推器先回到发射塔，飞船上层级随后也被接住，成为轨道火箭两部分首次全部回收。这意味着：完全复用的前提被验证了一次，接下来要看的不再是接不接得住，而是多久能再飞。",
+    "source": "Space.com",
+    "heat": "Hacker News 459 分、209 条评论",
+    "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+    "discuss": "https://news.ycombinator.com/item?id=50997451",
+    "why": "整枚火箭第一次完整回来，复用进入下一题"
+   },
+   {
+    "headline": "欧盟法规送出免费行情：38 个交易所的数据做成一个接口",
+    "summary": "Sparcero 上线免费的欧洲与英国交易所行情接口，覆盖 25 个国家 38 个场所，依据 MiFID II 要求场所公开延迟 15 分钟的成交数据，可商用与再分发，但不得就数据本身收费。值得注意：一条为透明而写的法规，顺手把原本昂贵的市场数据变成了公共品。",
+    "source": "Sparcero",
+    "heat": "Hacker News 314 分、55 条评论",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "discuss": "https://news.ycombinator.com/item?id=50987780"
+   },
+   {
+    "headline": "Git 从 2.56 直跳 2.98，为 3.0 的大改提前报信",
+    "summary": "Git 2.98 发布，版本号从 2.56.1 直接跳到 2.98，意在预告 Git 3.0 将把 SHA-256 与 reftable 设为默认并要求 Rust 工具链，新连通性检查让 GitHub 十一个大型仓库的该项 CPU 消耗下降 68% 至 98%。这意味着：维护工具链的人有一到两个版本的时间，先把假设改过来。",
+    "source": "GitHub Blog",
+    "heat": "Hacker News 263 分、102 条评论",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+    "discuss": "https://news.ycombinator.com/item?id=50994523"
+   },
+   {
+    "headline": "苹果自己的容器工具：在 Mac 上用轻量虚拟机跑 Linux 容器",
+    "summary": "苹果开源的 container 工具以 Swift 写成，在苹果芯片 Mac 上以轻量虚拟机运行 Linux 容器，兼容 OCI 镜像标准，要求 macOS 26 或更新版本，仓库已获约 5.3 万星。值得注意：平台方亲自下场做容器，Mac 上开发 Linux 的默认选择可能就此改写。",
+    "source": "GitHub",
+    "heat": "Hacker News 256 分、69 条评论",
+    "url": "https://github.com/apple/container",
+    "discuss": "https://news.ycombinator.com/item?id=50999318"
+   },
+   {
+    "headline": "Zotero 11 发布：多窗口、标签页与能写条件的搜索框",
+    "summary": "Zotero 11 于 12 月 21 日发布，加入多主窗口与库标签页，快速搜索框可直接写条件语法，5 万条目的文献库加载速度翻倍，启动内存最多减少 30%。值得注意：文献管理这类慢工具的每一次现代化，都在替研究者省下每天重复的小动作。",
+    "source": "Zotero",
+    "heat": "Hacker News 189 分、23 条评论",
+    "url": "https://www.zotero.org/blog/zotero-11/",
+    "discuss": "https://news.ycombinator.com/item?id=51002970"
+   },
+   {
+    "headline": "Ruby 4.1 成史上最省内存版本：基准上只用 96MB",
+    "summary": "Shopify 工程师测得 Ruby 4.1.0 预览版在 railsbench 上占用 96MB，比 4.0 少 18.4MB，是该基准支持范围内最省内存的版本，节省主要来自指令序列压缩。这意味着：在内存因 AI 需求涨价的年份，解释器的节俭直接变成了账单上的数字。",
+    "source": "Rails at Scale",
+    "heat": "Hacker News 177 分、96 条评论",
+    "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+    "discuss": "https://news.ycombinator.com/item?id=50975459"
+   },
+   {
+    "headline": "美国 MATCH 法案通过后，ASML 警告在华服务能力受损",
+    "summary": "ASML 就美国国会通过 MATCH 法案发表声明称，投票本身不立即改变其运营，2027 年浸没式 DUV 产能扩大 30% 的计划不变，但法案可能削弱其履行在华服务义务的能力并加速替代方案出现。值得注意：一家荷兰公司要为美国法律作答，芯片管制的半径已经超出了国界。",
+    "source": "ASML",
+    "heat": "Hacker News 175 分、178 条评论",
+    "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+    "discuss": "https://news.ycombinator.com/item?id=51002999"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "title": "说不之后，用户在找别的门",
+   "why": "分词器与安全审计两条拒绝都落在日常工作上，而 Mistral 与 Kimi 同日给出开放与低价的去处。限制的代价第一次可以被逐项定价。",
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "「我不能给你那个分词器」：一句拒绝登上 Hacker News 当日第一"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "审计自己网站的 XSS，Claude 中途停下，要他先拿到「Defense Access」"
+    },
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "Mistral 成立科学团队 Discovery：不到 1 美元，拿下 IMO 满分"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "Kimi K3.2 Flash 发布：百万上下文，输入每百万 token 0.30 美元"
+    }
+   ]
+  },
+  {
+   "title": "开放是今天的共同语言",
+   "why": "Mistral 的开放权重、Aurora 的 Linux 安装器与苹果的开源容器工具，分别在模型、系统与工具三层松动封闭。开放不再是口号，而是可安装的东西。",
+   "evidence": [
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "Mistral 成立科学团队 Discovery：不到 1 美元，拿下 IMO 满分"
+    },
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "Aurora Beta 发布：M1 到 M6 的 Mac 都能装 Linux"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "苹果自己的容器工具：在 Mac 上用轻量虚拟机跑 Linux 容器"
+    }
+   ]
+  },
+  {
+   "title": "控制的账单，记在三处",
+   "why": "模型价格差催生游说之争，国会关联地图摊开政治触角，ASML 为出口管制发声明。谁能用、谁能卖、谁来定规则，是同一笔账。",
+   "evidence": [
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "DeepSeek 便宜 56 倍之后，Anthropic 转向游说与立法"
+    },
+    {
+     "id": "itm-ai-7",
+     "src": "AI 与 Agent 圈",
+     "t": "一份审计地图：533 名国会议员中 459 人与 Anthropic 网络有记录关联"
+    },
+    {
+     "id": "itm-tech-8",
+     "src": "全网科技",
+     "t": "美国 MATCH 法案通过后，ASML 警告在华服务能力受损"
+    }
+   ]
+  }
+ ],
+ "editor_note": "工具说不的时候，开源在开门。",
+ "generated_at": "2026-12-23T07:47:08+08:00"
+}
