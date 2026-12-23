@@ -1,0 +1,146 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "圣诞停火临近，俄罗斯袭击乌克兰致至少14人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+    "summary": "圣诞停火临近之际，俄罗斯对乌克兰的袭击造成至少14人死亡，死者包括扎波罗热的一名母亲和她的两个女儿。对基辅的持续攻击还使数千人断电。",
+    "pub": "Wed, 23 Dec 2026 18:43:15 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+    "why": "停火临近仍有14人丧生，基辅供电再受冲击",
+    "update": true
+   },
+   {
+    "headline": "圣诞节前最繁忙出行日，恶劣天气横扫美国",
+    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "summary": "圣诞节前最繁忙的出行日，恶劣天气横扫美国。美国中部大片地区发布暴风雪警告，南部则面临山洪和龙卷风威胁。",
+    "pub": "Wed, 23 Dec 2026 23:35:36 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f175/live/d9634b90-ff17-11f1-aebd-79a7a320d3e1.jpg",
+    "why": "出行最忙日撞上暴风雪，延误风险集中在一天"
+   },
+   {
+    "headline": "芬兰称击落一越过俄边境的不明物体",
+    "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+    "summary": "芬兰称，一个不明物体越过东部与俄罗斯的边境后被击落。官员表示该物体可能是无人飞行器或导弹，但拒绝说明它是否从俄罗斯发射。",
+    "pub": "Wed, 23 Dec 2026 16:54:36 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "特朗普政府称美中同意将贸易休战延长六个月",
+    "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+    "summary": "特朗普政府周三宣布，美国与中国将贸易休战延长六个月。此举是在特朗普总统上周与中国领导人习近平会面之后作出的。",
+    "pub": "Wed, 23 Dec 2026 21:41:42 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/d10ada3b3758b762920eeac471d662a74aee329f/_large.webp"
+   },
+   {
+    "headline": "阿联酋投资者撤出特朗普家族关联的加密货币公司股份",
+    "url": "https://apnews.com/article/trump-crypto-uae-fbdfe5a466c5b2edd042b62290bac7ed",
+    "summary": "阿联酋周三表示，与该国统治家族有关联的投资者正在撤出对特朗普家族加密货币公司 World Liberty Financial 的投资。此时民主党人正准备就此展开行动。",
+    "pub": "Wed, 23 Dec 2026 17:53:14 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/5bd3e583c4efabfb34372a3fae4edeb3fc9bb58b/_large.jpeg"
+   },
+   {
+    "headline": "国土安全部解雇在缅因州枪杀一人的移民执法官员",
+    "url": "https://apnews.com/article/maine-ice-shooting-immigration-fbc42e9171b924684ddcdd16a9869117",
+    "summary": "一名高级官员称，国土安全部已解雇今年7月在缅因州枪杀一名哥伦比亚男子的移民与海关执法局官员。美联社报道了这一解雇决定。",
+    "pub": "Wed, 23 Dec 2026 17:35:07 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/1917d7195bf86b6eb8fe40f8dbb32bd0d455acea/_xlarge.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "秘鲁泥石流死亡人数升至54人，与厄尔尼诺有关",
+    "url": "https://www.barrons.com/articles/death-toll-rises-to-54-in-peru-mudslide-linked-to-el-nino-b47d1698",
+    "summary": "秘鲁东南部一条道路上泥石雪崩造成的死亡人数周三升至54人，法新社报道了最新数字。这场灾害由与厄尔尼诺现象有关的降雨引发，发生在该国东南部地区。",
+    "pub": "Wed, 23 Dec 2026 16:26:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/006541a37f13625a9672fa1ccba11825a771c82b/_large.jpeg"
+   },
+   {
+    "headline": "SpaceX 确认限制乌克兰的星链与星盾服务",
+    "url": "https://www.barrons.com/articles/spacex-confirms-limiting-starlink-starshield-in-ukraine-7cfa0adc",
+    "summary": "SpaceX 周三确认，已对乌克兰境内的星链终端实施速度限制，以阻止未经许可的无人机使用。该公司同时表示已采取相关措施。",
+    "pub": "Wed, 23 Dec 2026 15:23:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/8b92cd220d589b953a5e85419013e12033ddccdc/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "俄罗斯情报部队逼近克里姆林宫盯上的乌克兰城市",
+    "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+    "summary": "俄罗斯军事情报人员的出现表明，俄罗斯正把注意力转向扎波罗热。这座乌克兰城市已进入克里姆林宫的视线，情报人员的出现被视为这一转向的信号。",
+    "pub": "Wed, 23 Dec 2026 14:32:15 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "艾森科特以新语调重塑以色列与美国的关系",
+    "url": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+    "summary": "以色列总理加迪·艾森科特与特朗普总统的首次面对面会谈，展现了与前任内塔尼亚胡不同的做法。他试图以新语调重置以色列与美国的关系。",
+    "pub": "Wed, 23 Dec 2026 19:17:55 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "特朗普施压古巴换领导人，卡斯特罗继承人走上前台",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
+    "summary": "在特朗普政府挤压古巴之际，古巴副总理已扮演核心角色，并被推为潜在的未来领导人。这位卡斯特罗家族的继承人正走上前台。",
+    "pub": "Wed, 23 Dec 2026 23:36:19 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-cuba-castro-gtlz/23int-cuba-castro-gtlz-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "特朗普政府被阻止驱逐以难民身份入境的索马里移民",
+    "url": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+    "summary": "波士顿一名法官暂时阻止特朗普政府驱逐4400多名索马里移民，禁令持续到明年1月。法官正在审理倡导团体提出的法律挑战。",
+    "pub": "Wed, 23 Dec 2026 20:55:41 GMT",
+    "image": "https://i.guim.co.uk/img/media/1c8d8e8a167f874b2bfc0b461e5ff9d4e62268f5/750_743_3572_2857/master/3572.jpg?width=140&quality=85&auto=format&fit=max&s=44921c6b589a8d55907b6db0daa68679"
+   },
+   {
+    "headline": "洪水困住玻利维亚矿工，巴拉圭宣布进入灾难状态",
+    "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+    "summary": "拉巴斯以北一座矿场有数十名矿工被致命山洪困住，巴拉圭则有数万户家庭流离失所。厄尔尼诺的影响正在南美多地显现。",
+    "pub": "Wed, 23 Dec 2026 22:46:32 GMT",
+    "image": "https://i.guim.co.uk/img/media/6ded44e40e528db3341a7e0d8758b8754b185509/67_261_1475_1180/master/1475.jpg?width=140&quality=85&auto=format&fit=max&s=95a32e631d66ccae8019bd0cc6b3d111"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "和平委员会官员称国际部队将于2月部署加沙",
+    "url": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
+    "summary": "和平委员会高级顾问格鲁恩鲍姆表示，哈马斯必须解除武装，外交路径已有具体时间表。一支国际部队计划于2月部署到加沙。",
+    "pub": "Wed, 23 Dec 2026 21:43:13 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c07680a6d-1798047592.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "韩国学生抗议罢免最高法院院长",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
+    "summary": "数千名韩国学生抗议政府罢免最高法院院长的举动，走上街头表达反对。抗议的焦点是政府推动罢免最高法院院长一事，半岛电视台报道了这场活动。",
+    "pub": "Wed, 23 Dec 2026 21:43:40 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798062176.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]
