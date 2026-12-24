@@ -1,0 +1,204 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "泽连斯基与普京称停火大体维持，乌方呼吁延长",
+    "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "summary": "泽连斯基称局势在大多数地段平静，普京称小规模违规无重大影响。乌克兰与盟友呼吁延长这场圣诞停火，让战斗暂停不止于假期。",
+    "pub": "Thu, 24 Dec 2026 17:14:35 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
+    "why": "停火大体维持，延长与否成为下一步"
+   },
+   {
+    "headline": "巴基斯坦葬礼自杀式爆炸，至少19人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "summary": "巴基斯坦一场葬礼发生自杀式爆炸，至少19人死亡。本地媒体称，开伯尔-普什图省这起爆炸的死亡人数可能进一步上升，数字仍在更新。",
+    "pub": "Thu, 24 Dec 2026 15:31:12 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
+    "why": "葬礼成袭击目标，死亡人数或再上升"
+   },
+   {
+    "headline": "平安夜风暴袭击美国，航班混乱多地发洪水警告",
+    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+    "summary": "平安夜风暴给美国带来航班混乱与洪水警告，出行者面对延误的航班与被淹的道路。美国与加拿大沿海地区发布洪水警告，包括康涅狄格州部分地区。",
+    "pub": "Thu, 24 Dec 2026 23:14:29 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "特朗普称将签署限制先进芯片出口法案",
+    "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill?cid=external-feeds_iluminar_meta",
+    "summary": "特朗普周四表示计划签署限制先进 AI 芯片出口的法案，尽管担心影响美中关系与美国经济。他未说明签署时间，称许多细节由总统决定。",
+    "pub": "Thu, 24 Dec 2026 18:15:16 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2307703532-20261224180350163.jpg?c=16x9&q=w_800,c_fill",
+    "why": "芯片出口限制落笔，美中关系再添变量"
+   },
+   {
+    "headline": "法官：ICE 在机场拘留男子侵犯其权利",
+    "url": "https://www.cnn.com/2026/12/24/us/seattle-airport-ice-arrest-ruling?cid=external-feeds_iluminar_meta",
+    "summary": "联邦法官裁定，移民执法人员上月在西雅图-塔科马机场逮捕一名男子时，未经听证拘留侵犯其权利。法官还禁止政府在未事先通知并给予申辩机会时再次拘留他。",
+    "pub": "Thu, 24 Dec 2026 21:05:29 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26355678430781.jpg?c=16x9&q=w_800,c_fill",
+    "why": "未经听证先拘留，法院划出程序边界"
+   },
+   {
+    "headline": "五角大楼任命曾发种族主义帖子的助手主管宗教事务",
+    "url": "https://www.cnn.com/2026/12/24/politics/hegseth-higgins-religious-affairs?cid=external-feeds_iluminar_meta",
+    "summary": "五角大楼周四宣布，赫格塞思的助手瑞安·希金斯将领导新设的宗教事务办公室。希金斯曾分享大量种族主义与恐同帖子，并贬低伊斯兰教与移民。",
+    "pub": "Thu, 24 Dec 2026 19:07:21 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2309420727.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "土耳其将把俄制 S-400 转给印度尼西亚",
+    "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
+    "summary": "两名知情人士称，土耳其将在未来数小时开始把俄制 S-400 防空系统转移给印度尼西亚。此举将为安卡拉购买美制 F-35 战机铺路。",
+    "pub": "Thu, 24 Dec 2026 20:52:38 GMT",
+    "image": "",
+    "update": true
+   },
+   {
+    "headline": "刚果首都洪水本周致115人死亡",
+    "url": "https://www.reuters.com/world/africa/floods-kill-115-congos-capital-this-week-health-ministry-report-shows-2026-12-24/",
+    "summary": "暴雨引发的洪水本周在刚果首都造成115人死亡，其中81人死于周三与周四。另有12人失踪，5600多户家庭受影响，至少10处医疗设施受损。",
+    "pub": "Thu, 24 Dec 2026 23:26:12 GMT",
+    "image": ""
+   },
+   {
+    "headline": "哈夫塔尔把利比亚东部指挥权交给儿子",
+    "url": "https://www.reuters.com/world/africa/libyas-khalifa-haftar-hands-command-over-divided-countrys-east-his-son-2026-12-24/",
+    "summary": "利比亚东部指挥官哈利法·哈夫塔尔周四表示，将指挥权交给儿子萨达姆·哈夫塔尔。这一交接巩固了哈夫塔尔家族对分裂国家东部与南部大部的控制。",
+    "pub": "Thu, 24 Dec 2026 18:52:05 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "美军将以飞机与国民警卫队支持移民执法",
+    "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+    "summary": "备忘录显示，美军本周同意提供飞机，支持特朗普政府的驱逐行动。国防部授权每周执行九次航班，另有国民警卫队部队参与移民执法。",
+    "pub": "Thu, 24 Dec 2026 21:07:14 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/bb74149c458cf9820b67772464817126ad5bf530/_large.jpeg"
+   },
+   {
+    "headline": "特朗普改动濒危物种法，野生动物官员事先不知情",
+    "url": "https://apnews.com/article/trump-endangered-species-act-doge-dcdd917434f10ae120f66641317e066a",
+    "summary": "有53年历史的《濒危物种法》迎来其历史上最大的变化之一，负责监管的野生动物专业人员事先并不知情。报道称，相关变化在抵达时已经成文。",
+    "pub": "Thu, 24 Dec 2026 21:19:14 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/b323a3a7942a94e331e7f3edbb90092f282bb9cc/_large.jpeg"
+   },
+   {
+    "headline": "加沙与沙特遭袭，中东在冲突中过圣诞",
+    "url": "https://apnews.com/article/christmas-mideast-houthis-gaza-iran-24-december-2026-780e3e25049a96d957d37eeb27333e64",
+    "summary": "中东各地基督徒开始庆祝圣诞节，地区冲突仍在持续。以色列袭击加沙，也门胡塞武装宣布对沙特阿拉伯发动新的袭击，贝鲁特的圣诞树被更换。",
+    "pub": "Thu, 24 Dec 2026 16:24:43 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/8488862d858ae713cb4a64d162ef072cb93c3748/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "特朗普称将在数周内决定是否对古巴动武",
+    "url": "https://www.barrons.com/articles/trump-says-weighing-whether-cuba-military-action-necessary-nbc-84960894",
+    "summary": "特朗普周四表示，将在未来几周决定是否有必要对古巴采取军事行动。法新社援引 NBC 的报道称，他正在权衡这一选项。",
+    "pub": "Thu, 24 Dec 2026 16:26:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/c9ccc32fd03ea1d63e5b688c5b7f0ebf8b5a1402/_large.jpeg"
+   },
+   {
+    "headline": "巴黎郊区男子将双胞胎女婴从三楼扔下",
+    "url": "https://www.barrons.com/articles/paris-suburb-in-shock-after-man-throws-twin-babies-from-third-floor-apartment-29b7b1a2",
+    "summary": "巴黎郊区一名男子把三月大的双胞胎女婴从三楼公寓扔下，事件震惊了当地社区。法国当局周四为目击居民设立了心理支持小组。",
+    "pub": "Thu, 24 Dec 2026 14:45:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/7c7ee934d0de1c6ea0459595f9b8109a4bb529c0/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "特朗普的驱逐行动，找到联合国合作伙伴",
+    "url": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+    "summary": "被美国驱逐的移民称，联合国移民机构曾施压他们返回自己逃离的国家。报道称，特朗普为其驱逐行动找到了联合国方面的合作伙伴。",
+    "pub": "Thu, 24 Dec 2026 23:06:11 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "现代战争中，禁止袭击平民目标的规范正在削弱",
+    "url": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+    "summary": "数十年保护平民生命的法律正被规避，交战方扩大了“军民两用”目标的定义。这类目标也可能承担军事角色，禁止袭击平民目标的规范随之削弱。",
+    "pub": "Thu, 24 Dec 2026 22:27:55 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "哈西娜誓言返回，孟加拉国加强安保",
+    "url": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "summary": "谢赫·哈西娜2024年在学生领导的革命后逃往印度，如今誓言返回。孟加拉国随之加强了安保，她在国内面临死刑。",
+    "pub": "Thu, 24 Dec 2026 13:11:49 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-bangladesh-hasina-vpcf/24int-bangladesh-hasina-vpcf-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "玻利维亚26名被困矿工获救，1人死亡",
+    "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+    "summary": "玻利维亚一座金矿被河水淹没、出口被堵，26名矿工被困近两天后获救。一名矿工死亡，其余人由军方潜水员救出，洪水与厄尔尼诺有关。",
+    "pub": "Thu, 24 Dec 2026 15:23:55 GMT",
+    "image": "https://i.guim.co.uk/img/media/dc4e671bdeb5f5711cc9716eef924b246f3f435a/684_0_4159_3327/master/4159.jpg?width=140&quality=85&auto=format&fit=max&s=3cd8bd02086da99a809e1977ff9e7640"
+   },
+   {
+    "headline": "37亿年大陆核心，正在改写板块构造学",
+    "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+    "summary": "博茨瓦纳一块37亿年历史的大陆核心正在改写板块构造学。被重新激活的断层挑战了长期假设，也让地质学家得以罕见地观察大陆裂谷如何形成。",
+    "pub": "Wed, 23 Dec 2026 06:00:25 GMT",
+    "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=3305b0499dde39910b8787fb0456e6b0",
+    "evergreen": true
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "伊拉克前真主党旅据点遭爆炸袭击",
+    "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "summary": "伊拉克军队称，朱尔夫萨哈尔在平安夜发生爆炸。安全消息人士称，真主党旅成员在袭击中被打死，该地曾是该组织的据点。",
+    "pub": "Thu, 24 Dec 2026 19:36:19 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d712a2169-1798140202.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "美国假日消费达1万亿美元，逆势增长5%",
+    "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+    "summary": "尽管民众担忧负担能力与通胀，美国今年假日消费仍增长5%，总额达1万亿美元。报道探讨了这场假日购物热潮背后的原因。",
+    "pub": "Thu, 24 Dec 2026 22:08:21 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3a6becc1-1798126187.jpg?resize=1920%2C1440",
+    "update": true
+   }
+  ]
+ }
+]
