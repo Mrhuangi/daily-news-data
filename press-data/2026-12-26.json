@@ -1,0 +1,181 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "停火到期后，俄罗斯导弹袭击基辅",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "summary": "圣诞停火到期后，俄罗斯向基辅发动导弹袭击，市长克利奇科报告市内传出爆炸声。他呼吁居民前往避难场所，袭击发生在短暂停火结束之后。",
+    "pub": "Fri, 25 Dec 2026 23:21:36 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    "why": "停火刚结束，基辅再成打击目标",
+    "update": true
+   },
+   {
+    "headline": "中国警告美国芯片法案将引发全球经济混乱",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "summary": "中国警告称，美国芯片相关法案可能给全球经济带来混乱。特朗普也承认，该立法很可能引发大规模贸易战，甚至造成更严重的后果。",
+    "pub": "Fri, 25 Dec 2026 14:01:20 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "why": "芯片管制升级，贸易战风险上升"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "民主党与司法部就爱泼斯坦文件交锋，争端延至平安夜",
+    "url": "https://www.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve?cid=external-feeds_iluminar_meta",
+    "summary": "众议院民主党领导层指责司法部掩盖爱泼斯坦文件，未在12月24日期限前交付记录。司法部则回击称议员本可查阅文件，双方争执延至平安夜。",
+    "pub": "Fri, 25 Dec 2026 18:00:59 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2261952173.jpg?c=16x9&q=w_800,c_fill",
+    "why": "文件公开之争，考验司法部透明度"
+   },
+   {
+    "headline": "墨西哥犯罪集团的新一代接班人",
+    "url": "https://www.cnn.com/2026/12/25/americas/mexico-drug-cartels-new-generation-intl-latam?cid=external-feeds_iluminar_meta",
+    "summary": "墨西哥多名毒枭近年相继被捕或被击毙，但分析人士警告，继任者往往早已在家族与网络中备好。新一代头目更低调、更分散，以小股细胞方式运作以躲避侦查。",
+    "pub": "Fri, 25 Dec 2026 18:14:19 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/20261209-cartel-leaders.jpg?c=16x9&q=w_800,c_fill",
+    "why": "斩首未断根，集团转入分散运作"
+   },
+   {
+    "headline": "联合国维和部队将撤离黎巴嫩，近半世纪任务收尾",
+    "url": "https://www.cnn.com/2026/12/25/middleeast/lebanon-un-peacekeepers-withdrawal-intl?cid=external-feeds_iluminar_meta",
+    "summary": "联合国驻黎巴嫩临时部队将于12月31日结束维和任务，随后用一年时间撤出人员与装备。这支自1978年起驻扎的部队离开后，黎巴嫩南部局势面临新的真空。",
+    "pub": "Fri, 25 Dec 2026 15:44:39 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2306130092.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "塞尔维亚总统热门人选：爆炸原因未明，不宜过早归咎俄罗斯",
+    "url": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/",
+    "summary": "塞尔维亚总统选举热门人选赛契奇说，炸药厂致命爆炸的原因仍不清楚，过早指责俄罗斯并不负责任。这起12月12日的爆炸造成20人死亡，调查结论尚未公布。",
+    "pub": "Fri, 25 Dec 2026 19:11:13 GMT",
+    "image": ""
+   },
+   {
+    "headline": "科威特称无人机袭击来自伊拉克境内",
+    "url": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+    "summary": "科威特外交部说，周四针对科威特的无人机袭击由伊拉克境内的武装团体与民兵发动。伊朗支持的伊拉克民兵此前宣称袭击了科威特一处美军基地。",
+    "pub": "Fri, 25 Dec 2026 20:32:24 GMT",
+    "image": ""
+   },
+   {
+    "headline": "尼日利亚圣诞食物发放误传引发踩踏，19人死亡",
+    "url": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+    "summary": "尼日利亚南部城市卡拉巴尔因圣诞大米发放的错误消息聚集大批人群，踩踏造成至少19人死亡、12人受伤。警方说当时并无食物发放，踩踏触发原因仍在调查。",
+    "pub": "Fri, 25 Dec 2026 21:23:14 GMT",
+    "image": "",
+    "update": true
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "巴基斯坦关闭半岛电视台伊斯兰堡分社",
+    "url": "https://apnews.com/article/pakistan-al-jazeera-permit-attack-coverage-islamabad-a431eee64d0350a861c3c2539b44e818",
+    "summary": "巴基斯坦表示，半岛电视台在满足监管要求之前不得在该国运营其伊斯兰堡办公室。争议源于这家卡塔尔媒体对一起武装袭击的报道，双方分歧公开化。",
+    "pub": "Fri, 25 Dec 2026 20:13:24 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/be1900b67507a1b1bb51a0af7ce947d7426a3e6c/_xlarge.jpeg"
+   },
+   {
+    "headline": "特立尼达和多巴哥撤回驻古巴外交人员",
+    "url": "https://apnews.com/article/cuba-us-military-intervention-trinidad-tobago-eb5683c09e9a1ed46214485b076d087e",
+    "summary": "特立尼达和多巴哥政府宣布将从哈瓦那撤回外交人员，原因是外界对美国可能军事干预古巴的担忧加剧。这一决定显示加勒比地区对局势升级的戒备上升。",
+    "pub": "Fri, 25 Dec 2026 19:49:19 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/dedcdaf5125cacd38a65439c115ba30e9e950e75/_xlarge.jpeg"
+   },
+   {
+    "headline": "查尔斯国王圣诞致辞呼吁在技术狂飙时代保持同情心",
+    "url": "https://apnews.com/article/king-charles-iii-christmas-day-message-b9576709185a5586c7fa3889ef4d4f89",
+    "summary": "英国国王查尔斯三世在圣诞致辞中说，在技术快速进步的时代，同情心与无私正是人类区别于机器之处。这篇圣诞日讲话提醒公众，技术再快也不能取代人与人之间的关怀。",
+    "pub": "Fri, 25 Dec 2026 13:37:48 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/7c806bea296b5fd69bf5275a478f72b4eb13fcf5/_large.webp"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "厄尔尼诺降雨推高巴拉圭河水位至纪录，风暴死亡人数上升",
+    "url": "https://www.barrons.com/articles/el-nino-rains-push-paraguay-river-to-record-high-as-storm-deaths-mount-ffe2f151",
+    "summary": "受厄尔尼诺相关降雨影响，巴拉圭河在亚松森涨至纪录高位。风暴已在多地造成至少28人死亡，河流水位仍处在高位，沿岸风险未消。",
+    "pub": "Fri, 25 Dec 2026 12:29:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/45cf2fd343b4bb0323523b2e11e755ac8d49ec16/_large.jpeg"
+   },
+   {
+    "headline": "伊拉克人重返萨达姆故乡，村庄几成空城",
+    "url": "https://www.barrons.com/articles/iraqis-return-to-deserted-saddam-hometown-after-years-away-ceba68db",
+    "summary": "伊拉克人陆续返回萨达姆出生地奥贾，查看多年离散后自家房屋的残存状况。这座曾经的村庄如今几乎成为空城，返乡者面对的是大片废墟。",
+    "pub": "Fri, 25 Dec 2026 07:08:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/01435c96fb2d5d703bacc2b5b9537d6e7f5a4101/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "日本将为美军驻扎多付50%",
+    "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
+    "summary": "在特朗普政府的强大压力下，日本承诺未来五年将驻日美军费用承担额提高50%，创下纪录。尽管日本债务负担沉重，这一增幅仍被敲定。",
+    "pub": "Fri, 25 Dec 2026 06:48:42 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-japan-us-troops-bmlz/25int-japan-us-troops-bmlz-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "教宗利奥圣诞讲话呼吁人类重新发现生命意义",
+    "url": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+    "summary": "教宗利奥十四世在梵蒂冈圣诞弥撒前后强调战区儿童的困境，并对人工智能发出警告。他呼吁人类重新发现生命的意义，不要被技术带偏方向。",
+    "pub": "Fri, 25 Dec 2026 15:50:06 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "尼泊尔洪灾受害者厌倦灾难，再次重建家园",
+    "url": "https://www.nytimes.com/2026/12/25/world/asia/nepal-floods-refugees-aid.html",
+    "summary": "尼泊尔8月洪灾的许多受害者此前已在地震后重建过家园，如今又要从头开始。接连的灾害让重建成为反复上演的日常，居民疲惫不堪。",
+    "pub": "Fri, 25 Dec 2026 05:01:18 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-nepal-recovery-01-hkmw/23int-nepal-recovery-01-hkmw-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": []
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "伊朗威胁若战争重启将打击美国AI基础设施",
+    "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+    "summary": "伊朗发言人威胁称，若战争重启，将打击海湾地区与美国关联的人工智能基础设施。这一表态把AI设施推上地区冲突的潜在目标名单。",
+    "pub": "Fri, 25 Dec 2026 22:13:39 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "巴西圣诞日酷热，里约发布最高级别高温警报",
+    "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
+    "summary": "巴西在圣诞日遭遇酷热，里约热内卢发布最高级别高温警报。圣保罗同样处于高温警报之下，录得三年来的最高气温，居民面临极端炎热。",
+    "pub": "Fri, 25 Dec 2026 23:08:46 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2ee3f6aa-1798235126.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]
