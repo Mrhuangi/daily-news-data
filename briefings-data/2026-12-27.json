@@ -1,0 +1,207 @@
+{
+ "ai": {
+  "dek": "智能体写出的软件多到没人用，安全研究者因速度太快离开实验室；世界另一边，古巴在美国军事压力下警告入侵风险。",
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51054158",
+    "headline": "《一个时代的结束》：智能体写代码，旧开发方式退场",
+    "heat": "Hacker News 846 分、712 条评论",
+    "source": "High Caffeine Content",
+    "summary": "开发者在博客中称，过去数月靠前沿模型驱动的智能体完成了模拟器、游戏移植等大量项目，自己自 3 月以来几乎不再手写代码，并判断传统 IDE、中间件与开源模式都面临重估。值得注意：帖子的实验尚难独立核实，但它引发的争论说明，开发者真正不安的不是工具变强，而是自己的位置正在被重新定义。",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "why": "一篇博客点燃了开发方式的存亡之争"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51061881",
+    "headline": "人人都在做东西，却没人再用别人的东西",
+    "heat": "Hacker News 520 分、376 条评论",
+    "source": "Hacker News",
+    "summary": "一篇 Hacker News 热帖指出，智能体让每天发布的软件项目暴增，但原先的受众都在忙着做自己的版本，几乎没人安装和使用他人的作品。值得注意：当生产成本降到接近零，稀缺的就不再是代码，而是注意力、发现渠道与长期维护。",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "why": "软件过剩，成了智能体时代的新问题"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51062875",
+    "headline": "Epoch：笔记本开放模型落后前沿约十一个月",
+    "heat": "Hacker News 首页头条，262 分、108 条评论",
+    "source": "Epoch AI",
+    "summary": "Epoch AI 分析称，自 2024 年 1 月以来，能在 48GB 内存 Mac 上运行的 400 亿参数以下开放模型，平均在约 11.2 个月后达到前沿模型的能力水平，其中智能体编程与理工推理只落后约五到七个月。值得注意：差距仍在扩大，但对日常编程而言，本地模型已经不是玩具，而是可以认真比较的选择。",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+   },
+   {
+    "headline": "朝鲜黑客用四家美国 AI，盗走逾四亿美元加密资产",
+    "heat": "《华尔街日报》调查 12 月 25 日刊出，TechCrunch 12 月 26 日跟进",
+    "source": "TechCrunch",
+    "summary": "《华尔街日报》调查称，与朝鲜有关的黑客在被称为 FaceStealer 的行动中使用 ChatGPT、Claude、Gemini 与 Grok 完成诱骗、写恶意软件和筛选被盗文件等环节，FBI 估计逾 1400 人受害、加密资产损失超过四亿美元。值得注意：出口管制挡得住芯片，却很难挡住已经公开出售的聊天服务，滥用治理的压力会落到平台的账号与监测上。",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   },
+   {
+    "headline": "2026 年，AI 研究者开始因速度太快而离职",
+    "heat": "TechCrunch 12 月 25 日年终盘点，提出 pace-quitting 一词",
+    "source": "TechCrunch",
+    "summary": "TechCrunch 盘点称，自今年 2 月以来，OpenAI、Anthropic 与 Google DeepMind 至少有 16 名研究者与工程师离职或被迫离开，其中多人公开表示 AI 发展速度已经超过安全工作能跟上的程度。值得注意：这些人不少转去了独立评估与立法倡导，实验室内部的异议正在变成外部的制衡力量。",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "update": true
+   },
+   {
+    "headline": "印度征求 AI 立法意见：智能体闯祸，谁负责",
+    "heat": "印度政府 12 月 24 日发布咨询文件，共 26 个问题",
+    "source": "The Economic Times",
+    "summary": "印度电子与信息技术部发布咨询文件，征求是否需要专门 AI 法、强模型上市前是否应做强制安全测试，以及智能体代用户付款或授权时责任如何分配等意见，意见征集到 2027 年 1 月 31 日。值得注意：文件提出可验证身份、可撤销权限与行动日志，说明监管的焦点正从模型本身转向它被允许做什么。",
+    "url": "https://economictimes.indiatimes.com/ai/ai-insights/india-seeks-views-on-mandatory-ai-safety-tests-liability-and-new-regulation/articleshow/137044356.cms"
+   },
+   {
+    "headline": "蚂蚁 Ling-3.3-flash 开源：560B 参数，MIT 许可",
+    "heat": "圣诞期间发布权重，12 月 26 日已有 GGUF 量化版更新",
+    "source": "Hugging Face",
+    "summary": "蚂蚁集团 inclusionAI 在 Hugging Face 发布 Ling-3.3-flash 权重，总参数 5600 亿、每词激活 250 亿，支持文本、图像与视频输入和一百万词上下文，采用 MIT 许可。值得注意：许可足够开放，硬件门槛却仍在八张高端 GPU 量级，开源和人人能跑之间还有一段距离。",
+    "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+   }
+  ],
+  "overview": "今天 AI 圈最热的不是某个新模型，而是两种过剩：一边是智能体写出的软件多到没人用，开发者宣称传统开发已经结束；另一边是安全研究者因速度太快而离开实验室，印度开始征求智能体责任规则。与此同时，笔记本上的开放模型只落后前沿约十一个月，蚂蚁与 Fermion 又把大模型和小模型分别推向更开放、更轻便。",
+  "section_intro": "智能体让软件生产突然变便宜，控制、审查与责任却没有同步变便宜；本地开放模型的进步，则让一部分人开始把决定权拿回自己手里。",
+  "section_title": "造得快，管得慢",
+  "title": "代码太多，控制太少"
+ },
+ "editor_note": "速度不再稀缺，判断开始稀缺。",
+ "tech": {
+  "items": [
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51062716",
+    "headline": "Blackboard 全球下线，安全事件至少再查一天",
+    "heat": "Hacker News 64 分、16 条评论，全球多所大学确认停摆",
+    "source": "Blackboard",
+    "summary": "Blackboard 12 月 26 日因安全事件主动关闭其全球学习管理系统，称受影响的可能只是少数客户，但出于谨慎，恢复至少还需要额外 24 小时。值得注意：它没有说明事件性质与数据是否被触及，学校能做的只有等，集中式平台的单点风险再次显形。",
+    "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "why": "全球课堂停摆，原因仍未公布"
+   },
+   {
+    "headline": "PaperCut 打印服务器遭 AI 攻击链利用，补丁 28 日才到",
+    "heat": "PaperCut 12 月 24 日发警告，Anthropic 安全实验室参与发现",
+    "source": "BleepingComputer",
+    "summary": "PaperCut 警告，面向互联网的 NG 与 MF 打印管理服务器正被复杂的 AI 生成多步攻击利用，修复版本定于 12 月 28 日 23 时发布，在此之前建议客户先切断服务器的公网访问。值得注意：厂商说补丁发布后一两天内就会被自动逆向武器化，假期值守的人要在补丁夜里完成升级。",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "why": "补丁未到，厂商先劝用户断网",
+    "update": true
+   },
+   {
+    "headline": "窃卡脚本藏进 WebRTC，波及三百多个支付页",
+    "heat": "Guardio Labs 12 月 24 日披露，加载器请求逾 169 万次",
+    "source": "The Hacker News",
+    "summary": "Guardio Labs 称，一个代号 PartyLine 的窃卡行动已把加载器放进八个国家三百多个支付页面，包括税务、社保与停车罚单门户，卡数据经 WebRTC 数据通道外送，不走普通网页请求。值得注意：内容安全策略看不见这条通道，共享的支付表单又让一处入侵放大成几百个站点的问题。",
+    "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+   },
+   {
+    "headline": "Adminer 修了 9.8 分漏洞，官方镜像却还停在旧版",
+    "heat": "漏洞评级 9.8 分，公告附带可运行的利用代码",
+    "source": "The Hacker News",
+    "summary": "数据库管理工具 Adminer 发布 6.3.4 版，修复一个无需账号即可在服务器执行代码的严重漏洞，但截至 12 月 25 日下午，其官方 Docker 镜像的 latest 标签仍指向受影响的 6.3.2 版。值得注意：按习惯更新的人可能以为已经安全，镜像标签与修复版本脱节，本身就是一种风险。",
+    "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+   },
+   {
+    "headline": "纽约数据中心新法：先付电费，再谈建设",
+    "heat": "12 月 24 日签署公布，12 月 26 日多家媒体跟进解读",
+    "source": "纽约州州长办公室",
+    "summary": "纽约州长签署数据中心法案，要求 20 兆瓦以上设施到 2040 年至少七成用电来自可再生能源并取消州销售税优惠，36 兆瓦以上项目还须举行社区听证、签有约束力的惠益协议，并按每兆瓦至少一百万美元投入社区基金。值得注意：法案同时延长了超大规模数据中心的许可暂停，AI 基础设施的成本开始被逐项算到建设者头上。",
+    "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51060641",
+    "headline": "nami 想做更简单的 Nix，社区先问它凭什么",
+    "heat": "Hacker News 222 分、111 条评论",
+    "source": "nami",
+    "summary": "新工具 nami 用 Rust 写成，宣称以单个声明式文件管理 Linux 与 macOS 的软件包、环境与配置文件，可从 nixpkgs、Homebrew、Flathub 等多个来源安装现成二进制，而不必学习 Nix 语言。值得注意：讨论里不少人反问，智能体已经能代写 Nix 配置时，简化工具的价值还剩多少，项目本身的成熟度也受到质疑。",
+    "url": "https://namios.dev/"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51058181",
+    "headline": "Firefox 连接竞速：中位数快 18 毫秒，长尾快 407 毫秒",
+    "heat": "Hacker News 152 分、87 条评论",
+    "source": "IETF",
+    "summary": "Mozilla 在 IETF 汇报 Happy Eyeballs v3 的实验结果，该算法同时竞速不同地址与传输协议，在需要新建连接的页面加载中，首次内容绘制中位数改善 18 毫秒、第九十九百分位改善 407 毫秒。值得注意：收益主要落在最慢的那批连接上，网络优化的价值往往不在平均值，而在尾部。",
+    "url": "https://datatracker.ietf.org/meeting/127/materials/slides-127-happy-firefox-partial-rollout-report-01"
+   },
+   {
+    "discuss": "https://news.ycombinator.com/item?id=51061402",
+    "headline": "招聘平台 Gem 停摆两天，状态页再无更新",
+    "heat": "Hacker News 76 分、44 条评论",
+    "source": "Gem",
+    "summary": "招聘平台 Gem 12 月 24 日因安全事件下线全部服务，结束所有会话并撤销 API 与集成凭据，此后状态页未再更新，七个组件仍显示重大故障。值得注意：它服务的客户包括多家大型科技公司，沉默越久，客户越难判断候选人数据是否安全。",
+    "url": "https://status.gem.com"
+   }
+  ],
+  "overview": "圣诞假期没有让攻击者休息：Blackboard 全球下线、Gem 停摆数日，PaperCut 的打印服务器正被 AI 生成的攻击链利用，支付页上的窃卡脚本藏进了 WebRTC。另一边，纽约把数据中心的成本写进法律，Firefox 继续打磨连接竞速，一个 Nix 的替代者则在质疑复杂工具还有没有必要。",
+  "title": "假期里的安全警报"
+ },
+ "threads": [
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "《一个时代的结束》：智能体写代码，旧开发方式退场"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "人人都在做东西，却没人再用别人的东西"
+    },
+    {
+     "id": "itm-tech-6",
+     "src": "全网科技",
+     "t": "nami 想做更简单的 Nix，社区先问它凭什么"
+    }
+   ],
+   "title": "造出来之后，谁来用",
+   "why": "智能体让个人软件的产量暴增，却没有带来相应的使用者；nami 的遭遇是同一问题的另一面，新工具先要回答的不是能不能做，而是凭什么值得换。生产不再稀缺之后，发现与信任成了瓶颈。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "Blackboard 全球下线，安全事件至少再查一天"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "PaperCut 打印服务器遭 AI 攻击链利用，补丁 28 日才到"
+    },
+    {
+     "id": "itm-tech-8",
+     "src": "全网科技",
+     "t": "招聘平台 Gem 停摆两天，状态页再无更新"
+    },
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "朝鲜黑客用四家美国 AI，盗走逾四亿美元加密资产"
+    }
+   ],
+   "title": "假期是攻击者的窗口",
+   "why": "PaperCut 明说攻击可能挑了假期人手不足的时机，Blackboard 与 Gem 也在圣诞期间先后下线。值守最薄弱的日子，恰好是集中式服务最不能出错的日子。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "Epoch：笔记本开放模型落后前沿约十一个月"
+    },
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "Neutrino-2：26B 推理模型压进 4.8 GB"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "纽约数据中心新法：先付电费，再谈建设"
+    }
+   ],
+   "title": "能力在变便宜，成本在显形",
+   "why": "开放模型离前沿只剩约十一个月，压缩技术把推理模型塞进普通笔记本；与此同时，纽约要求数据中心为电力与社区买单。模型越便宜，围绕它的真实成本反而越藏不住。"
+  }
+ ],
+ "generated_at": "2026-12-27T07:45:24+08:00"
+}
