@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T07:45:24+08:00",
+ "generated_at": "2026-12-28T07:40:00+08:00",
  "site": "https://readaily.pages.dev/",
  "days": [
   {
@@ -347,6 +347,16 @@
     "time": 1,
     "press": 17,
     "total": 33
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "counts": {
+    "ai": 8,
+    "tech": 7,
+    "time": 1,
+    "press": 18,
+    "total": 34
    }
   }
  ]
