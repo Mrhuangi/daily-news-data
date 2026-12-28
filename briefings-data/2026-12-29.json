@@ -1,0 +1,210 @@
+{
+ "ai": {
+  "title": "信任开始逐项结算",
+  "overview": "今天 AI 圈的主线是信任的结算：Claude Desktop 的隐藏设备检查被曝光后关掉，开发者用「NO CLAUDE」许可证回击研究限制，Hinton 则从另一边要求禁用开放权重。成本也在结算——英伟达的芯片吃掉全球近一成 EUV 产能，AI 债务的违约保险升至纪录。Mistral 的沙箱入侵与日本年度新词「被 AI 取代」，分别落在安全与人心两端。",
+  "section_title": "检查与回击",
+  "section_intro": "实验室在用户机器上做没说一声的检查，开发者把不满写进许可证。信任不再是口号，开始逐项对账。",
+  "dek": "Claude 的隐藏检查被关掉，开发者用许可证回击；美国打击古巴后，特朗普警告不要报复。",
+  "items": [
+   {
+    "headline": "Claude Desktop 的隐藏设备检查被关掉，模块已移除",
+    "summary": "Anthropic 工程师 Addy Osmani 12 月 27 日确认，Claude Desktop 中加密的 umber-finch 设备检查是针对部分账户的反滥用测试，用于抓账号农场与转售，称未读取聊天且已关闭；12 月 28 日的更新已从 Windows 与 macOS 版移除该模块。值得注意：争议不在反欺诈本身，而在检查未经告知、内容不可查，用户只能靠逆向才知道自己的机器被看了什么。",
+    "source": "The Register",
+    "heat": "Hacker News 1766 分、490 条评论，居当日榜首",
+    "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+    "discuss": "https://news.ycombinator.com/item?id=51080837",
+    "why": "没说一声的检查，最伤信任"
+   },
+   {
+    "headline": "「NO CLAUDE」许可证扩散到一万七千个仓库",
+    "summary": "Anthropic 12 月 18 日宣布下一代 Opus 将拦截外部的预训练研究后，MIT + NO CLAUDE 许可证随之出现，蚂蚁集团 InclusionAI 12 月 22 日把 RefineICL-2 置于该许可证下，追踪站称截至 12 月 27 日已有 17132 个公开仓库采用。值得注意：开发者把不满写成了许可证文本，开放与否的争论第一次有了可计数的抵制规模。",
+    "source": "South China Morning Post",
+    "heat": "许可证仓库 GitHub 约 2.5 万星，17132 个仓库采用",
+    "url": "https://www.llms.blog/posts/ant-group-puts-a-no-claude-clause-on-an-open-model-17-132-repos-now-use-it",
+    "why": "不满第一次有了计数"
+   },
+   {
+    "headline": "Hinton 呼吁禁用新一代开放权重，警告 2027 年事故",
+    "summary": "Geoffrey Hinton 12 月 27 日在 ABC 节目中呼吁，大型 AI 公司发布前须经类似药品审批的强制测试，并禁止发布更新、更强模型的权重，称 2027 年可能出现相当于切尔诺贝利的事故。值得注意：他把权重比作裂变材料，与昨天开发者要求开放的呼声正好相对，开放之争两边都把安全当作理由。",
+    "source": "The Next Web",
+    "heat": "Hacker News 相关帖 226 条评论，质疑声占多数",
+    "url": "https://en.cryptonomist.ch/2026/12/28/open-weight-models/",
+    "update": true
+   },
+   {
+    "headline": "Mistral 的 Vibe 沙箱被入侵，用户被要求轮换密钥",
+    "summary": "Mistral 确认，未知第三方曾进入 11 月 3 至 4 日创建、攻击时活跃的少量 Vibe 沙箱，公司 12 月 24 日起邮件通知受影响客户轮换可能存放在其中的凭据，并称访问在数小时内被遏制、受影响环境已停用。值得注意：沙箱里常放着代码、文件与密钥，通知与事发相隔约七周，用户能做的只剩事后轮换。",
+    "source": "BleepingComputer",
+    "heat": "12 月 28 日 Hacker News 与多家安全媒体跟进",
+    "url": "https://cybersecurityweekly.eu/2026/12/28/mistral-ai-vibe-sandbox-breach/"
+   },
+   {
+    "headline": "英伟达 AI 芯片用掉全球 6% 至 9% 的 EUV 产能",
+    "summary": "Epoch AI 12 月 22 日估算，英伟达 AI 芯片 2026 年占用全球极紫外光刻产能的 6% 至 9%，2023 年约为 1%，其中高带宽内存占其用量的 58%。值得注意：瓶颈不只在 GPU 本身，内存已经吃掉过半的曝光量，扩产节奏最终要看 ASML 的机器。",
+    "source": "Epoch AI",
+    "heat": "Hacker News 416 分、325 条评论",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "discuss": "https://news.ycombinator.com/item?id=51073598"
+   },
+   {
+    "headline": "AI 债务违约保险成本升至纪录",
+    "summary": "《金融时报》12 月 27 日报道，甲骨文五年期信用违约互换 12 月首次升破 4.2%，SpaceX 破 3%，CoreWeave 11 月底曾破 14%，软银约 6% 为 2009 年以来最高。值得注意：这不是违约预言，而是贷款方为数据中心借款对冲的价格，建设的账单开始被信用市场逐项定价。",
+    "source": "Financial Times",
+    "heat": "Hacker News 226 分、158 条评论",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "discuss": "https://news.ycombinator.com/item?id=51077249"
+   },
+   {
+    "headline": "日本年度新词是「被 AI 取代」",
+    "summary": "三省堂 12 月 1 日把 gyurareru 选为 2026 年新词之首，该词由 singularity 的音节与被动后缀拼成，意为被 AI 超过、取代或使技能贬值，英文报道近日在 Hacker News 走红。值得注意：焦虑被造进了一个动词里，而且是被动语态——事情是发生在人身上的。",
+    "source": "Nippon.com",
+    "heat": "Hacker News 553 分、275 条评论",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "discuss": "https://news.ycombinator.com/item?id=51072023"
+   },
+   {
+    "headline": "Riemann-8K：从 1700 万行形式化证明里挖训练数据",
+    "summary": "arXiv 论文 Riemann-8K 从黎曼猜想的 Lean 形式化库中重放证明步骤，构造 8058 条经 Lean 验证的训练样本，报告微调后 Qwen3.8-27B 在 miniF2F 上的 pass@4 由 39.34% 升至 70.49%。值得注意：可验证的推理痕迹成了稀缺训练资源，谁公开证明，谁就可能在喂养别人的模型。",
+    "source": "arXiv",
+    "heat": "Hacker News 127 分、57 条评论",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "discuss": "https://news.ycombinator.com/item?id=51080492"
+   }
+  ]
+ },
+ "tech": {
+  "title": "假期里的供应链",
+  "overview": "科技圈的假期并不安静：Ansible Galaxy 注册表被攻破后持续离线，星链终端的远程利用链在黑客大会公开，OpenSSH 因 AI 找漏洞而改了发布节奏。另一边是安静的工程进展——M4 Max 上的 Linux 续航大幅改善，GPU 上解析 JSON 的老问题有了新解法，工程酵母让蜂群幼虫成活达 15 倍。",
+  "items": [
+   {
+    "headline": "Ansible Galaxy 注册表被攻破，站点持续离线",
+    "summary": "Lava Security 称攻击者 12 月 7 日利用零日漏洞攻入 Ansible Galaxy 生产基础设施，公司 12 月 26 日发现并报告红帽，社区 12 月 28 日确认安全事件，站点离线、凭据轮换、会话全部失效，是否已有集合被篡改尚无定论。值得注意：注册表是供应链的信任根，12 月 7 日以来拉取过集合的流水线都要逐项核对校验和。",
+    "source": "Lava Security",
+    "heat": "Hacker News 相关帖 228 分，站点离线逾两天",
+    "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure",
+    "why": "信任根被攻，拉取都要复核"
+   },
+   {
+    "headline": "星链终端被远程完整攻破，SpaceX 当天修复",
+    "summary": "维也纳工业大学两名学生在 40C3 大会上演示首个针对星链用户终端的远程完整利用链，只需本地网络接入即可获得 root 权限；漏洞今年 3 月私下报告后 SpaceX 当天修复，并追加了沙箱与内核加固。值得注意：同一周里既有注册表被攻数周才发现，也有厂商当天修好并请研究者去讲，响应速度本身成了安全的一部分。",
+    "source": "TU Wien",
+    "heat": "40C3 现场演示，Hacker News 当日热帖",
+    "url": "https://www.tuwien.at/en/all-news/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne",
+    "why": "当天修复，也是安全的一部分"
+   },
+   {
+    "headline": "OpenSSH 10.7 发布：AI 找出的漏洞改了发布节奏",
+    "summary": "OpenSSH 12 月 28 日发布 10.7，称自 10.6 以来两个半月的提交量超过 2025 年全年，来源包括大量 AI 模型或 AI 辅助的安全报告与 Anthropic 的开源扫描器，并宣布今后更频繁发布而非攒批修复。值得注意：项目判断 AI 能找到的漏洞攻击者也能找到，修复速度因此从排期问题变成了防御问题。",
+    "source": "OpenSSH",
+    "heat": "Hacker News 相关帖 422 分",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "update": true
+   },
+   {
+    "headline": "M4 Max 跑 Linux，窗口视频续航估算达 2.8 倍",
+    "summary": "Aurora Silicon 开发者在 16 英寸 M4 Max MacBook Pro 上做 18 项电池相关修复后实测，1080p 窗口视频功耗由 8.83W 降至 3.16W，折算续航约 11.3 小时升至 31.6 小时，亮度为极低档且为单机测量。值得注意：数字有明确的测试条件，但方向清楚——让显示硬件多干活，GPU 就能多睡一会儿。",
+    "source": "Aurora Silicon",
+    "heat": "Hacker News 587 分、299 条评论",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "discuss": "https://news.ycombinator.com/item?id=51080048"
+   },
+   {
+    "headline": "JSON Huang：用单调量与前缀扫描在 GPU 上解析 JSON",
+    "summary": "开发者发表在 GPU 上解析 JSON 的算法文章，用单调量与前缀扫描把本质上串行的结构解析并行化，登上 Hacker News 首页。值得注意：JSON 解析这类老问题在 GPU 时代被重新打开，瓶颈从单核速度换成了并行结构。",
+    "source": "chunkofcoal.com",
+    "heat": "Hacker News 601 分、103 条评论",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "discuss": "https://news.ycombinator.com/item?id=51075712"
+   },
+   {
+    "headline": "工程酵母补齐六种甾醇，蜂群幼虫成活达 15 倍",
+    "summary": "牛津大学牵头的团队用 CRISPR 工程改造酵母，产出蜜蜂无法自制、花粉替代饲料又缺失的六种甾醇，90 天温室试验中饲喂蜂群养到蛹期的幼虫最高为对照组 15 倍。值得注意：缺的不是热量而是六种具体营养，补齐之后差距不是百分比，而是数量级。",
+    "source": "ScienceDaily",
+    "heat": "Hacker News 当日热帖，2026 年田间试验跟进",
+    "url": "https://sciencedaily.com/releases/2026/12/261220203223.htm"
+   },
+   {
+    "headline": "新粪便检测称可检出 90% 结直肠癌病例",
+    "summary": "ScienceDaily 报道一项新的粪便检测研究，称可检出约 90% 的结直肠癌病例，登上 Hacker News 首页。值得注意：无创筛查的价值取决于检出率与误报的平衡，具体数字仍需看同行评审与更大规模验证。",
+    "source": "ScienceDaily",
+    "heat": "Hacker News 388 分、138 条评论",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "discuss": "https://news.ycombinator.com/item?id=51076855"
+   },
+   {
+    "headline": "Tinyapps：小于 1.44MB 的软件目录重新走红",
+    "summary": "收录 Windows 与 Mac 上小于 1.44MB 软件的目录站 Tinyapps.org 登上 Hacker News 首页，引发关于小而完整软件的讨论。值得注意：在应用动辄数百兆的年代，一张软盘装得下的软件成了一种审美表态。",
+    "source": "Tinyapps.org",
+    "heat": "Hacker News 399 分、81 条评论",
+    "url": "https://tinyapps.org/",
+    "discuss": "https://news.ycombinator.com/item?id=51073734"
+   }
+  ]
+ },
+ "threads": [
+  {
+   "title": "信任根的对账",
+   "why": "Claude 的隐藏检查、开发者的许可证回击与 Ansible 注册表被攻，问的是同一个问题：你默认信任的那一层，到底在做什么。答案开始要求可查、可计数。",
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "Claude Desktop 的隐藏设备检查被关掉，模块已移除"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "「NO CLAUDE」许可证扩散到一万七千个仓库"
+    },
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "Ansible Galaxy 注册表被攻破，站点持续离线"
+    }
+   ]
+  },
+  {
+   "title": "沙箱与终端的假期",
+   "why": "Mistral 的云沙箱、星链的屋顶终端、Ansible 的注册表，假期里被攻的都是「本该隔离」的那一层。隔离的承诺，正在被逐个验证。",
+   "evidence": [
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "Mistral 的 Vibe 沙箱被入侵，用户被要求轮换密钥"
+    },
+    {
+     "id": "itm-tech-2",
+     "src": "全网科技",
+     "t": "星链终端被远程完整攻破，SpaceX 当天修复"
+    },
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "Ansible Galaxy 注册表被攻破，站点持续离线"
+    }
+   ]
+  },
+  {
+   "title": "AI 改写维护的节奏",
+   "why": "OpenSSH 因 AI 找漏洞而加快发布，形式化证明成了可验证的训练数据，日本人把焦虑造进了新词。AI 改变的不只是产出，还有维护与人心的节奏。",
+   "evidence": [
+    {
+     "id": "itm-tech-3",
+     "src": "全网科技",
+     "t": "OpenSSH 10.7 发布：AI 找出的漏洞改了发布节奏"
+    },
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "Riemann-8K：从 1700 万行形式化证明里挖训练数据"
+    },
+    {
+     "id": "itm-ai-7",
+     "src": "AI 与 Agent 圈",
+     "t": "日本年度新词是「被 AI 取代」"
+    }
+   ]
+  }
+ ],
+ "editor_note": "信任不是声明，是可以查的账。"
+}
