@@ -1,0 +1,188 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "美国在联合国紧急会议上为打击古巴辩护，中俄猛烈批评",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "summary": "联合国秘书长古特雷斯指责美国打击古巴违反国际法，中国与俄罗斯在紧急会议上猛烈批评美方行动。美国则在会上为这次打击作出辩护。",
+    "pub": "Tue, 29 Dec 2026 20:40:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+    "why": "国际法指控摆上安理会桌面"
+   },
+   {
+    "headline": "古巴民众对美国打击之后的不安与担忧",
+    "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "summary": "美国打击哈瓦那一处船厂后，古巴民众对接下来可能发生什么感到不安。报道记录了他们对后续局势的焦虑与担忧。",
+    "pub": "Tue, 29 Dec 2026 21:34:32 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+    "why": "打击之后，不安留在哈瓦那"
+   },
+   {
+    "headline": "美国东北部风暴已致四人死亡，西海岸严阵以待",
+    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "summary": "美国东北部风暴已造成四人死亡，部分地区停电、道路被淹。此前一周东部已遭严重风暴袭击，西海岸正为更多恶劣天气做准备。",
+    "pub": "Tue, 29 Dec 2026 22:06:58 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "普京称进入芬兰的巡航导弹是故障，分析人士并不确信",
+    "url": "https://www.cnn.com/2026/12/29/europe/putin-finland-missile-response-intl?cid=external-feeds_iluminar_meta",
+    "summary": "普京坚称，越境进入芬兰的巡航导弹是发生了故障。一些分析人士对这一说法并不确信，导弹为何进入芬兰仍有疑问。",
+    "pub": "Tue, 29 Dec 2026 10:32:50 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-25t172102z-785044950-rc24fpa4pu7w-rtrmadp-3-ukraine-crisis-finland-russia.JPG?c=16x9&q=w_800,c_fill",
+    "why": "故障还是警告，说法未定"
+   },
+   {
+    "headline": "风暴接连威胁加州，洪水与最高十一英尺降雪在即",
+    "url": "https://www.cnn.com/2026/12/29/weather/west-coast-storms-el-nino?cid=external-feeds_iluminar_meta",
+    "summary": "一连串风暴威胁加州，可能带来洪水，山区降雪最高达十一英尺。报道称，厄尔尼诺冬季正在全面发力，这轮天气尚未结束。",
+    "pub": "Tue, 29 Dec 2026 11:00:20 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2311259805.jpg?c=16x9&q=w_800,c_fill",
+    "why": "洪水与暴雪同时压向加州"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "独家：特朗普曾听取以色列情报，称古巴无人机构成威胁",
+    "url": "https://www.reuters.com/world/trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat-sources-say-2026-12-29/",
+    "summary": "路透社援引知情人士称，特朗普曾听取以色列情报简报，情报称古巴无人机构成威胁。该情报把古巴无人机项目列为需要应对的威胁。",
+    "pub": "Tue, 29 Dec 2026 21:43:43 GMT",
+    "image": ""
+   },
+   {
+    "headline": "乌克兰外长称已就新的防空拦截弹达成协议",
+    "url": "https://www.reuters.com/business/aerospace-defense/ukrainian-foreign-minister-says-agreement-reached-secure-new-air-defence-2026-12-29/",
+    "summary": "乌克兰外交部长表示，乌克兰已就获得新的防空拦截弹达成协议。新的拦截弹将用于乌克兰的防空系统。",
+    "pub": "Tue, 29 Dec 2026 18:13:01 GMT",
+    "image": ""
+   },
+   {
+    "headline": "美国打击古巴后，两艘液化天然气船改道避开佛罗里达海峡",
+    "url": "https://www.reuters.com/business/energy/two-lng-tankers-change-course-away-florida-straits-after-us-strikes-cuba-data-2026-12-29/",
+    "summary": "船舶追踪数据显示，美国打击古巴后，两艘液化天然气运输船改变航线，避开佛罗里达海峡。改道发生在打击之后，航运路线随之调整。",
+    "pub": "Tue, 29 Dec 2026 18:57:46 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "俄乌将再交换战俘，基辅警告停火前或有大规模导弹袭击",
+    "url": "https://apnews.com/article/russia-ukraine-war-prisoners-swap-0623d819e8b66487020f87b498a89173",
+    "summary": "俄乌本周将再交换数百名战俘，基辅同时警告，莫斯科正准备在即将到来的停火前发动大规模导弹袭击。交换与警告同日出现，停火前的局势仍紧绷。",
+    "pub": "Tue, 29 Dec 2026 09:28:27 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/ac6dbdbfeae13d5af7b7af7af756d8d3c6fccb94/_large.webp"
+   },
+   {
+    "headline": "西班牙国王提名费霍出任首相",
+    "url": "https://apnews.com/article/spain-government-premier-feijoo-coalition-8e233ce7a9ec0b21e9e3cb94a60a901f",
+    "summary": "西班牙国王费利佩六世在完成政治磋商后，提名保守派人民党领袖阿尔贝托·努涅斯·费霍为首相候选人。此前保守派在选举中胜出，结束社会党八年多执政。",
+    "pub": "Tue, 29 Dec 2026 15:17:58 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/d85a7460c48de148853b20d90c35dc45f154f29e/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "打击古巴加剧万斯与卢比奥之争，2028 年继承权成焦点",
+    "url": "https://www.barrons.com/articles/cuba-strikes-sharpen-vance-rubio-rivalry-for-trump-s-2028-crown-ee6bed9b",
+    "summary": "特朗普为打击古巴辩护时，国务卿卢比奥站在他身旁。法新社称，此次打击加剧了万斯与卢比奥围绕特朗普 2028 年继承权的竞争。",
+    "pub": "Tue, 29 Dec 2026 14:14:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/1148c8a3aebe3a5ea93b36cde9830de48105d151/_large.jpeg"
+   },
+   {
+    "headline": "吉尔吉斯斯坦拟收紧代孕法律，丑闻牵涉二十二名婴儿",
+    "url": "https://www.barrons.com/articles/kyrgyzstan-moves-to-tighten-laws-as-surrogacy-scandal-grips-country-94318b50",
+    "summary": "吉尔吉斯斯坦议会周二推进一项收紧代孕法律的法案，此前一桩代孕丑闻席卷该国。丑闻牵涉二十二名婴儿，议会正以立法回应。",
+    "pub": "Tue, 29 Dec 2026 11:01:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/e3532c4ab851421c5d8be6c82251871d6b474fe6/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "胡塞武装称沙特空袭也门红海港口城市，数十人死亡",
+    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+    "summary": "胡塞武装称，沙特对也门红海港口城市穆哈的空袭造成数十人死亡。沙特尚未就胡塞武装的说法发表评论，也门政府军此前在沙特支持下向胡塞武装推进。",
+    "pub": "Tue, 29 Dec 2026 16:47:42 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "真主党借阿萨德政权在叙利亚的武器重建",
+    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "summary": "《纽约时报》调查发现，真主党利用阿萨德政权倒台后在叙利亚留下的武器残骸重建力量。阿萨德倒台曾被视为对黎巴嫩武装分子及其支持者伊朗的打击。",
+    "pub": "Tue, 29 Dec 2026 15:51:46 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg"
+   },
+   {
+    "headline": "打击古巴或助长中国在台湾问题上的强势",
+    "url": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+    "summary": "《纽约时报》分析称，特朗普声称主导西半球，可能被习近平用来在亚洲宣示中国力量。文章把美国打击古巴与台湾问题联系起来讨论。",
+    "pub": "Tue, 29 Dec 2026 16:47:55 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "民主党准备在国会就打击古巴向白宫施压",
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+    "summary": "民主党人准备就特朗普政府对哈瓦那港口的军事打击向白宫施压，众议院民主党领袖哈基姆·杰弗里斯在列。报道称，民主党接管国会两院后有多种手段可用。",
+    "pub": "Tue, 29 Dec 2026 20:16:21 GMT",
+    "image": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&quality=85&auto=format&fit=max&s=30639f4b4e92d82680ded082221577ef"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "哈瓦那会否启用“全民战争”学说",
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "summary": "美国打击哈瓦那后，一项把每位公民都视为防御者的学说重新回到古巴政策中心。半岛电视台讨论哈瓦那是否会启用这一“全民战争”学说。",
+    "pub": "Tue, 29 Dec 2026 21:44:57 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "今年逾五千七百人在试图抵达西班牙途中死亡",
+    "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+    "summary": "援助组织称，今年已有逾五千七百人在试图抵达西班牙途中死亡。大西洋航线仍是全球最致命的移民路线之一。",
+    "pub": "Tue, 29 Dec 2026 21:06:31 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2026-09-03T061549Z_1401354305_RC2GBNAX4G4Z_RTRMADP_3_MIGRATION-SPAIN-CANARY-ISLANDS-1788445118.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "真主党支持者在贝鲁特封路，抗议解除该组织武装",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+    "summary": "真主党支持者在贝鲁特封堵道路，抗议解除该组织武装的努力。抗议者点燃轮胎，士兵携带防暴盾牌在附近部署。",
+    "pub": "Tue, 29 Dec 2026 21:39:58 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798580341.jpg?resize=1641%2C1080&quality=80",
+    "update": true
+   }
+  ]
+ }
+]
