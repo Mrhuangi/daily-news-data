@@ -1,0 +1,180 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "俄乌第二次四十八小时停火生效，持续至元旦晚间",
+    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+    "summary": "乌克兰与俄罗斯之间的第二次四十八小时停火已经生效，新年停火原定持续到 1 月 1 日晚间。停火开始前，双方刚发生造成人员死亡的打击。",
+    "pub": "Wed, 30 Dec 2026 21:03:27 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+    "why": "停火只有四十八小时，窗口很短"
+   },
+   {
+    "headline": "古巴总统迪亚斯-卡内尔称不会向帝国屈膝",
+    "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "summary": "古巴总统迪亚斯-卡内尔在美国袭击哈瓦那一处船厂两天后表态强硬，称古巴不会向帝国屈膝。他的表态出现在美军行动之后，古巴官方立场未见软化。",
+    "pub": "Wed, 30 Dec 2026 16:12:12 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+    "why": "哈瓦那的回应是强硬表态"
+   },
+   {
+    "headline": "主教称莫桑比克逾三十名基督徒被斩首",
+    "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+    "summary": "一名主教表示，莫桑比克有超过三十名基督徒被斩首，袭击发生在该国境内。最新袭击已引来世界多国谴责，遇害人数目前仍以主教的说法为准。",
+    "pub": "Wed, 30 Dec 2026 15:35:16 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "中情局评估称古巴无人机够不到美国本土，质疑打击理由",
+    "url": "https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump?cid=external-feeds_iluminar_meta",
+    "summary": "CNN 援引三名熟悉情报的人士称，中情局近两个月的评估认为，古巴自制无人机无法抵达美国本土，古巴政府内部也有人对发展远程无人机心存顾虑。与特朗普称其直接威胁美国的说法不一致。",
+    "pub": "Wed, 30 Dec 2026 22:23:01 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2310992035.jpg?c=16x9&q=w_800,c_fill",
+    "why": "自家情报与打击理由对不上"
+   },
+   {
+    "headline": "司法部调查美国律所前律师，涉疑似中国情报关联",
+    "url": "https://www.cnn.com/2026/12/30/politics/justice-department-wilmerhale-chinese-intelligence-ties?cid=external-feeds_iluminar_meta",
+    "summary": "美国司法部正在调查一家美国律所的前律师，指其可能与中国情报活动有关。调查针对的是这名前律师与中国情报之间疑似存在的联系，具体指控仍在调查之中。",
+    "pub": "Wed, 30 Dec 2026 20:30:32 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/c-gettyimages-2217507597.jpg?c=16x9&q=w_800,c_fill",
+    "why": "调查矛头指向律所前律师"
+   },
+   {
+    "headline": "纽约加强时代广场跨年落球安保，应对变化的威胁环境",
+    "url": "https://www.cnn.com/2026/12/30/us/new-years-eve-ball-drop-times-square-security?cid=external-feeds_iluminar_meta",
+    "summary": "纽约市为时代广场跨年落球活动加强了安保，执法部门部署多层防护并封锁加固的警戒圈。警方称，全国与纽约的威胁环境较往年已经变化，但尚未发现针对庆祝活动的具体可信威胁。",
+    "pub": "Wed, 30 Dec 2026 19:12:44 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/10-59-lw201028-nypd-nye-presser-cnn-mxf.jpg?c=16x9&q=w_800,c_fill"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "胡塞武装敦促疏散利雅得一栋商业大楼，称其为目标",
+    "url": "https://www.reuters.com/world/middle-east/yemens-houthis-urge-evacuation-riyadh-commercial-tower-say-it-is-target-2026-12-30/",
+    "summary": "也门胡塞武装敦促人们立即疏散利雅得的 Al Majdoul 大厦，称这栋位于法赫德国王路的五十四层商业大楼已经成为目标。声明在周四凌晨发布，要求大楼内人员尽快离开。",
+    "pub": "Wed, 30 Dec 2026 14:52:00 GMT",
+    "image": ""
+   },
+   {
+    "headline": "巴拿马就奥德布雷希特案判处前总统马蒂内利等十一人",
+    "url": "https://www.reuters.com/world/americas/panama-sentences-ex-president-martinelli-10-others-odebrecht-case-2026-12-30/",
+    "summary": "巴拿马前总统里卡多·马蒂内利与另外十人因奥德布雷希特案被判刑，马蒂内利目前居住在哥伦比亚。该案是波及整个地区的腐败丑闻，巴拿马法院此次一并宣判十一人。",
+    "pub": "Wed, 30 Dec 2026 15:07:00 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "特朗普正式向国会通报打击古巴，称行动有限而克制",
+    "url": "https://apnews.com/article/trump-cuba-castro-congress-b782ff947a267a61e2a59167f03ff15a",
+    "summary": "特朗普已正式向国会通报对古巴的军事行动，称对哈瓦那海军船厂的空袭有限、克制且经过规划。他表示，行动符合其保护美国人与美国的职责。",
+    "pub": "Wed, 30 Dec 2026 22:41:30 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/2da31c7df17daaa9d2114dc59aeb33f6cfb488b5/_large.jpeg"
+   },
+   {
+    "headline": "人权组织称古巴在美国打击后拘押骚扰异见者",
+    "url": "https://apnews.com/article/cuba-dissent-detentions-democracy-us-trump-strike-repression-ec3bb2a75d9b41fbde1f9fb3eb6c10f6",
+    "summary": "人权组织称，美国打击哈瓦那之后，古巴政府试图恐吓活动人士、记者与其他异见者，包括拘押与监视他们。组织担心，这轮施压可能演变为更大范围的镇压。",
+    "pub": "Wed, 30 Dec 2026 19:03:02 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/bb794fa8588cfc7d8900ea1de4b060da7b04e76b/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "美联储多数决策者认为通胀进展已经停滞",
+    "url": "https://www.barrons.com/articles/most-fed-policymakers-see-progress-on-us-inflation-as-stalled-697981b0",
+    "summary": "美联储上次利率会议的多数与会者认为，降低长期通胀的进展已经停滞。这一判断出现在会议记录中，显示决策者对通胀回落的信心减弱。",
+    "pub": "Wed, 30 Dec 2026 14:53:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/c9d958e8c7bc2bf60428228d674191fc78da25b6/_large.jpeg"
+   },
+   {
+    "headline": "联合国称二〇二六年海上移民路线逾四千四百人死亡或失踪",
+    "url": "https://www.barrons.com/articles/at-least-4-400-people-dead-or-missing-on-sea-migration-routes-in-2026-un-28389b14",
+    "summary": "联合国表示，自 1 月以来，全球六条主要海上移民路线上已有至少四千四百人死亡或失踪。数字统计的是今年以来在这些路线上报告的死亡与失踪者。",
+    "pub": "Wed, 30 Dec 2026 13:01:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/4e533f939bf1d9e751e1d2efac3fcc5e3eca8eda/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "美国打击古巴后，金正恩誓言部署更多远程导弹",
+    "url": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html",
+    "summary": "金正恩表示，美国对古巴的袭击为朝鲜提供了新的理由，要以核武库保卫国家、应对美国的野蛮行径。他誓言朝鲜将部署更多远程导弹。",
+    "pub": "Wed, 30 Dec 2026 21:25:28 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-nkorea-cuba-pqfm/30int-nkorea-cuba-pqfm-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "厄瓜多尔遭网络攻击，身份证与护照服务一度中断",
+    "url": "https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html",
+    "summary": "厄瓜多尔发生网络攻击，身份证与护照服务被迫中断，官员否认有数据被盗。在人工智能驱动的攻击激增之际，议员与安全公司对后续风险发出警告。",
+    "pub": "Wed, 30 Dec 2026 22:31:23 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/28/world/28int-ecuador-cyberattack/28int-ecuador-cyberattack-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "全球气温再升，破纪录厄尔尼诺肆虐太平洋两岸",
+    "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+    "summary": "全球气温再次升至工业化前水平以上二摄氏度，破纪录的厄尔尼诺没有减弱迹象。太平洋两岸出现致命洪水、山体滑坡与严重干旱，多国受灾。",
+    "pub": "Wed, 30 Dec 2026 19:50:05 GMT",
+    "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&quality=85&auto=format&fit=max&s=34ed64d0d7c1e9945967a7b8850f562d"
+   },
+   {
+    "headline": "古巴外长批评特朗普美洲之盾会议是购买共谋",
+    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+    "summary": "古巴外长批评特朗普的美洲之盾会议，称其是在购买共谋。批评发表之际，美国打击古巴引发的外交争论仍在继续，哈瓦那与华盛顿的对立未见缓和。",
+    "pub": "Wed, 30 Dec 2026 22:27:55 GMT",
+    "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=a20e8b6c8d522b82daf84adf895b1b29"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "以色列总统谴责针对巴勒斯坦公民的袭击与种族主义",
+    "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
+    "summary": "以色列总统赫尔佐格谴责针对以色列巴勒斯坦公民的袭击，并对他们表示，对任何形式的种族主义零容忍。表态发生在巴勒斯坦公民遇袭之后。",
+    "pub": "Wed, 30 Dec 2026 23:29:19 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3579f73b3a-1798666743.jpg?resize=1920%2C1440"
+   },
+   {
+    "headline": "苏丹向联合国提交埃塞俄比亚无人机袭击的证据",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
+    "summary": "苏丹向联合国提交证据，指控来自埃塞俄比亚的无人机袭击。苏丹外长指责埃塞俄比亚允许其领土被用于发动袭击，苏丹方面已将材料递交联合国。",
+    "pub": "Wed, 30 Dec 2026 21:48:32 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798667268.jpg?resize=1920%2C1080&quality=80"
+   }
+  ]
+ }
+]
