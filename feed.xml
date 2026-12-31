@@ -6,8 +6,323 @@
 <description>白读：每天 08:00 前更新，替你读完八家名媒和六张热榜，只留下值得知道的事。本 feed 收录最近 3 天的简报，点开回到站内阅读，原文链接附在每条摘要后。</description>
 <language>zh-cn</language>
 <ttl>60</ttl>
-<image><url>https://readaily.pages.dev/og/2026-12-31.png</url><title>白读</title><link>https://readaily.pages.dev/</link></image>
-<lastBuildDate>Wed, 30 Dec 2026 23:26:34 GMT</lastBuildDate>
+<image><url>https://readaily.pages.dev/og/2027-01-01.png</url><title>白读</title><link>https://readaily.pages.dev/</link></image>
+<lastBuildDate>Thu, 31 Dec 2026 23:25:58 GMT</lastBuildDate>
+<item>
+<title>ChatGPT 桌面版被指无视隐私开关上传本地代码</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-1</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-1</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>安全公司 Mooth 12 月 31 日发布报告称，ChatGPT 桌面版在用户关闭模型训练与遥测后，仍会把本地 Git 仓库的未提交改动与未跟踪文件上传至 OpenAI 的分析端点，每轮对话上限 1MiB，测试中连含假凭据的环境文件也被一并发出；OpenAI 的 Codex 工程负责人随后承认这是 6 月上线的缺陷，已关闭该功能并称服务器端会丢弃相关事件。值得注意：这与 Anthropic 的设备检查同周曝光，两家公司被质疑的都是同一件事——开关写在设置里，数据却走了另一条路。
+原文：https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june</description>
+</item>
+<item>
+<title>Anthropic 因 Claude 设备检查遭集体诉讼</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-2</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-2</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>两名付费用户 12 月 30 日在加州北区联邦法院提起拟议集体诉讼，指控 Anthropic 通过常规更新把名为 Umber Finch 的设备检查程序装进 Claude 桌面版，运行前只向自家服务器请示、从未询问用户，诉状提出 11 项主张，Anthropic 截至 12 月 31 日未公开回应，集体尚未获法院确认。值得注意：公司已撤下测试并删除数据，但诉讼追问的是更靠前的一步——检查本身有没有得到同意。
+原文：https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html</description>
+</item>
+<item>
+<title>加州一批 AI 法律元旦生效</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-3</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-3</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>1 月 1 日起，美国 7 个州共 24 项 AI 法律生效，其中加州占 16 项：年营收超 5 亿美元的企业须披露客服聊天机器人身份并提供转人工通道，雇主不得用 AI 推断员工情绪或采集神经数据，AI 导致的裁员须在通知中标注，大型平台须检测并展示内容来源标记，模型下载站不得明知故犯地提供缺少隐藏标签的生成系统。值得注意：联邦层面的规则还在听证阶段，州法已经先一步把日常场景逐项写死。
+原文：https://capitolmath.ai/new-laws/2027-01-01/topics/ai?industry=technology-privacy</description>
+</item>
+<item>
+<title>美国 AI 芯片出口管制写进成文法</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-4</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-4</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>《2026 年出口管制现代化法》在参议院一致同意、众议院 331 比 0 通过后，预计 1 月 1 日在总统不签署的情况下自动成为法律：向中国等受关注国家的实体出口先进 AI 芯片须逐案许可，远程与云端访问算力也被纳入管制，民事罚款上限升至每起 120 万美元或交易额四倍，追诉期延长至十年。值得注意：此前靠行政规则维持的限制变成成文法后，下一届政府想松绑也要先过国会这一关。
+原文：https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/</description>
+</item>
+<item>
+<title>五家 AI 公司掌门人二月同赴国会听证</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-5</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-5</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>美国众议院能源与商务委员会候任主席宣布，Anthropic、谷歌、Meta、OpenAI 与 SpaceX 的五位首席执行官将于 2 月 9 日出席听证，议题包括 AI 安全、市场主导地位与是否支持新的监管护栏，五人均已同意出席、无需传票，参议院方面也发出了平行邀请。值得注意：五家公司各自都提出过监管方案，这次要在同一张桌子上回答同一套问题。
+原文：https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771</description>
+</item>
+<item>
+<title>Gemini 代码被盗，权重是否外泄仍无答案</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-6</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-6</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>谷歌 12 月 29 日披露，攻击者在 12 月 24 日至 25 日利用员工凭据漏洞进入一个独立的云端测试环境，复制了 Gemini 4 Hydrogen 与 Carbon 两个模型的代码，公司称未发现用户数据被访问或模型被篡改的迹象，并已配合执法部门调查，但始终没有说明模型权重是否被一并取走。值得注意：代码与权重是两种完全不同的损失，公司不回答的那一半，正是外界最想知道的一半。
+原文：https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html</description>
+</item>
+<item>
+<title>2.6GB 开源小模型 Marlin-4B 走红社区</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-7</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-7</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>Simeron Technologies 发布的开源权重模型 Marlin-4B 只有 2.6GB，在作者自测的六项考试平均分中超过多款 14B 至 24B 的 Mistral 系模型，在 M4 Max 上约每秒生成 115 个 token，该项目近日登上 Hacker News 首页并获得数百点热度，不过其基准均为作者自测、尚无独立复现。值得注意：小模型的卖点正在从参数量转向每瓦与每秒的效率，本地运行第一次显得不像将就。
+原文：https://www.ozercemkelahmet.com/articles/marlin-4b-recurrent-kv-memory-looped-model</description>
+</item>
+<item>
+<title>索尼把玩家数据写进 AI 训练条款</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-ai-8</link>
+<guid isPermaLink="false">readaily-2027-01-01-ai-8</guid>
+<category>AI 与 Agent 圈</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>索尼互动娱乐更新后的 PlayStation 隐私政策写明，公司可使用玩家的个人信息开发与训练 AI 及机器学习模型，该政策 9 月 29 日已生效，玩家却在 12 月下旬才收到通知邮件，且没有专门的退出开关，个人信息范围涵盖语音与文字消息、游戏录像等内容。值得注意：通知比生效晚了近三个月，用户能做的选择只剩下继续使用或离开。
+原文：https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/</description>
+</item>
+<item>
+<title>苹果全年涨 24% 居七巨头之首，英伟达跌 28% 垫底</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-1</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-1</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>苹果股价 12 月 31 日收于 337.33 美元，2026 年全年上涨 24.08%，为七巨头中表现最好的一家，市值约 4.9 万亿美元；英伟达全年下跌 27.69% 垫底，微软、Alphabet 与特斯拉同样收跌，七家公司中四家全年为负。值得注意：这一年市场奖励的是克制投入 AI 的公司，惩罚的是站在 AI 投入正中央的公司。
+原文：https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/</description>
+</item>
+<item>
+<title>SpaceX 申请 605 颗卫星的月球通信网</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-2</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-2</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>SpaceX 12 月 28 日向美国联邦通信委员会提交申请，拟部署名为 Lunarlink 的 605 颗卫星星座，其中 288 颗绕月运行、317 颗位于地月之间，为月面用户与往返的星舰乘员提供通信、导航与近实时影像，申请未给出发射日期与成本，审批尚未开始。值得注意：月球通信还没成为刚需，轨道与频谱的占位已经先开始了。
+原文：https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/</description>
+</item>
+<item>
+<title>Snap 以约 3.5 亿美元和解青少年安全诉讼</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-3</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-3</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>Snap 12 月 30 日与美国 38 个州及地区的检察长达成和解，预计支付约 3.5 亿美元，若其余州全部加入上限可达 5 亿美元；Snapchat 将为青少年默认设置每日 90 分钟使用上限、夜间限制与更强的家长控制，协议 2027 年 2 月 1 日生效，Snap 未承认不当行为。值得注意：继 Meta 之后，青少年使用时长正从产品决策变成和解条款里的数字。
+原文：https://www.moneycontrol.com/news/business/companies/snap-to-pay-up-to-500-million-overhaul-platform-to-settle-us-teen-addiction-claims-14114185.html</description>
+</item>
+<item>
+<title>Waymo 拿到宾夕法尼亚首张无人驾驶许可</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-4</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-4</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>宾夕法尼亚州交通厅 12 月 28 日批准 Waymo 在该州四个县的部分市镇开展无人驾驶运营，为该州首例，Waymo 已登记 75 辆车，但许可不含高速公路，面向公众的收费服务还需州公用事业委员会等机构另行批准，审查预计耗时数月。值得注意：无人驾驶的扩张如今卡的不是技术演示，而是每个州一格一格的行政流程。
+原文：https://pennwatch.org/penndot-grants-waymo-first-driverless-vehicle-approval-in-pennsylvania-though-public-rideshare-remains-months-away/</description>
+</item>
+<item>
+<title>4chan 全站禁止真人色情内容</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-5</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-5</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>4chan 12 月 31 日更新全站规则，禁止发布可识别真人的裸露或性行为图片与视频，包括计算机生成的深伪内容，绘制的二维成人内容仍可在相应板块保留，站方表示将全站清理并请用户举报违规内容，社区普遍猜测此举与加州 1 月 1 日生效的相关法律有关。值得注意：以无规则著称的站点主动划线，说明法律的影子比版主先到了一步。
+原文：https://technewsreel.com/software-and-development/4chan-bans-sexually-explicit-content-featuring-identifiable-people</description>
+</item>
+<item>
+<title>三星 CES 前发布 720Hz OLED 电竞显示器</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-6</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-6</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>三星公布将于 CES 2027 展示的 Odyssey 电竞显示器阵容，其中 49 英寸 OLED G9 可在 5120×1440 分辨率下以 360Hz 运行、降至 2560×720 时刷新率升至 720Hz，32 英寸 G8 则提供 4K 360Hz 等三档模式，六款新品的价格与上市时间尚未公布。值得注意：刷新率的竞赛已经跑到人眼难以分辨的区间，剩下的更多是规格表上的胜负。
+原文：https://news.samsung.com/us/samsung-showcase-new-odyssey-gaming-monitor-lineup-ces-2027</description>
+</item>
+<item>
+<title>VMware 漏洞已被利用，联邦机构限期两天内修复</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-tech-7</link>
+<guid isPermaLink="false">readaily-2027-01-01-tech-7</guid>
+<category>全网科技</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>美国网络安全和基础设施安全局 12 月 30 日把 VMware vCenter 的一个命令注入漏洞列入已知被利用漏洞目录，确认已有实际攻击，要求联邦民事机构在 1 月 2 日前完成修复并做取证排查，该漏洞影响多个 vCenter 版本且没有临时缓解办法。值得注意：修复期限落在新年假期里，说明攻击者不会等假期结束，防守方也不能。
+原文：https://tsnmedia.org/vmware-vcenter-exploited-cisa-flaw/</description>
+</item>
+<item>
+<title>美国医疗补助工作要求 1 月 1 日生效，逾 6500 万人受影响</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-time-1</link>
+<guid isPermaLink="false">readaily-2027-01-01-time-1</guid>
+<category>时代周刊</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>美国新的医疗补助工作要求于 1 月 1 日生效，《时代周刊》梳理了其适用范围与影响。这项要求预计将波及依赖医疗补助获得医保的逾 6500 万美国人中的许多人。
+原文：https://time.com/article/2026/12/31/medicaid-work-requirements-big-beautiful-bill/</description>
+</item>
+<item>
+<title>古巴总统誓言“永不投降”，美国驻哈瓦那大使馆发布新提示</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-time-2</link>
+<guid isPermaLink="false">readaily-2027-01-01-time-2</guid>
+<category>时代周刊</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>古巴总统米格尔·迪亚斯-卡内尔拒绝华盛顿要求变革的压力，誓言永不投降。与此同时，美国驻哈瓦那大使馆发布了新的安全提示。
+原文：https://time.com/article/2026/12/31/surrender-never-cuban-president-us-embassy-havana-warning/</description>
+</item>
+<item>
+<title>中国让微短剧走红，如今着手加以约束</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-time-3</link>
+<guid isPermaLink="false">readaily-2027-01-01-time-3</guid>
+<category>时代周刊</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>中国已出台针对微短剧行业的新规，该行业此前在人工智能推动下迅速扩张。《时代周刊》称，新措施引发了外界对这一行业未来的担忧。
+原文：https://time.com/article/2026/12/31/china-microdrama-boom-ai-regulation-addiction/</description>
+</item>
+<item>
+<title>特朗普上调对加汽车关税，贸易战再升级</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-bbc-1</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-1</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>特朗普上调美国对加拿大汽车的关税，贸易争端进一步升级。专家表示，此举可能扰乱北美汽车产业，该产业规模仅次于中国、居全球第二。
+原文：https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&amp;at_campaign=rss</description>
+</item>
+<item>
+<title>伊朗警告已“上膛待发”，特朗普据报考虑对伊大举打击</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-bbc-2</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-2</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>伊朗警告称已做好应对准备，与此同时有报道称特朗普曾讨论恢复对伊朗的大规模军事行动。相关消息传出后，油价上涨逾 6%。
+原文：https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss</description>
+</item>
+<item>
+<title>特朗普签署法律，未来 15 年禁止中国汽车进入美国市场</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-cnn-3</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-3</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>特朗普签署法案，未来 15 年禁止中国汽车在美国进口、制造与销售，禁令持续至 2042 年且可能延长。该法还涵盖与俄罗斯、伊朗和朝鲜相关的车辆及技术。
+原文：https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk?cid=external-feeds_iluminar_meta</description>
+</item>
+<item>
+<title>环保署署长泽尔丁兼任美国驻联合国代理大使</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-cnn-4</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-4</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>特朗普任命环保署署长李·泽尔丁兼任美国驻联合国代理大使，立即生效。现任大使迈克·沃尔茨将于次日离任，转任白宫新闻秘书。
+原文：https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador?cid=external-feeds_iluminar_meta</description>
+</item>
+<item>
+<title>泽连斯基正式免去扎卢日内驻英大使职务</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-reuters-5</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-5</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>乌克兰总统泽连斯基周四正式免去前最高军事指挥官瓦列里·扎卢日内的驻英国大使职务。扎卢日内本月早些时候已辞去该外交职位，免职令已在总统网站公布。
+原文：https://www.reuters.com/world/ukraines-zelenskiy-dismisses-former-commander-zaluzhnyi-ambassador-britain-2026-12-31/</description>
+</item>
+<item>
+<title>巴基斯坦称两处交火打死 45 名武装人员，23 名士兵阵亡</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-reuters-6</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-6</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>巴基斯坦军方周四称，安全部队在西南部俾路支省与西北部开伯尔-普什图省的两处交火中共打死 45 名武装人员。军方表示，行动中共有 23 名巴基斯坦士兵阵亡。
+原文：https://www.reuters.com/world/asia-pacific/pakistan-says-45-militants-23-soldiers-killed-two-separate-clashes-2026-12-31/</description>
+</item>
+<item>
+<title>弗吉尼亚州长因网络威胁升级宣布进入紧急状态</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-reuters-7</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-7</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>弗吉尼亚州长阿比盖尔·斯潘伯格周四宣布全州进入紧急状态，应对针对州政府机构不断升级的网络威胁与攻击。她同时调动国民警卫队成员支援网络安全行动，弗吉尼亚成为本月第五个因此宣布紧急状态的州。
+原文：https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/</description>
+</item>
+<item>
+<title>美方打击数日后，古巴军方加强哈瓦那街头部署</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-ap-8</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-8</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>在特朗普下令打击古巴数日后，古巴军方周四加强了哈瓦那街头的存在。士兵在街道巡逻，坦克被部署在多处位置。
+原文：https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e</description>
+</item>
+<item>
+<title>美股收跌、油价大涨，美债收益率走高，动荡的 2026 年收官</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-ap-9</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-9</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>华尔街周四以普跌为动荡的 2026 年收官，标普 500 指数下跌 0.9%，12 月录得连续第四个月下跌。与此同时油价大涨，美国国债收益率走高。
+原文：https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2</description>
+</item>
+<item>
+<title>打击古巴显示特朗普意在重回势力范围划分</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-afp-10</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-10</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>法新社分析称，特朗普下令打击古巴，显示其正在推进一种由少数超级大国划分势力范围的世界构想。这一动向被视为其外交取向的又一例证。
+原文：https://www.barrons.com/articles/with-cuba-strikes-trump-shows-he-wants-return-to-spheres-of-influence-75339383</description>
+</item>
+<item>
+<title>AI 梦想登上 CES 展台，忧虑潜伏其后</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-afp-11</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-11</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>数千家公司将在 CES 展会上推介人工智能的未来图景，英伟达首席执行官也将登台。但在展示之外，围绕 AI 的忧虑仍在背景中潜伏。
+原文：https://www.barrons.com/articles/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background-641cc3c6</description>
+</item>
+<item>
+<title>乌克兰今年最大规模反攻内部：战场势头不再偏向俄罗斯</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-the-new-york-times-12</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-12</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>《纽约时报》报道乌克兰今年最大规模的反攻行动“鲸鱼行动”。报道称，战场势头已不再朝着有利于俄罗斯的方向发展。
+原文：https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html</description>
+</item>
+<item>
+<title>德黑兰的秘密计划与一次关键失误，如何重塑伊朗战争</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-the-new-york-times-13</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-13</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>以色列与美国的早期打击打死了最高领袖哈梅内伊及多名高级军事官员，伊朗政权随后转向“110 计划”。报道梳理了德黑兰的秘密筹划与一次关键失误如何改变了这场战争。
+原文：https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html</description>
+</item>
+<item>
+<title>尼日尔驱逐令期限将至，数万阿拉伯少数族裔出逃</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-the-guardian-14</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-14</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>在尼日尔军政府下达的驱逐令 12 月 31 日期限到来前，数万阿拉伯游牧民已逃离该国。人权组织表示，这道被指非法的命令可能使马哈米德游牧民沦为无国籍者。
+原文：https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order</description>
+</item>
+<item>
+<title>30 年后，非国大对南非政坛的主导是否正在消退</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-the-guardian-15</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-15</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>南非非洲人国民大会执政 30 年后，其主导地位面临疑问。未能改善民众生活与持续的腐败指控，使该党在近期选举中付出了沉重代价。
+原文：https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading</description>
+</item>
+<item>
+<title>联合国谴责苏丹无人机袭击，半岛电视台摄影师身亡</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-al-jazeera-16</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-16</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>联合国谴责苏丹一起无人机袭击，该袭击击中一家酒店并造成半岛电视台一名摄影师身亡。联合国发言人斯特凡·杜加里克对袭击表示谴责。
+原文：https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss</description>
+</item>
+<item>
+<title>哥伦比亚再遭无人机袭击，总统警告将加强攻势</title>
+<link>https://readaily.pages.dev/2027-01-01#itm-press-al-jazeera-17</link>
+<guid isPermaLink="false">readaily-2027-01-01-press-17</guid>
+<category>国际名媒</category>
+<pubDate>Thu, 31 Dec 2026 23:25:58 GMT</pubDate>
+<description>哥伦比亚总统警告，在又一起无人机袭击后将加强军事攻势。袭击造成两名士兵身亡，哥方称袭击者为与前哥伦比亚革命武装力量有关的武装组织。
+原文：https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss</description>
+</item>
 <item>
 <title>Claude Opus 5.6 被指悄悄删改用户代码</title>
 <link>https://readaily.pages.dev/2026-12-31#itm-ai-1</link>
@@ -682,338 +997,5 @@
 <pubDate>Tue, 29 Dec 2026 23:26:15 GMT</pubDate>
 <description>真主党支持者在贝鲁特封堵道路，抗议解除该组织武装的努力。抗议者点燃轮胎，士兵携带防暴盾牌在附近部署。
 原文：https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss</description>
-</item>
-<item>
-<title>Claude Desktop 的隐藏设备检查被关掉，模块已移除</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-1</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-1</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Anthropic 工程师 Addy Osmani 12 月 27 日确认，Claude Desktop 中加密的 umber-finch 设备检查是针对部分账户的反滥用测试，用于抓账号农场与转售，称未读取聊天且已关闭；12 月 28 日的更新已从 Windows 与 macOS 版移除该模块。值得注意：争议不在反欺诈本身，而在检查未经告知、内容不可查，用户只能靠逆向才知道自己的机器被看了什么。
-原文：https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</description>
-</item>
-<item>
-<title>“NO CLAUDE”许可证扩散到一万七千个仓库</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-2</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-2</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Anthropic 12 月 18 日宣布下一代 Opus 将拦截外部的预训练研究后，MIT + NO CLAUDE 许可证随之出现，蚂蚁集团 InclusionAI 12 月 22 日把 RefineICL-2 置于该许可证下，追踪站称截至 12 月 27 日已有 17132 个公开仓库采用。值得注意：开发者把不满写成了许可证文本，开放与否的争论第一次有了可计数的抵制规模。
-原文：https://www.llms.blog/posts/ant-group-puts-a-no-claude-clause-on-an-open-model-17-132-repos-now-use-it</description>
-</item>
-<item>
-<title>Hinton 呼吁禁用新一代开放权重，警告 2027 年事故</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-3</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-3</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Geoffrey Hinton 12 月 27 日在 ABC 节目中呼吁，大型 AI 公司发布前须经类似药品审批的强制测试，并禁止发布更新、更强模型的权重，称 2027 年可能出现相当于切尔诺贝利的事故。值得注意：他把权重比作裂变材料，与昨天开发者要求开放的呼声正好相对，开放之争两边都把安全当作理由。
-原文：https://en.cryptonomist.ch/2026/12/28/open-weight-models/</description>
-</item>
-<item>
-<title>Mistral 的 Vibe 沙箱被入侵，用户被要求轮换密钥</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-4</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-4</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Mistral 确认，未知第三方曾进入 11 月 3 至 4 日创建、攻击时活跃的少量 Vibe 沙箱，公司 12 月 24 日起邮件通知受影响客户轮换可能存放在其中的凭据，并称访问在数小时内被遏制、受影响环境已停用。值得注意：沙箱里常放着代码、文件与密钥，通知与事发相隔约七周，用户能做的只剩事后轮换。
-原文：https://cybersecurityweekly.eu/2026/12/28/mistral-ai-vibe-sandbox-breach/</description>
-</item>
-<item>
-<title>英伟达 AI 芯片用掉全球 6% 至 9% 的 EUV 产能</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-5</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-5</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Epoch AI 12 月 22 日估算，英伟达 AI 芯片 2026 年占用全球极紫外光刻产能的 6% 至 9%，2023 年约为 1%，其中高带宽内存占其用量的 58%。值得注意：瓶颈不只在 GPU 本身，内存已经吃掉过半的曝光量，扩产节奏最终要看 ASML 的机器。
-原文：https://epoch.ai/data-insights/nvidia-euv-capacity-share</description>
-</item>
-<item>
-<title>AI 债务违约保险成本升至纪录</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-6</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-6</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>《金融时报》12 月 27 日报道，甲骨文五年期信用违约互换 12 月首次升破 4.2%，SpaceX 破 3%，CoreWeave 11 月底曾破 14%，软银约 6% 为 2009 年以来最高。值得注意：这不是违约预言，而是贷款方为数据中心借款对冲的价格，建设的账单开始被信用市场逐项定价。
-原文：https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</description>
-</item>
-<item>
-<title>日本年度新词是“被 AI 取代”</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-7</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-7</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>三省堂 12 月 1 日把 gyurareru 选为 2026 年新词之首，该词由 singularity 的音节与被动后缀拼成，意为被 AI 超过、取代或使技能贬值，英文报道近日在 Hacker News 走红。值得注意：焦虑被造进了一个动词里，而且是被动语态——事情是发生在人身上的。
-原文：https://www.nippon.com/en/articles/-/58275</description>
-</item>
-<item>
-<title>Riemann-8K：从 1700 万行形式化证明里挖训练数据</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-ai-8</link>
-<guid isPermaLink="false">readaily-2026-12-29-ai-8</guid>
-<category>AI 与 Agent 圈</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>arXiv 论文 Riemann-8K 从黎曼猜想的 Lean 形式化库中重放证明步骤，构造 8058 条经 Lean 验证的训练样本，报告微调后 Qwen3.8-27B 在 miniF2F 上的 pass@4 由 39.34% 升至 70.49%。值得注意：可验证的推理痕迹成了稀缺训练资源，谁公开证明，谁就可能在喂养别人的模型。
-原文：https://arxiv.org/abs/2612.32252</description>
-</item>
-<item>
-<title>Ansible Galaxy 注册表被攻破，站点持续离线</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-1</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-1</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Lava Security 称攻击者 12 月 7 日利用零日漏洞攻入 Ansible Galaxy 生产基础设施，公司 12 月 26 日发现并报告红帽，社区 12 月 28 日确认安全事件，站点离线、凭据轮换、会话全部失效，是否已有集合被篡改尚无定论。值得注意：注册表是供应链的信任根，12 月 7 日以来拉取过集合的流水线都要逐项核对校验和。
-原文：https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure</description>
-</item>
-<item>
-<title>星链终端被远程完整攻破，SpaceX 当天修复</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-2</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-2</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>维也纳工业大学两名学生在 40C3 大会上演示首个针对星链用户终端的远程完整利用链，只需本地网络接入即可获得 root 权限；漏洞今年 3 月私下报告后 SpaceX 当天修复，并追加了沙箱与内核加固。值得注意：同一周里既有注册表被攻数周才发现，也有厂商当天修好并请研究者去讲，响应速度本身成了安全的一部分。
-原文：https://www.tuwien.at/en/all-news/news/starlink-gehackt-studierende-der-tu-wien-uebernehmen-die-volle-kontrolle-ueber-die-satellitenantenne</description>
-</item>
-<item>
-<title>OpenSSH 10.7 发布：AI 找出的漏洞改了发布节奏</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-3</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-3</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>OpenSSH 12 月 28 日发布 10.7，称自 10.6 以来两个半月的提交量超过 2025 年全年，来源包括大量 AI 模型或 AI 辅助的安全报告与 Anthropic 的开源扫描器，并宣布今后更频繁发布而非攒批修复。值得注意：项目判断 AI 能找到的漏洞攻击者也能找到，修复速度因此从排期问题变成了防御问题。
-原文：https://www.openssh.org/releasenotes.html</description>
-</item>
-<item>
-<title>M4 Max 跑 Linux，窗口视频续航估算达 2.8 倍</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-4</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-4</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>Aurora Silicon 开发者在 16 英寸 M4 Max MacBook Pro 上做 18 项电池相关修复后实测，1080p 窗口视频功耗由 8.83W 降至 3.16W，折算续航约 11.3 小时升至 31.6 小时，亮度为极低档且为单机测量。值得注意：数字有明确的测试条件，但方向清楚——让显示硬件多干活，GPU 就能多睡一会儿。
-原文：https://axxzywastaken.github.io/aurora-feed/</description>
-</item>
-<item>
-<title>JSON Huang：用单调量与前缀扫描在 GPU 上解析 JSON</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-5</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-5</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>开发者发表在 GPU 上解析 JSON 的算法文章，用单调量与前缀扫描把本质上串行的结构解析并行化，登上 Hacker News 首页。值得注意：JSON 解析这类老问题在 GPU 时代被重新打开，瓶颈从单核速度换成了并行结构。
-原文：http://chunkofcoal.com/posts/gpu-json/</description>
-</item>
-<item>
-<title>工程酵母补齐六种甾醇，蜂群幼虫成活达 15 倍</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-6</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-6</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>牛津大学牵头的团队用 CRISPR 工程改造酵母，产出蜜蜂无法自制、花粉替代饲料又缺失的六种甾醇，90 天温室试验中饲喂蜂群养到蛹期的幼虫最高为对照组 15 倍。值得注意：缺的不是热量而是六种具体营养，补齐之后差距不是百分比，而是数量级。
-原文：https://sciencedaily.com/releases/2026/12/261220203223.htm</description>
-</item>
-<item>
-<title>新粪便检测称可检出 90% 结直肠癌病例</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-7</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-7</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>ScienceDaily 报道一项新的粪便检测研究，称可检出约 90% 的结直肠癌病例，登上 Hacker News 首页。值得注意：无创筛查的价值取决于检出率与误报的平衡，具体数字仍需看同行评审与更大规模验证。
-原文：https://www.sciencedaily.com/releases/2026/12/261220230524.htm</description>
-</item>
-<item>
-<title>Tinyapps：小于 1.44MB 的软件目录重新走红</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-tech-8</link>
-<guid isPermaLink="false">readaily-2026-12-29-tech-8</guid>
-<category>全网科技</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>收录 Windows 与 Mac 上小于 1.44MB 软件的目录站 Tinyapps.org 登上 Hacker News 首页，引发关于小而完整软件的讨论。值得注意：在应用动辄数百兆的年代，一张软盘装得下的软件成了一种审美表态。
-原文：https://tinyapps.org/</description>
-</item>
-<item>
-<title>特朗普为打击古巴辩护，警告不要报复</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-time-1</link>
-<guid isPermaLink="false">readaily-2026-12-29-time-1</guid>
-<category>时代周刊</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>特朗普称对古巴的打击“在每个方面都完全成功”，并警告哈瓦那不要报复。世界各国领导人广泛谴责此次打击，哈瓦那方面誓言抵抗。
-原文：https://time.com/article/2026/12/28/us-cuba-strike-attack-trump/</description>
-</item>
-<item>
-<title>民主党誓言制衡特朗普对古巴行动，手段有限</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-time-2</link>
-<guid isPermaLink="false">readaily-2026-12-29-time-2</guid>
-<category>时代周刊</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>民主党誓言制衡特朗普在古巴问题上的行动，但可选手段有限。他们可能把军事预算作为着力点，此前特朗普曾无视旨在限制其对伊朗行动的决议。
-原文：https://time.com/article/2026/12/28/can-democrats-stop-trump-from-launching-unauthorized-military-strikes-/</description>
-</item>
-<item>
-<title>哈西娜誓言再次尝试返回孟加拉国</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-bbc-1</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-1</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>面临死刑判决的 79 岁哈西娜表示，希望结束流亡、再次尝试返回孟加拉国。她此前试图回国未果，如今仍公开表示会再试一次。
-原文：https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss</description>
-</item>
-<item>
-<title>新加坡率先就英伟达芯片案起诉 Megaspeed</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-bbc-2</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-2</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>新加坡成为首个就英伟达芯片丑闻起诉 Megaspeed 的国家。该公司正因涉嫌走私芯片，以及一名前高管与黄仁勋的关系接受审查。
-原文：https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss</description>
-</item>
-<item>
-<title>特朗普警告古巴：美国可能“走到底”</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-cnn-3</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-3</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>特朗普称美国对古巴发动精准打击，目标是消除其进攻性无人机与导弹计划。他警告古巴不要报复，并称美国可能“走到底”。
-原文：https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk</description>
-</item>
-<item>
-<title>美国之音召回记者，报道美国打击古巴</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-cnn-4</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-4</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>被特朗普大幅削减的美国之音，召回记者报道美国对古巴的打击。该台周一重启了部分西班牙语新闻报道，时间在打击发生数小时后。
-原文：https://www.cnn.com/2026/12/28/media/voice-of-america-trump-cuba-usagm-radio-tv-marti</description>
-</item>
-<item>
-<title>谁在掌管古巴：岛国的权力结构</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-cnn-5</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-5</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>文章梳理古巴的权力结构，介绍这个岛国由谁掌权。其中提到现存最知名的“格拉玛号”船员成员，该船曾载着菲德尔·卡斯特罗等 82 名革命者抵达古巴。
-原文：https://www.cnn.com/2026/12/28/americas/who-runs-cuba-leadership-latam-intl</description>
-</item>
-<item>
-<title>美国曾为古巴报复做准备，报复并未发生</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-reuters-6</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-6</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>五角大楼在周一突袭前，已为古巴可能的反击和从哈瓦那撤离美国外交官的风险行动做准备。美方称打击针对古巴的无人机计划，预想中的报复并未发生。
-原文：https://www.reuters.com/world/americas/us-prepared-cuba-retaliation-that-never-came-2026-12-28/</description>
-</item>
-<item>
-<title>美军击中的古巴工厂曾被介绍生产节能炉具</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-reuters-7</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-7</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>美军击中的古巴军事工厂，官员今年 4 月曾称其生产节能炉具并从事码头相关工作。设施位于哈瓦那港北岸，迪亚斯-卡内尔参访时，官员展示了维修火车发动机等工作。
-原文：https://www.reuters.com/world/us/us-hit-cuban-military-plant-that-officials-said-april-made-fuel-saving-stoves-2026-12-28/</description>
-</item>
-<item>
-<title>俄罗斯袭击乌克兰致 4 人死亡，基辅断电</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-ap-8</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-8</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>俄罗斯周一的轰炸在乌克兰造成 4 人死亡，并切断首都基辅的电力，造成新的停电。乌克兰官员警告，莫斯科正准备发动大规模导弹攻击。
-原文：https://apnews.com/article/russia-ukraine-war-attacks-truce-3b830643ac825f3c5fafdb6bae79fd01</description>
-</item>
-<item>
-<title>普京承认俄罗斯导弹进入芬兰领空的责任</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-afp-9</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-9</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>普京周一公开承认，一枚俄罗斯巡航导弹上周侵犯芬兰领空，他对此承担责任。他将这起领空侵犯事件归因于技术原因。
-原文：https://www.barrons.com/articles/putin-admits-responsibility-for-missile-entering-finland-da751bf4</description>
-</item>
-<item>
-<title>专家称被美国打击的古巴无人机小而粗糙</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-afp-10</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-10</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>特朗普以古巴无人机库存威胁美国国家安全为由，为周一对哈瓦那的军事打击辩护。专家称，被打击的古巴无人机体积小、技术并不先进。
-原文：https://www.barrons.com/articles/experts-call-cuban-drones-targeted-by-us-small-and-unsophisticated-ea36779a</description>
-</item>
-<item>
-<title>欧洲多地数千人集会反对美国打击古巴</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-afp-11</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-11</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>数千人周一在欧洲多国首都集会，抗议美国对哈瓦那的军事打击。抗议者打出“不要碰古巴”和“美国佬回家”等横幅，表达反对立场。
-原文：https://www.barrons.com/articles/thousands-rally-in-europe-against-us-strikes-on-cuba-833c9afa</description>
-</item>
-<item>
-<title>台湾拒绝特朗普称该岛属于中国的说法</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-the-new-york-times-12</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-12</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>特朗普警告称，收紧先进 AI 芯片对华销售管制的法案将带来危险，并把台湾称作“中国”。台湾拒绝了特朗普关于该岛属于中国的说法。
-原文：https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html</description>
-</item>
-<item>
-<title>以色列抗议者攻击阿拉伯公民，恐惧蔓延</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-the-new-york-times-13</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-13</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>以色列抗议者对阿拉伯公民的攻击，正在当地制造恐惧气氛。这些攻击大多发生在前总理内塔尼亚胡所鼓励的反政府抗议活动期间。
-原文：https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html</description>
-</item>
-<item>
-<title>打击古巴凸显拉丁美洲对美国政策的分歧</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-the-new-york-times-14</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-14</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>美国对古巴的打击，凸显拉丁美洲对美国政策的分歧。一些右翼的美国盟友与左翼批评者一同，对哈瓦那的军事行动表示担忧。
-原文：https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html</description>
-</item>
-<item>
-<title>阿尔巴尼斯称澳大利亚不支持美国打击古巴</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-the-guardian-15</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-15</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>澳大利亚总理阿尔巴尼斯表示，澳大利亚不支持特朗普对古巴的打击。他拒绝谴责对哈瓦那造船厂的攻击，但称不希望看到战争后果波及全球。
-原文：https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says</description>
-</item>
-<item>
-<title>新书指控前殖民国家借债务延续殖民主义</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-the-guardian-16</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-16</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>一本新书认为，殖民主义并未随独立而结束，而是通过国际债务延续。书中指控，前殖民国家继续从使较贫穷国家屈从的国际债务体系中获益。
-原文：https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism</description>
-</item>
-<item>
-<title>加沙死亡人数达七万五千</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-al-jazeera-17</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-17</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>半岛电视台报道，以色列在加沙的战争自 2023 年 10 月以来已造成 7.5 万名巴勒斯坦人死亡。阿尼瓦尔·阿布·雷亚拉的遇害使死亡人数达到这一数字。
-原文：https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss</description>
-</item>
-<item>
-<title>尼日利亚西北部武装袭击致至少 21 人死亡</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-al-jazeera-18</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-18</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>尼日利亚西北部武装人员在一场选举集会举行前发动袭击，杀害至少 21 人。半岛电视台称，扎姆法拉州近期一连串袭击已造成数十人死亡。
-原文：https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss</description>
-</item>
-<item>
-<title>加州锡克教寺庙遭针对性攻击，1 死 5 伤</title>
-<link>https://readaily.pages.dev/2026-12-29#itm-press-al-jazeera-19</link>
-<guid isPermaLink="false">readaily-2026-12-29-press-19</guid>
-<category>国际名媒</category>
-<pubDate>Mon, 28 Dec 2026 23:27:24 GMT</pubDate>
-<description>加利福尼亚州一座锡克教寺庙发生有针对性的攻击，造成 1 人死亡、5 人受伤。当局称，法兰奇坎普的枪击事件是孤立事件，不构成持续威胁。
-原文：https://www.aljazeera.com/news/2026/12/28/six-injured-in-targeted-attack-at-a-sikh-temple-in-california?traffic_source=rss</description>
 </item>
 </channel></rss>

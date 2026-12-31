@@ -1,0 +1,194 @@
+{
+ "ai": {
+  "dek": "ChatGPT 被指无视隐私开关上传代码，Anthropic 遭集体诉讼，加州 AI 法与芯片管制同日生效。世界线：欧洲 2027 迎来选举超级周期。",
+  "items": [
+   {
+    "headline": "ChatGPT 桌面版被指无视隐私开关上传本地代码",
+    "heat": "12 月 31 日报告发布，OpenAI 当天承认缺陷",
+    "source": "Mooth",
+    "summary": "安全公司 Mooth 12 月 31 日发布报告称，ChatGPT 桌面版在用户关闭模型训练与遥测后，仍会把本地 Git 仓库的未提交改动与未跟踪文件上传至 OpenAI 的分析端点，每轮对话上限 1MiB，测试中连含假凭据的环境文件也被一并发出；OpenAI 的 Codex 工程负责人随后承认这是 6 月上线的缺陷，已关闭该功能并称服务器端会丢弃相关事件。值得注意：这与 Anthropic 的设备检查同周曝光，两家公司被质疑的都是同一件事——开关写在设置里，数据却走了另一条路。",
+    "url": "https://www.llms.blog/posts/openais-codex-app-sent-opted-out-code-to-its-servers-since-june",
+    "why": "关掉的开关没有关住数据"
+   },
+   {
+    "headline": "Anthropic 因 Claude 设备检查遭集体诉讼",
+    "heat": "12 月 30 日立案，诉状 56 页",
+    "source": "Notebookcheck",
+    "summary": "两名付费用户 12 月 30 日在加州北区联邦法院提起拟议集体诉讼，指控 Anthropic 通过常规更新把名为 Umber Finch 的设备检查程序装进 Claude 桌面版，运行前只向自家服务器请示、从未询问用户，诉状提出 11 项主张，Anthropic 截至 12 月 31 日未公开回应，集体尚未获法院确认。值得注意：公司已撤下测试并删除数据，但诉讼追问的是更靠前的一步——检查本身有没有得到同意。",
+    "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+    "why": "撤下之后，同意问题进了法庭",
+    "update": true
+   },
+   {
+    "headline": "加州一批 AI 法律元旦生效",
+    "heat": "1 月 1 日 7 州 24 项 AI 法律生效，加州占 16 项",
+    "source": "CapitolMath",
+    "summary": "1 月 1 日起，美国 7 个州共 24 项 AI 法律生效，其中加州占 16 项：年营收超 5 亿美元的企业须披露客服聊天机器人身份并提供转人工通道，雇主不得用 AI 推断员工情绪或采集神经数据，AI 导致的裁员须在通知中标注，大型平台须检测并展示内容来源标记，模型下载站不得明知故犯地提供缺少隐藏标签的生成系统。值得注意：联邦层面的规则还在听证阶段，州法已经先一步把日常场景逐项写死。",
+    "url": "https://capitolmath.ai/new-laws/2027-01-01/topics/ai?industry=technology-privacy"
+   },
+   {
+    "headline": "美国 AI 芯片出口管制写进成文法",
+    "heat": "众议院 331 比 0 通过，1 月 1 日成法",
+    "source": "Troutman Pepper Locke",
+    "summary": "《2026 年出口管制现代化法》在参议院一致同意、众议院 331 比 0 通过后，预计 1 月 1 日在总统不签署的情况下自动成为法律：向中国等受关注国家的实体出口先进 AI 芯片须逐案许可，远程与云端访问算力也被纳入管制，民事罚款上限升至每起 120 万美元或交易额四倍，追诉期延长至十年。值得注意：此前靠行政规则维持的限制变成成文法后，下一届政府想松绑也要先过国会这一关。",
+    "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
+   },
+   {
+    "headline": "五家 AI 公司掌门人二月同赴国会听证",
+    "heat": "12 月 29 日宣布，新一届国会首场科技听证",
+    "source": "Channel News Asia",
+    "summary": "美国众议院能源与商务委员会候任主席宣布，Anthropic、谷歌、Meta、OpenAI 与 SpaceX 的五位首席执行官将于 2 月 9 日出席听证，议题包括 AI 安全、市场主导地位与是否支持新的监管护栏，五人均已同意出席、无需传票，参议院方面也发出了平行邀请。值得注意：五家公司各自都提出过监管方案，这次要在同一张桌子上回答同一套问题。",
+    "url": "https://www.channelnewsasia.com/business/musk-altman-among-ai-bosses-face-us-congress-democrats-seek-regulation-6741771"
+   },
+   {
+    "headline": "Gemini 代码被盗，权重是否外泄仍无答案",
+    "heat": "圣诞期间入侵，12 月 29 日披露并提交 SEC 文件",
+    "source": "The Hacker News",
+    "summary": "谷歌 12 月 29 日披露，攻击者在 12 月 24 日至 25 日利用员工凭据漏洞进入一个独立的云端测试环境，复制了 Gemini 4 Hydrogen 与 Carbon 两个模型的代码，公司称未发现用户数据被访问或模型被篡改的迹象，并已配合执法部门调查，但始终没有说明模型权重是否被一并取走。值得注意：代码与权重是两种完全不同的损失，公司不回答的那一半，正是外界最想知道的一半。",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   },
+   {
+    "headline": "2.6GB 开源小模型 Marlin-4B 走红社区",
+    "heat": "Hacker News 近 600 分，仓库数百星",
+    "source": "GitHub",
+    "summary": "Simeron Technologies 发布的开源权重模型 Marlin-4B 只有 2.6GB，在作者自测的六项考试平均分中超过多款 14B 至 24B 的 Mistral 系模型，在 M4 Max 上约每秒生成 115 个 token，该项目近日登上 Hacker News 首页并获得数百点热度，不过其基准均为作者自测、尚无独立复现。值得注意：小模型的卖点正在从参数量转向每瓦与每秒的效率，本地运行第一次显得不像将就。",
+    "url": "https://www.ozercemkelahmet.com/articles/marlin-4b-recurrent-kv-memory-looped-model"
+   },
+   {
+    "headline": "索尼把玩家数据写进 AI 训练条款",
+    "heat": "Hacker News 726 分，12 月 28 日报道",
+    "source": "Polygon",
+    "summary": "索尼互动娱乐更新后的 PlayStation 隐私政策写明，公司可使用玩家的个人信息开发与训练 AI 及机器学习模型，该政策 9 月 29 日已生效，玩家却在 12 月下旬才收到通知邮件，且没有专门的退出开关，个人信息范围涵盖语音与文字消息、游戏录像等内容。值得注意：通知比生效晚了近三个月，用户能做的选择只剩下继续使用或离开。",
+    "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/"
+   }
+  ],
+  "overview": "2027 年开年，AI 圈的主线不是新模型，而是边界：ChatGPT 桌面版被指无视隐私开关上传本地代码，Anthropic 的设备检查走进法庭，加州一批 AI 法律与美国芯片出口管制同日生效，五家公司掌门人二月还要同坐国会听证席。另一边，Gemini 代码被盗的余波未平，一个 2.6GB 的开源小模型在社区走红，索尼则把玩家数据写进了训练条款。",
+  "section_intro": "两家头部公司同周被追问同一件事：用户关掉的开关，到底算不算数。与此同时，法律与国会把划界的笔从公司手里接了过去。",
+  "section_title": "开关关了，数据还在走",
+  "title": "新年第一天，先划边界"
+ },
+ "editor_note": "新年第一课：开关要算数，规则要落地。",
+ "tech": {
+  "items": [
+   {
+    "headline": "苹果全年涨 24% 居七巨头之首，英伟达跌 28% 垫底",
+    "heat": "12 月 31 日收官，七巨头四家全年收跌",
+    "source": "9to5Mac",
+    "summary": "苹果股价 12 月 31 日收于 337.33 美元，2026 年全年上涨 24.08%，为七巨头中表现最好的一家，市值约 4.9 万亿美元；英伟达全年下跌 27.69% 垫底，微软、Alphabet 与特斯拉同样收跌，七家公司中四家全年为负。值得注意：这一年市场奖励的是克制投入 AI 的公司，惩罚的是站在 AI 投入正中央的公司。",
+    "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+    "why": "克制的一年跑赢了投入的一年"
+   },
+   {
+    "headline": "SpaceX 申请 605 颗卫星的月球通信网",
+    "heat": "12 月 28 日提交 FCC 申请，12 月 29 日公开",
+    "source": "NASASpaceFlight",
+    "summary": "SpaceX 12 月 28 日向美国联邦通信委员会提交申请，拟部署名为 Lunarlink 的 605 颗卫星星座，其中 288 颗绕月运行、317 颗位于地月之间，为月面用户与往返的星舰乘员提供通信、导航与近实时影像，申请未给出发射日期与成本，审批尚未开始。值得注意：月球通信还没成为刚需，轨道与频谱的占位已经先开始了。",
+    "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/",
+    "why": "月球还没住人，通信网先占位",
+    "update": true
+   },
+   {
+    "headline": "Snap 以约 3.5 亿美元和解青少年安全诉讼",
+    "heat": "12 月 30 日宣布，38 个州及地区参与",
+    "source": "Moneycontrol",
+    "summary": "Snap 12 月 30 日与美国 38 个州及地区的检察长达成和解，预计支付约 3.5 亿美元，若其余州全部加入上限可达 5 亿美元；Snapchat 将为青少年默认设置每日 90 分钟使用上限、夜间限制与更强的家长控制，协议 2027 年 2 月 1 日生效，Snap 未承认不当行为。值得注意：继 Meta 之后，青少年使用时长正从产品决策变成和解条款里的数字。",
+    "url": "https://www.moneycontrol.com/news/business/companies/snap-to-pay-up-to-500-million-overhaul-platform-to-settle-us-teen-addiction-claims-14114185.html"
+   },
+   {
+    "headline": "Waymo 拿到宾夕法尼亚首张无人驾驶许可",
+    "heat": "12 月 28 日获批，登记车辆 75 辆",
+    "source": "PennWatch",
+    "summary": "宾夕法尼亚州交通厅 12 月 28 日批准 Waymo 在该州四个县的部分市镇开展无人驾驶运营，为该州首例，Waymo 已登记 75 辆车，但许可不含高速公路，面向公众的收费服务还需州公用事业委员会等机构另行批准，审查预计耗时数月。值得注意：无人驾驶的扩张如今卡的不是技术演示，而是每个州一格一格的行政流程。",
+    "url": "https://pennwatch.org/penndot-grants-waymo-first-driverless-vehicle-approval-in-pennsylvania-though-public-rideshare-remains-months-away/"
+   },
+   {
+    "headline": "4chan 全站禁止真人色情内容",
+    "heat": "Hacker News 403 分、数百条评论",
+    "source": "Hacker News",
+    "summary": "4chan 12 月 31 日更新全站规则，禁止发布可识别真人的裸露或性行为图片与视频，包括计算机生成的深伪内容，绘制的二维成人内容仍可在相应板块保留，站方表示将全站清理并请用户举报违规内容，社区普遍猜测此举与加州 1 月 1 日生效的相关法律有关。值得注意：以无规则著称的站点主动划线，说明法律的影子比版主先到了一步。",
+    "url": "https://technewsreel.com/software-and-development/4chan-bans-sexually-explicit-content-featuring-identifiable-people"
+   },
+   {
+    "headline": "三星 CES 前发布 720Hz OLED 电竞显示器",
+    "heat": "12 月 29 日公布，CES 2027 展出",
+    "source": "Samsung Newsroom",
+    "summary": "三星公布将于 CES 2027 展示的 Odyssey 电竞显示器阵容，其中 49 英寸 OLED G9 可在 5120×1440 分辨率下以 360Hz 运行、降至 2560×720 时刷新率升至 720Hz，32 英寸 G8 则提供 4K 360Hz 等三档模式，六款新品的价格与上市时间尚未公布。值得注意：刷新率的竞赛已经跑到人眼难以分辨的区间，剩下的更多是规格表上的胜负。",
+    "url": "https://news.samsung.com/us/samsung-showcase-new-odyssey-gaming-monitor-lineup-ces-2027"
+   },
+   {
+    "headline": "VMware 漏洞已被利用，联邦机构限期两天内修复",
+    "heat": "12 月 30 日列入目录，1 月 2 日截止",
+    "source": "TSN",
+    "summary": "美国网络安全和基础设施安全局 12 月 30 日把 VMware vCenter 的一个命令注入漏洞列入已知被利用漏洞目录，确认已有实际攻击，要求联邦民事机构在 1 月 2 日前完成修复并做取证排查，该漏洞影响多个 vCenter 版本且没有临时缓解办法。值得注意：修复期限落在新年假期里，说明攻击者不会等假期结束，防守方也不能。",
+    "url": "https://tsnmedia.org/vmware-vcenter-exploited-cisa-flaw/"
+   }
+  ],
+  "overview": "2026 年最后一个交易日落幕，七巨头的座次彻底洗牌：苹果全年涨逾两成居首，英伟达跌近三成垫底。科技圈的其余消息同样跨度不小——SpaceX 想把六百多颗卫星送到月球边上，Snap 为青少年安全签下数亿美元和解，Waymo 拿到宾州首张无人驾驶许可，一款从零写起的浏览器登上了 Windows。",
+  "title": "苹果收官，英伟达垫底"
+ },
+ "threads": [
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-1",
+     "src": "AI 与 Agent 圈",
+     "t": "ChatGPT 桌面版被指无视隐私开关上传本地代码"
+    },
+    {
+     "id": "itm-ai-2",
+     "src": "AI 与 Agent 圈",
+     "t": "Anthropic 因 Claude 设备检查遭集体诉讼"
+    },
+    {
+     "id": "itm-ai-8",
+     "src": "AI 与 Agent 圈",
+     "t": "索尼把玩家数据写进 AI 训练条款"
+    }
+   ],
+   "title": "开关关了，数据还在走",
+   "why": "ChatGPT 与 Anthropic 同周被指在用户不知情或已拒绝的情况下收集数据，索尼则把训练用途写进条款却不给退出开关。三件事指向同一个问题：同意被写成了形式，控制权却没有交到用户手里。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-ai-3",
+     "src": "AI 与 Agent 圈",
+     "t": "加州一批 AI 法律元旦生效"
+    },
+    {
+     "id": "itm-ai-4",
+     "src": "AI 与 Agent 圈",
+     "t": "美国 AI 芯片出口管制写进成文法"
+    },
+    {
+     "id": "itm-tech-5",
+     "src": "全网科技",
+     "t": "4chan 全站禁止真人色情内容"
+    }
+   ],
+   "title": "规则在元旦集中落地",
+   "why": "加州的 AI 法律与联邦芯片管制同日生效，4chan 的全站禁令也被社区与加州新法联系在一起。2027 年的第一天，科技行业的边界更多由条文而不是发布会决定。"
+  },
+  {
+   "evidence": [
+    {
+     "id": "itm-tech-1",
+     "src": "全网科技",
+     "t": "苹果全年涨 24% 居七巨头之首，英伟达跌 28% 垫底"
+    },
+    {
+     "id": "itm-tech-3",
+     "src": "全网科技",
+     "t": "Snap 以约 3.5 亿美元和解青少年安全诉讼"
+    },
+    {
+     "id": "itm-ai-5",
+     "src": "AI 与 Agent 圈",
+     "t": "五家 AI 公司掌门人二月同赴国会听证"
+    }
+   ],
+   "title": "投入的账本开始被算",
+   "why": "苹果以克制投入跑赢七巨头、英伟达垫底，Snap 则为青少年安全付出一笔以亿美元计的和解金。市场与监管在同一周给出了同一种信号：规模与投入本身不再自动兑换成宽容。"
+  }
+ ]
+}

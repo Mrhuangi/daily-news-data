@@ -1,0 +1,174 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "特朗普上调对加汽车关税，贸易战再升级",
+    "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "summary": "特朗普上调美国对加拿大汽车的关税，贸易争端进一步升级。专家表示，此举可能扰乱北美汽车产业，该产业规模仅次于中国、居全球第二。",
+    "pub": "Thu, 31 Dec 2026 23:26:28 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+    "why": "北美汽车产业链再受冲击"
+   },
+   {
+    "headline": "伊朗警告已「上膛待发」，特朗普据报考虑对伊大举打击",
+    "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+    "summary": "伊朗警告称已做好应对准备，与此同时有报道称特朗普曾讨论恢复对伊朗的大规模军事行动。相关消息传出后，油价上涨逾6%。",
+    "pub": "Thu, 31 Dec 2026 12:33:17 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+    "why": "油价已先于炮火作出反应"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "特朗普签署法律，未来15年禁止中国汽车进入美国市场",
+    "url": "https://www.cnn.com/2026/12/31/business/trump-china-car-ban-hnk?cid=external-feeds_iluminar_meta",
+    "summary": "特朗普签署法案，未来15年禁止中国汽车在美国进口、制造与销售，禁令持续至2042年且可能延长。该法还涵盖与俄罗斯、伊朗和朝鲜相关的车辆及技术。",
+    "pub": "Thu, 31 Dec 2026 13:23:57 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26364285640258.jpg?c=16x9&q=w_800,c_fill",
+    "why": "中国车企被关在美国市场之外"
+   },
+   {
+    "headline": "环保署署长泽尔丁兼任美国驻联合国代理大使",
+    "url": "https://www.cnn.com/2026/12/31/politics/lee-zeldin-named-un-ambassador?cid=external-feeds_iluminar_meta",
+    "summary": "特朗普任命环保署署长李·泽尔丁兼任美国驻联合国代理大使，立即生效。现任大使迈克·沃尔茨将于次日离任，转任白宫新闻秘书。",
+    "pub": "Thu, 31 Dec 2026 21:43:40 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/ap26247498510445.jpg?c=16x9&q=w_800,c_fill",
+    "why": "一人身兼环保与外交两职"
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "泽连斯基正式免去扎卢日内驻英大使职务",
+    "url": "https://www.reuters.com/world/ukraines-zelenskiy-dismisses-former-commander-zaluzhnyi-ambassador-britain-2026-12-31/",
+    "summary": "乌克兰总统泽连斯基周四正式免去前最高军事指挥官瓦列里·扎卢日内的驻英国大使职务。扎卢日内本月早些时候已辞去该外交职位，免职令已在总统网站公布。",
+    "pub": "Thu, 31 Dec 2026 19:01:55 GMT",
+    "image": ""
+   },
+   {
+    "headline": "巴基斯坦称两处交火打死45名武装人员，23名士兵阵亡",
+    "url": "https://www.reuters.com/world/asia-pacific/pakistan-says-45-militants-23-soldiers-killed-two-separate-clashes-2026-12-31/",
+    "summary": "巴基斯坦军方周四称，安全部队在西南部俾路支省与西北部开伯尔-普什图省的两处交火中共打死45名武装人员。军方表示，行动中共有23名巴基斯坦士兵阵亡。",
+    "pub": "Thu, 31 Dec 2026 16:31:59 GMT",
+    "image": ""
+   },
+   {
+    "headline": "弗吉尼亚州长因网络威胁升级宣布进入紧急状态",
+    "url": "https://www.reuters.com/legal/government/virginia-governor-declares-state-emergency-response-escalating-cyber-threats-2026-12-31/",
+    "summary": "弗吉尼亚州长阿比盖尔·斯潘伯格周四宣布全州进入紧急状态，应对针对州政府机构不断升级的网络威胁与攻击。她同时调动国民警卫队成员支援网络安全行动，弗吉尼亚成为本月第五个因此宣布紧急状态的州。",
+    "pub": "Thu, 31 Dec 2026 20:09:12 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "美方打击数日后，古巴军方加强哈瓦那街头部署",
+    "url": "https://apnews.com/article/cuba-us-attack-strikes-military-16aac6eb07ca531a96da00db1421c91e",
+    "summary": "在特朗普下令打击古巴数日后，古巴军方周四加强了哈瓦那街头的存在。士兵在街道巡逻，坦克被部署在多处位置。",
+    "pub": "Thu, 31 Dec 2026 21:35:37 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/d2be41f1aa5fda4c58324a44b4321b7110794273/_large.jpeg"
+   },
+   {
+    "headline": "美股收跌、油价大涨，美债收益率走高，动荡的2026年收官",
+    "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+    "summary": "华尔街周四以普跌为动荡的2026年收官，标普500指数下跌0.9%，12月录得连续第四个月下跌。与此同时油价大涨，美国国债收益率走高。",
+    "pub": "Thu, 31 Dec 2026 15:19:05 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/854861b43a7612f72b41f5c7a99093ff2ec108a8/_large.jpeg",
+    "update": true
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "打击古巴显示特朗普意在重回势力范围划分",
+    "url": "https://www.barrons.com/articles/with-cuba-strikes-trump-shows-he-wants-return-to-spheres-of-influence-75339383",
+    "summary": "法新社分析称，特朗普下令打击古巴，显示其正在推进一种由少数超级大国划分势力范围的世界构想。这一动向被视为其外交取向的又一例证。",
+    "pub": "Thu, 31 Dec 2026 17:56:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/508373789b2e0f90de2c86087d673cafd1a40610/_large.jpeg"
+   },
+   {
+    "headline": "AI梦想登上CES展台，忧虑潜伏其后",
+    "url": "https://www.barrons.com/articles/ai-dreams-take-stage-at-ces-exhibit-but-fears-lurk-in-background-641cc3c6",
+    "summary": "数千家公司将在CES展会上推介人工智能的未来图景，英伟达首席执行官也将登台。但在展示之外，围绕AI的忧虑仍在背景中潜伏。",
+    "pub": "Thu, 31 Dec 2026 15:14:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/93e6b3007eee70b663301899df94bde404020d8d/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "乌克兰今年最大规模反攻内部：战场势头不再偏向俄罗斯",
+    "url": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+    "summary": "《纽约时报》报道乌克兰今年最大规模的反攻行动「鲸鱼行动」。报道称，战场势头已不再朝着有利于俄罗斯的方向发展。",
+    "pub": "Thu, 31 Dec 2026 15:44:07 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "德黑兰的秘密计划与一次关键失误，如何重塑伊朗战争",
+    "url": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+    "summary": "以色列与美国的早期打击打死了最高领袖哈梅内伊及多名高级军事官员，伊朗政权随后转向「110计划」。报道梳理了德黑兰的秘密筹划与一次关键失误如何改变了这场战争。",
+    "pub": "Thu, 31 Dec 2026 20:51:03 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "尼日尔驱逐令期限将至，数万阿拉伯少数族裔出逃",
+    "url": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+    "summary": "在尼日尔军政府下达的驱逐令12月31日期限到来前，数万阿拉伯游牧民已逃离该国。人权组织表示，这道被指非法的命令可能使马哈米德游牧民沦为无国籍者。",
+    "pub": "Thu, 31 Dec 2026 05:00:42 GMT",
+    "image": "https://i.guim.co.uk/img/media/e5a02bbd981efb3341f5118a2a28c6c0ebc7fe54/531_0_4000_3200/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=ddec56efea9053165e814176b1e55e29"
+   },
+   {
+    "headline": "30年后，非国大对南非政坛的主导是否正在消退",
+    "url": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+    "summary": "南非非洲人国民大会执政30年后，其主导地位面临疑问。未能改善民众生活与持续的腐败指控，使该党在近期选举中付出了沉重代价。",
+    "pub": "Thu, 31 Dec 2026 06:00:44 GMT",
+    "image": "https://i.guim.co.uk/img/media/6ea2200376ed723e28dea84c6f6dbf96e5c9c015/463_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=0a3a398f743118718363a10f34ab3d8e"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "联合国谴责苏丹无人机袭击，半岛电视台摄影师身亡",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+    "summary": "联合国谴责苏丹一起无人机袭击，该袭击击中一家酒店并造成半岛电视台一名摄影师身亡。联合国发言人斯特凡·杜加里克对袭击表示谴责。",
+    "pub": "Thu, 31 Dec 2026 21:17:56 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Sequence-99.00_00_15_09.Still002-1798751861.jpg?resize=1920%2C1080&quality=80"
+   },
+   {
+    "headline": "哥伦比亚再遭无人机袭击，总统警告将加强攻势",
+    "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+    "summary": "哥伦比亚总统警告，在又一起无人机袭击后将加强军事攻势。袭击造成两名士兵身亡，哥方称袭击者为与前哥伦比亚革命武装力量有关的武装组织。",
+    "pub": "Thu, 31 Dec 2026 20:34:16 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/afp_6a9c632cd826-1788633900.jpg?resize=1920%2C1440"
+   }
+  ]
+ }
+]
