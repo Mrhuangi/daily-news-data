@@ -1,11 +1,29 @@
 [
  {
-  "headline": "2027年是欧洲选举关键年，需关注的选战",
-  "summary": "欧洲正进入选举超级周期，2027年多场选举接连举行，可能重塑整个欧洲的政治格局。哪些选战最值得关注，将决定接下来数年的政治走向。",
-  "url": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/",
+  "headline": "南加利福尼亚强风暴致危险洪水，居民被迫疏散",
+  "summary": "强风暴袭击南加利福尼亚，暴雨引发危险洪水，迫使多地居民疏散。该地区的新年庆祝活动也因此受到影响，洪水成为新年第一天的头条。",
+  "url": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/",
   "source": "时代周刊 TIME",
   "heat": "时代周刊 · 1 月 2 日",
-  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfcc36f4a21009b2/6b36607f86f35f27cac4bcfa/GettyImages-2208351685.jpg?branch=production",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production",
+  "why": "暴雨迫使疏散，新年庆祝也被打乱"
+ },
+ {
+  "headline": "特朗普为何愿意冒险发动战争来赢得新闻周期",
+  "summary": "分析指出，当不利头条逼近时，特朗普会制造更轰动的头条来转移媒体焦点、分散批评者注意力。文章以此解释他为何可能为新闻周期冒险发动战争。",
+  "url": "https://time.com/article/2026/12/29/donald-trump-cuba-distraction-epstein-files-democrats-congress/",
+  "source": "时代周刊 TIME",
+  "heat": "时代周刊 · 1 月 2 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt37843c5d884c4dd8/6b33d25fb3584d124d9e26fa/GettyImages-2312014003.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+  "why": "坏头条临近时，更轰动的头条转移焦点",
   "evergreen": true
+ },
+ {
+  "headline": "“独处但不孤独”：独居运动背后的网红们",
+  "summary": "互联网把他们称为“孤独网红”，他们围绕独居生活制作内容。这一运动既收获认同，也引发担忧，独居正成为一种被公开讨论的生活方式。",
+  "url": "https://time.com/article/2027/01/01/loneliness-influencers-solo-living-videos/",
+  "source": "时代周刊 TIME",
+  "heat": "时代周刊 · 1 月 2 日",
+  "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd1661aaec3ea1b57/6b2c2fab5e5d8eb658c7ab18/Loneliness-Influencers.jpg?branch=production"
  }
 ]

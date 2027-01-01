@@ -181,12 +181,34 @@
   {
    "id": "time-1",
    "section": "time",
-   "title": "2027年是欧洲选举关键年，需关注的选战",
-   "summary": "欧洲正进入选举超级周期，2027年多场选举接连举行，可能重塑整个欧洲的政治格局。哪些选战最值得关注，将决定接下来数年的政治走向。",
+   "title": "南加利福尼亚强风暴致危险洪水，居民被迫疏散",
+   "summary": "强风暴袭击南加利福尼亚，暴雨引发危险洪水，迫使多地居民疏散。该地区的新年庆祝活动也因此受到影响，洪水成为新年第一天的头条。",
    "insight": "",
    "source": "时代周刊 TIME",
-   "url": "https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/",
-   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltcfcc36f4a21009b2/6b36607f86f35f27cac4bcfa/GettyImages-2208351685.jpg?branch=production",
+   "url": "https://time.com/article/2027/01/01/southern-california-faces-dangerous-flooding-as-powerful-storm-hits/",
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt5753c8155549a57e/6b37f2e2b3584dd44c9e37cb/la-flooding.jpg?branch=production",
+   "published_at": "2027-01-02T07:26:12+08:00"
+  },
+  {
+   "id": "time-2",
+   "section": "time",
+   "title": "特朗普为何愿意冒险发动战争来赢得新闻周期",
+   "summary": "分析指出，当不利头条逼近时，特朗普会制造更轰动的头条来转移媒体焦点、分散批评者注意力。文章以此解释他为何可能为新闻周期冒险发动战争。",
+   "insight": "",
+   "source": "时代周刊 TIME",
+   "url": "https://time.com/article/2026/12/29/donald-trump-cuba-distraction-epstein-files-democrats-congress/",
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/blt37843c5d884c4dd8/6b33d25fb3584d124d9e26fa/GettyImages-2312014003.jpg?branch=production&width=1024&quality=75&auto=webp&crop=16:9",
+   "published_at": "2027-01-02T07:26:12+08:00"
+  },
+  {
+   "id": "time-3",
+   "section": "time",
+   "title": "“独处但不孤独”：独居运动背后的网红们",
+   "summary": "互联网把他们称为“孤独网红”，他们围绕独居生活制作内容。这一运动既收获认同，也引发担忧，独居正成为一种被公开讨论的生活方式。",
+   "insight": "",
+   "source": "时代周刊 TIME",
+   "url": "https://time.com/article/2027/01/01/loneliness-influencers-solo-living-videos/",
+   "image": "https://static.time.com/v3/assets/bltea6093859af6183b/bltd1661aaec3ea1b57/6b2c2fab5e5d8eb658c7ab18/Loneliness-Influencers.jpg?branch=production",
    "published_at": "2027-01-02T07:26:12+08:00"
   },
   {
@@ -379,6 +401,17 @@
   {
    "id": "press-18",
    "section": "press",
+   "title": "特朗普拟用1950年代反共法针对古巴政府支持者",
+   "summary": "批评者称，动用《共产主义控制法》对付亲古巴团体或个人“表面上即违宪”。特朗普已指示其政府识别支持古巴政府的人或组织，相关行动引发争议。",
+   "insight": "",
+   "source": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+   "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
+   "published_at": "2027-01-01T01:02:27+00:00"
+  },
+  {
+   "id": "press-19",
+   "section": "press",
    "title": "联合国维和部队开始撤出黎巴嫩",
    "summary": "联合国驻黎巴嫩临时部队自1978年以来一直在以色列与黎巴嫩之间充当缓冲。如今其任务期结束，维和部队开始分阶段撤离。",
    "insight": "",
@@ -388,7 +421,7 @@
    "published_at": "2027-01-01T20:18:34+00:00"
   },
   {
-   "id": "press-19",
+   "id": "press-20",
    "section": "press",
    "title": "2026年英国移民偷渡人数降至六年最低",
    "summary": "2026年约2.56万人乘小船偷渡英国，比2025年减少38%，降至六年来的最低水平。报道称，偷渡者改用更大的船只和新路线，人数下降与此有关。",
