@@ -1,0 +1,190 @@
+[
+ {
+  "outlet": "BBC",
+  "outlet_zh": "英国广播公司",
+  "items": [
+   {
+    "headline": "英国外交部暂时撤出驻伊朗使馆人员",
+    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "summary": "英国外交部称已暂时撤出驻伊朗使馆工作人员，理由是安全局势。此举发生在周五夜间伊朗多座城市传出爆炸报告之前，撤离被描述为预防措施。",
+    "pub": "Fri, 01 Jan 2027 23:06:33 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+    "why": "撤馆在爆炸报告之前，局势升级已有预兆"
+   },
+   {
+    "headline": "以军袭击加沙致20名巴勒斯坦人死亡",
+    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "summary": "医护人员与目击者称，以色列的袭击在加沙造成20名巴勒斯坦人死亡。自总理艾森科特上任并誓言结束哈马斯统治以来，当地几乎每天都有袭击发生。",
+    "pub": "Fri, 01 Jan 2027 22:20:53 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+    "why": "艾森科特上任后袭击近乎每日发生"
+   },
+   {
+    "headline": "古巴称美军打击目标无人机仅供防御",
+    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "summary": "古巴军事设施负责人称，该设施存有至多30架空中无人机和50艘海上无人艇，均非用于进攻。哈瓦那造船厂此前遭美军打击，古巴以此回应美方说法。",
+    "pub": "Fri, 01 Jan 2027 18:18:02 GMT",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "CNN",
+  "outlet_zh": "美国有线电视新闻网",
+  "items": [
+   {
+    "headline": "俄乌两日停火大体维持，前线仍有致命攻击",
+    "url": "https://www.cnn.com/2027/01/01/world/video/russia-ukraine-ceasefire-zelensky-prisoner-year-attack-pozzebon-intl",
+    "summary": "美方斡旋的俄乌两日停火周五大体维持，但前线仍发生致命攻击，双方互指违规数千次。乌克兰称停火开始以来有6名平民死亡、15人受伤。",
+    "pub": "Fri, 01 Jan 2027 19:28:04 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/videothumbnails/21985510-95770346-generated-thumbnail.jpg?c=16x9&q=w_800,c_fill",
+    "why": "长程打击减少，前线交火却未停"
+   },
+   {
+    "headline": "哥伦比亚打击“毒品恐怖”目标，29人死伤",
+    "url": "https://www.cnn.com/2027/01/01/americas/colombia-strike-armed-group-latam-intl",
+    "summary": "哥伦比亚总统德拉埃斯普列利亚称，军方周五凌晨轰炸了拉瓜希拉省的高价值战略目标，约29人死亡或受伤。打击是对全国多地武装团体致命袭击的回应。",
+    "pub": "Fri, 01 Jan 2027 21:34:39 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-04t192853z-712101981-rc241paekmd0-rtrmadp-3-colombia-military.jpg?c=16x9&q=w_800,c_fill",
+    "why": "政府以空袭回应武装团体连环袭击"
+   },
+   {
+    "headline": "2028年民主党潜在参选人因特朗普奖学金计划尖锐分歧",
+    "url": "https://www.cnn.com/2027/01/01/politics/trump-education-scholarship-newsom-democrats",
+    "summary": "特朗普的联邦奖学金计划成为民主党州长之间的早期分界线：伊利诺伊州与马里兰州退出，宾夕法尼亚州与加利福尼亚州加入。该计划允许就K-12教育捐赠申报最高1700美元抵免，包括私立学校费用。",
+    "pub": "Fri, 01 Jan 2027 18:28:29 GMT",
+    "image": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1344305439.jpg?c=16x9&q=w_800,c_fill",
+    "update": true
+   }
+  ]
+ },
+ {
+  "outlet": "Reuters",
+  "outlet_zh": "路透社",
+  "items": [
+   {
+    "headline": "美以对伊朗发动新一轮打击",
+    "url": "https://www.reuters.com/world/middle-east/us-israel-launch-fresh-strikes-iran-axios-reporter-says-2027-01-01/",
+    "summary": "Axios记者援引美国与以色列消息源报道，美国与以色列已对伊朗发动新一轮打击。伊朗多座城市随后传出爆炸声，冲突在数月平静后再度升级。",
+    "pub": "Fri, 01 Jan 2027 22:48:41 GMT",
+    "image": ""
+   },
+   {
+    "headline": "候任众议长杰弗里斯呼吁暂停先进AI模型开发",
+    "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+    "summary": "据《金融时报》报道，候任众议院议长哈基姆·杰弗里斯呼吁放慢并暂停先进AI模型开发，直到安全得到保障。民主党即将接管国会，监管取向可能转趋强硬。",
+    "pub": "Fri, 01 Jan 2027 18:34:52 GMT",
+    "image": ""
+   },
+   {
+    "headline": "风暴“埃里克”致法国约40万户断电，交通受扰",
+    "url": "https://www.reuters.com/business/environment/storm-eric-cuts-power-hundreds-thousands-france-disrupts-transport-2027-01-01/",
+    "summary": "风暴“埃里克”周五横扫法国，带来狂风、暴雨和降雪，约40万户家庭断电。法国北部受灾最重，西部与北部多地列车停运，巴黎周边郊区线路也暂停或减速。",
+    "pub": "Fri, 01 Jan 2027 17:10:47 GMT",
+    "image": ""
+   }
+  ]
+ },
+ {
+  "outlet": "AP",
+  "outlet_zh": "美联社",
+  "items": [
+   {
+    "headline": "沃尔茨出任白宫新闻秘书，特朗普权衡在古巴与伊朗升级",
+    "url": "https://apnews.com/article/trump-waltz-cuba-iran-white-house-bb419277ce0d0f672a066bcf955e087f",
+    "summary": "迈克·沃尔茨已站到麦克风前为政府辩护，尽管他还不是特朗普的正式发言人。报道称，特朗普正权衡在古巴与伊朗进一步升级行动。",
+    "pub": "Fri, 01 Jan 2027 18:14:51 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/d26cea0edc9867559ecf15dcad8ea2de07838ee0/_large.jpeg"
+   },
+   {
+    "headline": "新年风暴重创加利福尼亚，南部洪水山区暴雪",
+    "url": "https://apnews.com/article/california-storm-extreme-weather-9c0922154af5e0830910a7c9fe31dd13",
+    "summary": "又一场强劲冬季风暴在新年当天袭击加利福尼亚，南部城市街道被淹，多地出现龙卷风，山区则遭遇暴雪。多地被迫应对洪水与暴雪带来的极端天气。",
+    "pub": "Fri, 01 Jan 2027 16:38:45 GMT",
+    "image": "https://ic-cdn.flipboard.com/apnews.com/4f40de0b67c0e1537020ab35a25726c9c5f2d1d4/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "AFP",
+  "outlet_zh": "法新社",
+  "items": [
+   {
+    "headline": "联合国称海地近5万人因军方打击帮派流离失所",
+    "url": "https://www.barrons.com/articles/un-says-50-000-displaced-in-haiti-as-soldiers-battle-gangs-653a606b",
+    "summary": "联合国称，海地安全部队为铲除首都附近强大帮派展开行动，已使近5万人被迫离开家园。这场行动的目标是首都附近的帮派势力。",
+    "pub": "Fri, 01 Jan 2027 16:33:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/ebd245471134280f53329d64531a000f16f9b114/_large.jpeg"
+   },
+   {
+    "headline": "印度克什米尔雪崩死亡人数升至43人，至少26人失踪",
+    "url": "https://www.barrons.com/articles/indian-kashmir-avalanches-death-toll-at-43-at-least-26-missing-8b6b08db",
+    "summary": "印度救援人员周五继续搜寻幸存者，此前数十年来最强降雪之一引发雪崩，掩埋了克什米尔两个偏远村庄。死亡人数已升至43人，至少26人仍然失踪。",
+    "pub": "Fri, 01 Jan 2027 10:52:00 GMT",
+    "image": "https://ic-cdn.flipboard.com/barrons.com/11f6461429251e88b446085da637fba190ef9a16/_large.jpeg"
+   }
+  ]
+ },
+ {
+  "outlet": "The New York Times",
+  "outlet_zh": "纽约时报",
+  "items": [
+   {
+    "headline": "特朗普升级对加贸易战，卡尼权衡反击",
+    "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+    "summary": "白宫决定提高加拿大汽车关税，特朗普与加拿大的贸易战进一步升级，总理卡尼正权衡是否反击。许多加拿大人表示宁愿站稳立场，也不愿屈服于胁迫。",
+    "pub": "Fri, 01 Jan 2027 21:28:26 +0000",
+    "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "胡塞武装袭击利雅得，战争打到沙特首都",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+    "summary": "也门胡塞武装的导弹与无人机袭击在沙特首都利雅得造成数十人死伤，高楼留下伤痕。袭击把战争带到首都，恐惧与决心同时蔓延，日常生活仍在继续。",
+    "pub": "Fri, 01 Jan 2027 10:08:46 +0000",
+    "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg"
+   },
+   {
+    "headline": "黎巴嫩称24名安保人员在真主党抗议中受伤",
+    "url": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+    "summary": "黎巴嫩军方称，士兵与警察在真主党抗议中遭到攻击，24名安保人员受伤。政府与伊朗支持的真主党之间持续一个月的对峙正在加剧，紧张局势未见缓和。",
+    "pub": "Fri, 01 Jan 2027 18:40:55 +0000",
+    "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-Lebanon-protests-kbmc/01int-Lebanon-protests-kbmc-mediumSquareAt3X.jpg"
+   }
+  ]
+ },
+ {
+  "outlet": "The Guardian",
+  "outlet_zh": "卫报",
+  "items": [
+   {
+    "headline": "刚果（金）与叛军达成一个月“人道”停火",
+    "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
+    "summary": "刚果（金）政府与叛军组织同意在该国东部停火一个月，协议被定性为“人道”停火。东部冲突使当地埃博拉疫情更难控制，停火覆盖的正是冲突地区。",
+    "pub": "Fri, 01 Jan 2027 15:49:49 GMT",
+    "image": "https://i.guim.co.uk/img/media/7a94a6270b556d68fcf4c99dccf5fc99a3b48456/325_0_3555_2844/master/3555.jpg?width=140&quality=85&auto=format&fit=max&s=cb997de5574eaee7f32d2310432c6492"
+   }
+  ]
+ },
+ {
+  "outlet": "Al Jazeera",
+  "outlet_zh": "半岛电视台",
+  "items": [
+   {
+    "headline": "联合国维和部队开始撤出黎巴嫩",
+    "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+    "summary": "联合国驻黎巴嫩临时部队自1978年以来一直在以色列与黎巴嫩之间充当缓冲。如今其任务期结束，维和部队开始分阶段撤离。",
+    "pub": "Fri, 01 Jan 2027 20:18:34 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37ff81-1798832001.jpg?resize=1920%2C1440",
+    "update": true
+   },
+   {
+    "headline": "2026年英国移民偷渡人数降至六年最低",
+    "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+    "summary": "2026年约2.56万人乘小船偷渡英国，比2025年减少38%，降至六年来的最低水平。报道称，偷渡者改用更大的船只和新路线，人数下降与此有关。",
+    "pub": "Fri, 01 Jan 2027 22:52:42 +0000",
+    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b381d3c42bd5-1798839612.jpg?resize=1920%2C1440",
+    "update": true
+   }
+  ]
+ }
+]
